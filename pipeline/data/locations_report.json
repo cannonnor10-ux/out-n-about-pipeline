@@ -1,30 +1,15 @@
 {
  "counts": {
-  "address": 335,
-  "exact": 896,
-  "town_only": 97
+  "address": 78,
+  "exact": 654,
+  "town_only": 56
  },
- "total": 1328,
+ "total": 788,
  "geocoder_calls": {
-  "census": 7,
-  "nominatim": 7
+  "census": 0,
+  "nominatim": 0
  },
  "top_town_only_venues": [
-  {
-   "venue": "Springdale UT 84767",
-   "town": "Springdale",
-   "events": 12
-  },
-  {
-   "venue": "(no venue)",
-   "town": "Santa Clara",
-   "events": 12
-  },
-  {
-   "venue": "Thunder Junction All Abilities Park at Tonaquint Park",
-   "town": "St. George",
-   "events": 9
-  },
   {
    "venue": "Virgin UT 84779",
    "town": "Virgin",
@@ -36,9 +21,19 @@
    "events": 6
   },
   {
+   "venue": "Cedar City",
+   "town": "Cedar City",
+   "events": 4
+  },
+  {
    "venue": "Goblin Valley State Park, 18630 Goblin Valley Rd, Green River, UT 84525, USA",
    "town": "Green River",
    "events": 4
+  },
+  {
+   "venue": "America First Performing Arts Center (AFPAC)",
+   "town": "St. George",
+   "events": 3
   },
   {
    "venue": "Old School",
@@ -46,48 +41,18 @@
    "events": 3
   },
   {
-   "venue": "(no venue)",
-   "town": "Page",
-   "events": 2
-  },
-  {
    "venue": "Goblin Valley State Park",
    "town": "Green River",
    "events": 2
   },
   {
-   "venue": "Various sites in the St. George Historic District",
-   "town": "St. George",
-   "events": 2
-  },
-  {
-   "venue": "America First Performing Arts Center (AFPAC)",
-   "town": "St. George",
-   "events": 2
-  },
-  {
-   "venue": "Desert Color Trail Park",
-   "town": "St. George",
+   "venue": "105 North 100 EastCedar City",
+   "town": "Cedar City",
    "events": 2
   },
   {
    "venue": "Hurricane UT 84737",
    "town": "Hurricane",
-   "events": 2
-  },
-  {
-   "venue": "Wahweap Marina \u2013 Rainbow Room",
-   "town": "Page",
-   "events": 2
-  },
-  {
-   "venue": "Wahweap Marina",
-   "town": "Page",
-   "events": 2
-  },
-  {
-   "venue": "Sullivan Virgin River Soccer Park",
-   "town": "Washington City",
    "events": 2
   },
   {
@@ -101,7 +66,7 @@
    "events": 2
   },
   {
-   "venue": "Thursday",
+   "venue": "R. Haze Hunter Conference Center",
    "town": "Cedar City",
    "events": 1
   },
@@ -116,23 +81,58 @@
    "events": 1
   },
   {
-   "venue": "Gooseberry Mesa National Recreation Trail",
-   "town": "Hurricane",
-   "events": 1
-  },
-  {
    "venue": "Utahraptor State Park, BLM 142, Moab, UT 84532, USA",
    "town": "Moab",
    "events": 1
   },
   {
-   "venue": "Cedar City UT 84720",
-   "town": "Cedar City",
+   "venue": "Fractured Lands / Fractured Narratives brings together artists to answer the question: is the abstract landscape driven by formal choices or metaphor? Join us at our opening reception, Friday November 13th, from 6:30 - 8:30pm to explore the artists' responses. Admission is free, and there will be light refreshments available.",
+   "town": "St. George",
    "events": 1
   },
   {
-   "venue": "City Hall will be closed on November 11",
-   "town": "Cedar City",
+   "venue": "Snow Canyon Highschool Finish Line",
+   "town": "Ivins",
+   "events": 1
+  },
+  {
+   "venue": "Parking Lot A (PLA)",
+   "town": "St. George",
+   "events": 1
+  },
+  {
+   "venue": "Join Mayor Fawcett on Saturday",
+   "town": "Hurricane",
+   "events": 1
+  },
+  {
+   "venue": "Parking Lot Y (PLY)",
+   "town": "St. George",
+   "events": 1
+  },
+  {
+   "venue": "Washington Conference Room (B) (Washington City Library)",
+   "town": "Washington City",
+   "events": 1
+  },
+  {
+   "venue": "Hurst Baseball Complex (HURST)",
+   "town": "St. George",
+   "events": 1
+  },
+  {
+   "venue": "Fremont Indian State Park and Museum",
+   "town": "Sevier",
+   "events": 1
+  },
+  {
+   "venue": "Study Room A (Santa Clara Library)",
+   "town": "Santa Clara",
+   "events": 1
+  },
+  {
+   "venue": "Study Room B (Santa Clara Library)",
+   "town": "Santa Clara",
    "events": 1
   }
  ],

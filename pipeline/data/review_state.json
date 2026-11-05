@@ -5,6 +5,12 @@
   "status": "pending",
   "title": "Opening Day | Winter 2026/2027"
  },
+ "cedar-city-06d22537e047": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "Dr. Marcus Lawrence - Strengthspan: The Importance of Strength Throughout the Lifespan"
+ },
  "cedar-city-15111e73e08d": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "cedar-city",
@@ -41,6 +47,12 @@
   "status": "pending",
   "title": "Cedar City Birthday Event"
  },
+ "cedar-city-1ca2b246c45a": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "Dancing with the Cedar Community Stars"
+ },
  "cedar-city-1fb1acf3b895": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "cedar-city",
@@ -59,11 +71,35 @@
   "status": "pending",
   "title": "City Council Meeting"
  },
+ "cedar-city-24de3720513e": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "City Council Meeting"
+ },
+ "cedar-city-25ccda459b25": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "Master Singers"
+ },
+ "cedar-city-26fdc9acef8f": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "Veteran's Day"
+ },
  "cedar-city-399221d3d690": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "cedar-city",
   "status": "pending",
   "title": "City Council Meeting"
+ },
+ "cedar-city-3a71b4c585dd": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "Cedar City's Birthday"
  },
  "cedar-city-3b7ec55e6af4": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -83,6 +119,12 @@
   "status": "pending",
   "title": "Christmas"
  },
+ "cedar-city-4b76c9de2d28": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "SUU Ballroom Dance Company 2026 Fall Concert"
+ },
  "cedar-city-4c9ca2ec65bc": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "cedar-city",
@@ -94,6 +136,12 @@
   "source": "cedar-city",
   "status": "pending",
   "title": "Master Singers"
+ },
+ "cedar-city-575efa6ba0a5": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "Cedar City Birthday Event"
  },
  "cedar-city-6646f3d5a4ac": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -131,6 +179,12 @@
   "status": "pending",
   "title": "City Council Meeting"
  },
+ "cedar-city-7a2a01e57c86": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "City Council Meeting"
+ },
  "cedar-city-7d2cd3b9f66e": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "cedar-city",
@@ -154,6 +208,18 @@
   "source": "cedar-city",
   "status": "pending",
   "title": "Cedar City's Birthday"
+ },
+ "cedar-city-92ef7842edec": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "OSU Rock Gold: Volume Four - Voices Amplified!"
+ },
+ "cedar-city-99a544f9772b": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "Cedar City Music Arts: Night of Double Duets"
  },
  "cedar-city-a147a3c9aa5b": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -244,6 +310,12 @@
   "source": "cedar-city",
   "status": "pending",
   "title": "City Council Meeting"
+ },
+ "cedar-city-fb583b72fc69": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "GENTRI Christmas Tour 2026"
  },
  "cedar-city-fd6ddf8f8288": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -6720,6 +6792,12 @@
   "status": "pending",
   "title": "FH: Holidays at the Homestead"
  },
+ "visit-cedar-city-09d509f12c61": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Wonder Wednesday (artsFUSION at SUMA)"
+ },
  "visit-cedar-city-0d2a05059705": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "visit-cedar-city",
@@ -6864,11 +6942,23 @@
   "status": "pending",
   "title": "CCMA: Camerata Nordica Octet"
  },
+ "visit-cedar-city-4916b9910f9e": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Big Iron Country Swing Dance"
+ },
  "visit-cedar-city-4f4a6c01c14b": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "IMPAC: Annie"
+ },
+ "visit-cedar-city-51b2e79e2669": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Bowman's Wednesdays Family Movie Night"
  },
  "visit-cedar-city-5722b2163113": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -7158,6 +7248,12 @@
   "status": "pending",
   "title": "Off the Cuff - Weekly Show"
  },
+ "visit-cedar-city-cfa4bed8be31": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "SUMA Tooveep Exhibition"
+ },
  "visit-cedar-city-d9e418161c30": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "visit-cedar-city",
@@ -7187,6 +7283,12 @@
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "CCMA: Night of Double Duets"
+ },
+ "visit-cedar-city-e62b07549474": {
+  "first_seen": "2026-11-05T08:13:46+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Rock & Gem Show"
  },
  "visit-cedar-city-e67bd26af0b8": {
   "first_seen": "2026-11-03T21:52:36+00:00",
