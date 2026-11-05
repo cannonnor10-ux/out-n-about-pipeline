@@ -1,31 +1,40 @@
 {
- "generated_at": "2026-11-05T09:21:17+00:00",
- "run_seconds": 969.6,
+ "generated_at": "2026-11-05T15:03:07+00:00",
+ "run_seconds": 1241.6,
  "totals": {
-  "raw_normalized": 1000,
-  "after_filters": 880,
-  "after_dedupe": 1330,
-  "duplicates_merged": 6,
+  "raw_normalized": 1625,
+  "after_filters": 1505,
+  "after_dedupe": 1331,
+  "duplicates_merged": 174,
   "dropped": {
    "past": 9,
    "outside_area": 107,
    "no_location": 4
   },
-  "visible_by_default": 1150,
+  "visible_by_default": 1151,
   "civic_hidden": 180,
-  "new_pending_this_run": 5,
+  "new_pending_this_run": 1,
   "review_status": {
    "approved": 1,
-   "pending": 1329
+   "pending": 1330
   },
   "approved_public": 1
  },
  "per_source": {
   "greater-zion": {
    "label": "Greater Zion (events.greaterzion.com)",
-   "status": "failed",
-   "error": "403 Client Error: Forbidden for url: https://events.greaterzion.com/events/?ical=1",
-   "carried_over": 374
+   "endpoint": "https://events.greaterzion.com/wp-json/tribe/events/v1/events",
+   "method": "json",
+   "raw_items": 542,
+   "normalized": 542,
+   "problems": 0,
+   "problem_samples": [],
+   "announcements": 0,
+   "seconds": 11.0,
+   "status": "ok",
+   "after_filters": 542,
+   "after_dedupe": 374,
+   "civic_hidden": 0
   },
   "tuacahn": {
    "label": "Tuacahn Center for the Arts",
@@ -36,7 +45,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 25.1,
+   "seconds": 16.3,
    "status": "ok",
    "after_filters": 292,
    "after_dedupe": 292,
@@ -51,7 +60,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 30.4,
+   "seconds": 31.7,
    "status": "ok",
    "after_filters": 65,
    "after_dedupe": 65,
@@ -66,7 +75,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 160.4,
+   "seconds": 160.8,
    "status": "ok",
    "after_filters": 40,
    "after_dedupe": 40,
@@ -81,7 +90,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 80.3,
+   "seconds": 81.2,
    "status": "ok",
    "after_filters": 59,
    "after_dedupe": 59,
@@ -96,7 +105,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 10.4,
+   "seconds": 10.9,
    "status": "ok",
    "after_filters": 23,
    "after_dedupe": 23,
@@ -111,7 +120,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 30.4,
+   "seconds": 30.7,
    "status": "ok",
    "after_filters": 16,
    "after_dedupe": 16,
@@ -121,15 +130,15 @@
    "label": "Utah Tech University public events (RSS)",
    "endpoint": "https://calendar.utahtech.edu/rss/public_events/",
    "method": "rss x2 (public + full, filtered)",
-   "raw_items": 54,
-   "normalized": 54,
+   "raw_items": 55,
+   "normalized": 55,
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 1.4,
+   "seconds": 2.4,
    "status": "ok",
-   "after_filters": 54,
-   "after_dedupe": 54,
+   "after_filters": 55,
+   "after_dedupe": 55,
    "civic_hidden": 0
   },
   "city-of-page": {
@@ -141,7 +150,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 10,
-   "seconds": 1.1,
+   "seconds": 1.3,
    "status": "ok",
    "after_filters": 0,
    "after_dedupe": 0,
@@ -171,7 +180,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 70.5,
+   "seconds": 314.6,
    "status": "ok",
    "after_filters": 158,
    "after_dedupe": 158,
@@ -186,7 +195,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 1.0,
+   "seconds": 0.8,
    "status": "ok",
    "after_filters": 18,
    "after_dedupe": 18,
@@ -194,9 +203,18 @@
   },
   "santa-clara": {
    "label": "Santa Clara City (Events Calendar API)",
-   "status": "failed",
-   "error": "403 Client Error: Forbidden for url: https://www.santaclarautah.gov/events/?ical=1",
-   "carried_over": 74
+   "endpoint": "https://www.santaclarautah.gov/wp-json/tribe/events/v1/events",
+   "method": "json",
+   "raw_items": 74,
+   "normalized": 74,
+   "problems": 0,
+   "problem_samples": [],
+   "announcements": 0,
+   "seconds": 5.2,
+   "status": "ok",
+   "after_filters": 74,
+   "after_dedupe": 74,
+   "civic_hidden": 72
   },
   "virgin": {
    "label": "Town of Virgin (CivicPlus iCal, mostly meetings)",
@@ -207,7 +225,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 30.4,
+   "seconds": 30.6,
    "status": "ok",
    "after_filters": 9,
    "after_dedupe": 9,
@@ -222,7 +240,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 0.5,
+   "seconds": 1.5,
    "status": "ok",
    "after_filters": 3,
    "after_dedupe": 3,
@@ -237,7 +255,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 4.2,
+   "seconds": 4.9,
    "status": "ok",
    "after_filters": 92,
    "after_dedupe": 86,
@@ -275,13 +293,22 @@
   },
   "page-chamber": {
    "label": "Page-Lake Powell Chamber (iCal)",
-   "status": "failed",
-   "error": "HTTP 429 for https://pagechamber.com/events/?ical=1",
-   "carried_over": 8
+   "endpoint": "https://pagechamber.com/events/?ical=1",
+   "method": "ical",
+   "raw_items": 8,
+   "normalized": 8,
+   "problems": 0,
+   "problem_samples": [],
+   "announcements": 0,
+   "seconds": 6.5,
+   "status": "ok",
+   "after_filters": 8,
+   "after_dedupe": 8,
+   "civic_hidden": 0
   },
   "newsletters": {
    "label": "Event newsletters (project inbox)",
-   "endpoint": "/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/newsletters/inbox",
+   "endpoint": "/workspace/ona/pipeline/newsletters/inbox",
    "method": "newsletter inbox (deterministic)",
    "raw_items": 0,
    "normalized": 0,
@@ -296,7 +323,7 @@
   }
  },
  "per_town": {
-  "St. George": 365,
+  "St. George": 366,
   "Ivins": 326,
   "Cedar City": 143,
   "Hurricane": 127,
@@ -315,11 +342,11 @@
   "LaVerkin": 3,
   "Enoch": 1,
   "Sevier": 1,
-  "Kanarraville": 1,
-  "Toquerville": 1
+  "Toquerville": 1,
+  "Kanarraville": 1
  },
  "per_town_visible": {
-  "St. George": 365,
+  "St. George": 366,
   "Ivins": 326,
   "Cedar City": 114,
   "Hurricane": 114,
@@ -336,9 +363,9 @@
   "LaVerkin": 3,
   "Enoch": 1,
   "Sevier": 1,
+  "Toquerville": 1,
   "Virgin": 1,
-  "Kanarraville": 1,
-  "Toquerville": 1
+  "Kanarraville": 1
  },
  "per_category": {
   "theater-arts": 402,
@@ -347,7 +374,7 @@
   "family-kids": 148,
   "music": 125,
   "learning": 62,
-  "sports": 61,
+  "sports": 62,
   "holiday": 55,
   "festival": 50,
   "market": 48,
@@ -355,12 +382,13 @@
   "food-drink": 7
  },
  "upcoming_14_days": {
-  "all": 226,
-  "visible": 205,
-  "civic_hidden": 21,
+  "all": 319,
+  "visible": 295,
+  "civic_hidden": 24,
   "by_source": {
+   "greater-zion": 87,
    "wc-library": 53,
-   "utah-tech": 39,
+   "utah-tech": 40,
    "visit-cedar-city": 35,
    "springdale": 28,
    "utah-state-parks": 13,
@@ -368,6 +396,7 @@
    "cedar-city": 8,
    "mesquite": 7,
    "st-george": 6,
+   "page-chamber": 2,
    "hv-chamber": 2,
    "hurricane": 2,
    "brian-head": 1,
@@ -375,34 +404,18 @@
   }
  },
  "links": {
-  "checked": 802,
-  "ok": 802,
+  "checked": 1176,
+  "ok": 1176,
   "broken": 0,
   "broken_list": [],
-  "listing_urls": 90,
+  "listing_urls": 91,
   "redirect_wrappers_rejected": "Google or other redirect URLs are rejected at normalize time"
  },
- "failures": [
-  {
-   "source": "greater-zion",
-   "error": "403 Client Error: Forbidden for url: https://events.greaterzion.com/events/?ical=1",
-   "trace": "l_from=\"URL\")\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/adapters/ical_common.py\", line 26, in fetch_ics\n    r = util.get(url)\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/util.py\", line 85, in get\n    raise last\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/util.py\", line 76, in get\n    r.raise_for_status()\n    ~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/.venv/lib/python3.13/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://events.greaterzion.com/events/?ical=1\n"
-  },
-  {
-   "source": "santa-clara",
-   "error": "403 Client Error: Forbidden for url: https://www.santaclarautah.gov/events/?ical=1",
-   "trace": "l_from=\"URL\")\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/adapters/ical_common.py\", line 26, in fetch_ics\n    r = util.get(url)\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/util.py\", line 85, in get\n    raise last\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/util.py\", line 76, in get\n    r.raise_for_status()\n    ~~~~~~~~~~~~~~~~~~^^\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/.venv/lib/python3.13/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.santaclarautah.gov/events/?ical=1\n"
-  },
-  {
-   "source": "page-chamber",
-   "error": "HTTP 429 for https://pagechamber.com/events/?ical=1",
-   "trace": "ame\"], cfg[\"feed\"], default_town=cfg.get(\"default_town\"),\n                                listing_url=cfg.get(\"listing_url\"), keep=keep,\n                                window_days=cfg.get(\"window_days\", 180), max_per_uid=cfg.get(\"max_per_uid\"))\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/adapters/ical_common.py\", line 26, in fetch_ics\n    r = util.get(url)\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/util.py\", line 85, in get\n    raise last\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/util.py\", line 75, in get\n    raise requests.HTTPError(f\"HTTP {r.status_code} for {url}\")\nrequests.exceptions.HTTPError: HTTP 429 for https://pagechamber.com/events/?ical=1\n"
-  }
- ],
+ "failures": [],
  "announcements": 10,
  "locations": {
-  "address": 331,
-  "exact": 897,
-  "town_only": 102
+  "address": 335,
+  "exact": 899,
+  "town_only": 97
  }
 }

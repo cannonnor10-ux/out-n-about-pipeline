@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-05T09:21:17+00:00",
+ "generated_at": "2026-11-05T15:03:07+00:00",
  "count": 1,
  "events": [
   {
@@ -27,7 +27,7 @@
    "external_url": null,
    "source": "mesquite",
    "source_event_id": "/events/yes-we-can---food-drive-2026",
-   "fetched_at": "2026-11-05T09:13:50+00:00",
+   "fetched_at": "2026-11-05T14:54:13+00:00",
    "is_civic": false,
    "civic_reason": null,
    "hidden_by_default": false,
