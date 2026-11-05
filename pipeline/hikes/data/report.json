@@ -1,0 +1,62 @@
+{
+ "generated_at": "2026-11-05T00:38:03-0700",
+ "total": 3783,
+ "shown_candidates": 2309,
+ "hidden": 1474,
+ "hidden_reasons": [
+  [
+   "too short",
+   616
+  ],
+  [
+   "duplicate",
+   273
+  ],
+  [
+   "broken route",
+   269
+  ],
+  [
+   "name looks like a road, connector or urban path",
+   157
+  ],
+  [
+   "named loop but the mapped line does not close, likely partial",
+   58
+  ],
+  [
+   "low data quality",
+   40
+  ],
+  [
+   "legacy record only",
+   26
+  ],
+  [
+   "mapped length N mi conflicts with the earlier list",
+   21
+  ],
+  [
+   "long-distance route section",
+   9
+  ],
+  [
+   "NPS text says N mi, mapped line gives N mi, possible partial line",
+   3
+  ],
+  [
+   "partial",
+   1
+  ],
+  [
+   "mapped line is N mi vs official N mi",
+   1
+  ]
+ ],
+ "new_pending": 12,
+ "public_approved": 0,
+ "legacy_matched": 63,
+ "with_mapped_trailhead": 812,
+ "official_figures": 5,
+ "difficulty_sourced": 1524
+}

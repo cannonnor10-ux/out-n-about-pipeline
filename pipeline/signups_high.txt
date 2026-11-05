@@ -1,0 +1,34 @@
+ 1 | Washington City email news | https://washingtonutah.gov/info/news (city says "Sign up at washingtoncity.org/news", which redirects here) | bot-walled (no email field visible to scripts; confirm in browser) 
+ 2 | Patch AM Washington | https://patch.com/utah/washington-ut/join | simple 
+ 3 | Ivins City newsletter (Mailchimp) | https://mailchi.mp/dd6dedce21cf/ivins-city-newsletter-sign-up-form | simple (Mailchimp, form renders with JS) 
+ 4 | Patch AM Ivins | https://patch.com/utah/ivins-ut/join | simple 
+ 5 | La Verkin City newsletter | https://www.laverkin.gov/home-page/page/la-verkin-city-newsletter | bot-walled (Cloudflare 403) 
+ 6 | Patch AM La Verkin | https://patch.com/utah/la-verkin-ut/join | simple 
+ 7 | Toquerville City text and email | https://www.toquerville.utah.gov/home-page/page/toquerville-city-can-now-text-and-email | bot-walled (Cloudflare 403) 
+ 8 | Patch AM Toquerville | https://patch.com/utah/toquerville-ut/join | simple 
+ 9 | Patch AM Enterprise | https://patch.com/utah/enterprise-ut/join | simple 
+ 10 | Enterprise City newsletter | https://enterpriseutah.org/info/newsletter/ | simple 
+ 30 | Patch AM Beaver | https://patch.com/utah/beaver-ut/join | simple 
+ 31 | Patch AM Kanab | https://patch.com/utah/kanab-ut/join | simple 
+ 32 | Kane County Notify Me | https://www.kane.utah.gov/list.aspx?Mode=Subscribe | notify-me 
+ 34 | Bryce Canyon Country (Garfield County tourism) | https://www.brycecanyoncountry.com/ (newsletter form on the home page) | captcha (Constant Contact) 
+ 35 | Patch AM Panguitch | https://patch.com/utah/panguitch-ut/join | simple 
+ 39 | City of Page communications | https://app.govoutreach.com/pagecityaz/public/communications/subscribe | simple (JS app; confirm in browser) 
+ 41 | Visit Page Lake Powell | https://www.visitpageaz.com/ (Mailchimp form) | simple 
+ 42 | Patch AM Page | https://patch.com/arizona/page-az/join | simple 
+ 47 | Mesquite Chamber newsletter and events | https://www.mesquitenvchamber.com/subscribe-to-our-newsletter-and-events | captcha 
+ 48 | Virgin Valley Voice | https://virginvalleyvoice.com/ (email signup on the home page) | simple 
+ 49 | Patch AM Mesquite | https://patch.com/nevada/mesquite-nv/join | simple 
+ 50 | Patch AM Moapa Valley | https://patch.com/nevada/moapa-valley-nv/join | simple 
+ 54 | Nephi City Notify Me | https://www.nephi.utah.gov/list.aspx?Mode=Subscribe | notify-me 
+ 55 | Patch AM Nephi | https://patch.com/utah/nephi-ut/join | simple 
+ 56 | Sanpete County Notify Me | https://www.sanpetecountyutah.gov/list.aspx?Mode=Subscribe | notify-me 
+ 57 | Ephraim City Notify Me | https://www.ephraim.gov/list.aspx?Mode=Subscribe | notify-me 
+ 59 | Patch AM Richfield | https://patch.com/utah/richfield-ut/join | simple 
+ 61 | Millard County Tourism newsletter | https://visitmillardcounty.com/newsletter/ | captcha (form plugin supports payments; this form showed none, confirm in browser) 
+ 64 | Capitol Reef Country (Wayne County tourism) | https://capitolreefcountry.com/ (newsletter form) | captcha 
+ 67 | Patch AM Price | https://patch.com/utah/price-ut/join | simple 
+ 68 | ETV News (Emery County) | https://etvnews.com/ (email signup) | simple 
+ 70 | Discover Moab newsletter | https://www.discovermoab.com/moabnewsletter/ | captcha 
+ 71 | Moab Sun News, "This Week in Moab" | https://moabsunnews.com/subscribe/ | simple (pick only "This Week in Moab") 
+ 74 | San Juan County Notify Me | https://sanjuancountyut.gov/list.aspx?Mode=Subscribe | notify-me 

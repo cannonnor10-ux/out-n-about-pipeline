@@ -1,0 +1,652 @@
+{
+ "ridb:10000309": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Windy Point Campground",
+  "status": "pending"
+ },
+ "ridb:10000330": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Wild Cow Springs Campground",
+  "status": "pending"
+ },
+ "ridb:10012141": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Westwater Group Site (Ranger Station)",
+  "status": "pending"
+ },
+ "ridb:10048852": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Miller Flat Reservoir Campground",
+  "status": "pending"
+ },
+ "ridb:10074570": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "UPPER PLEASANT CREEK CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:14493": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "King's Bottom Campground",
+  "status": "pending"
+ },
+ "ridb:14507": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "The Ledge Campground",
+  "status": "pending"
+ },
+ "ridb:202130": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Upper Big Bend Campground",
+  "status": "pending"
+ },
+ "ridb:202146": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Dewey Bridge Campground",
+  "status": "pending"
+ },
+ "ridb:202151": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Goose Island Campground",
+  "status": "pending"
+ },
+ "ridb:202152": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Hal Canyon Campground",
+  "status": "pending"
+ },
+ "ridb:202156": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Jaycee Park Campground",
+  "status": "pending"
+ },
+ "ridb:202158": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Grandstaff Campground",
+  "status": "pending"
+ },
+ "ridb:202159": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Oak Grove Campground",
+  "status": "pending"
+ },
+ "ridb:202161": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Windwhistle Campground",
+  "status": "pending"
+ },
+ "ridb:2046": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Wild Cow Springs Campground",
+  "status": "pending"
+ },
+ "ridb:231769": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "William's Bottom Campground",
+  "status": "pending"
+ },
+ "ridb:231915": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "PINE LAKE CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:231916": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "POSEY LAKE CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:231917": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "SINGLETREE",
+  "status": "pending"
+ },
+ "ridb:231920": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "FRYING PAN",
+  "status": "pending"
+ },
+ "ridb:231921": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "MACKINAW",
+  "status": "pending"
+ },
+ "ridb:231923": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "FLAT CANYON",
+  "status": "pending"
+ },
+ "ridb:231924": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "OLD FOLKS FLAT",
+  "status": "pending"
+ },
+ "ridb:232026": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "CEDAR CANYON",
+  "status": "pending"
+ },
+ "ridb:232034": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "DEER HAVEN",
+  "status": "pending"
+ },
+ "ridb:232039": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "DUCK CREEK",
+  "status": "pending"
+ },
+ "ridb:232080": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "PANGUITCH LAKE",
+  "status": "pending"
+ },
+ "ridb:232110": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "TE-AH",
+  "status": "pending"
+ },
+ "ridb:232122": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "WHITE BRIDGE",
+  "status": "pending"
+ },
+ "ridb:232144": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "DAIRY SPRINGS",
+  "status": "pending"
+ },
+ "ridb:232147": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "PINEGROVE",
+  "status": "pending"
+ },
+ "ridb:232194": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "CAVE SPRING",
+  "status": "pending"
+ },
+ "ridb:232253": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "JOES VALLEY RESERVOIR",
+  "status": "pending"
+ },
+ "ridb:232272": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "DEVILS CANYON",
+  "status": "pending"
+ },
+ "ridb:232289": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "LITTLE ELDEN SPRINGS HORSECAMP",
+  "status": "pending"
+ },
+ "ridb:232320": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "PINE FLAT CAMPGROUND WEST",
+  "status": "pending"
+ },
+ "ridb:232405": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "NIZHONI",
+  "status": "pending"
+ },
+ "ridb:232408": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "MANTI COMMUNITY",
+  "status": "pending"
+ },
+ "ridb:232409": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "GOOSEBERRY RESERVOIR",
+  "status": "pending"
+ },
+ "ridb:232410": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "TWELVE MILE FLAT",
+  "status": "pending"
+ },
+ "ridb:232411": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "LAKE HILL",
+  "status": "pending"
+ },
+ "ridb:232412": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "FORKS OF HUNTINGTON",
+  "status": "pending"
+ },
+ "ridb:232413": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "MAPLE CANYON",
+  "status": "pending"
+ },
+ "ridb:232414": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "FERRON RESERVOIR",
+  "status": "pending"
+ },
+ "ridb:232415": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "INDIAN CREEK (UT)",
+  "status": "pending"
+ },
+ "ridb:232416": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Gooseberry Creek Campground",
+  "status": "pending"
+ },
+ "ridb:232445": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "WATCHMAN CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:232489": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "North Rim Campground (AZ)",
+  "status": "pending"
+ },
+ "ridb:233148": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "ROSEBUD ATV",
+  "status": "pending"
+ },
+ "ridb:233149": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "LOWER BOWNS",
+  "status": "pending"
+ },
+ "ridb:233150": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "TASHA EQUESTRIAN",
+  "status": "pending"
+ },
+ "ridb:233152": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "JOES VALLEY PAVILION GROUP SITE A",
+  "status": "pending"
+ },
+ "ridb:233167": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "INDIAN CREEK GUARD STATION",
+  "status": "pending"
+ },
+ "ridb:233168": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "SEELY CREEK GUARD STATION",
+  "status": "pending"
+ },
+ "ridb:233242": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "HULL CABIN",
+  "status": "pending"
+ },
+ "ridb:233385": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "TWIN LAKE CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:233793": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "AVINTAQUIN CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:233796": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "CHUTE GROUP",
+  "status": "pending"
+ },
+ "ridb:233797": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "BIG ROCK GROUP",
+  "status": "pending"
+ },
+ "ridb:233798": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "LITTLE BEAR GROUP",
+  "status": "pending"
+ },
+ "ridb:233846": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "BRIDGES CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:233892": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "POTTERS POND",
+  "status": "pending"
+ },
+ "ridb:233928": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "OLEARY GROUP SITE",
+  "status": "pending"
+ },
+ "ridb:233931": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "BARKER RECREATION AREA",
+  "status": "pending"
+ },
+ "ridb:233955": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "WHITE HORSE LAKE Campground",
+  "status": "pending"
+ },
+ "ridb:233956": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "DOGTOWN LAKE CAMPGROUND AND GROUP",
+  "status": "pending"
+ },
+ "ridb:233957": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "KAIBAB LAKE SITES AND GROUP AREAS",
+  "status": "pending"
+ },
+ "ridb:233992": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "WILLOW LAKE",
+  "status": "pending"
+ },
+ "ridb:234058": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "North Campground (UT)",
+  "status": "pending"
+ },
+ "ridb:234059": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "DEVILS GARDEN CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:234079": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Sunset Campground (UT)",
+  "status": "pending"
+ },
+ "ridb:234171": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "LAKE CANYON REC AREA",
+  "status": "pending"
+ },
+ "ridb:234245": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "GOOSEBERRY ADMIN SITE CABINS",
+  "status": "pending"
+ },
+ "ridb:234257": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Oak Creek Campground (Oak City, UT)",
+  "status": "pending"
+ },
+ "ridb:234265": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "ELKHORN CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:234287": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "MANZANITA.",
+  "status": "pending"
+ },
+ "ridb:234297": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "ADELAIDE CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:234302": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "MAPLE GROVE",
+  "status": "pending"
+ },
+ "ridb:234308": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "SUNGLOW CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:234439": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Spring Valley Cabin & Bunkhouse",
+  "status": "pending"
+ },
+ "ridb:234459": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "FERNOW CABIN",
+  "status": "pending"
+ },
+ "ridb:234488": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Tusayan - Montane",
+  "status": "pending"
+ },
+ "ridb:234528": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "COWPUNCHER GUARD STATION",
+  "status": "pending"
+ },
+ "ridb:234572": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "AQUARIUS RANGER STATION",
+  "status": "pending"
+ },
+ "ridb:234713": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "PINE VALLEY GUARD STATION",
+  "status": "pending"
+ },
+ "ridb:234745": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "DESOLATION GRAY CANYONS SCREEN CABINS",
+  "status": "pending"
+ },
+ "ridb:235138": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "LITTLE RESERVOIR CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:250037": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "ORANGE OLSEN",
+  "status": "pending"
+ },
+ "ridb:250039": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "MILLER FLAT RESERVOIR CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:251535": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Canyonlands National Park Needles District Campground",
+  "status": "pending"
+ },
+ "ridb:251709": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Capitol Reef Group Campground",
+  "status": "pending"
+ },
+ "ridb:251825": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "JUMPUP CABIN",
+  "status": "pending"
+ },
+ "ridb:251834": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Dewey Bridge Group Sites",
+  "status": "pending"
+ },
+ "ridb:251835": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Upper Onion Creek Group Site",
+  "status": "pending"
+ },
+ "ridb:251837": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Lone Mesa Group Sites",
+  "status": "pending"
+ },
+ "ridb:251838": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Horsethief Group Sites",
+  "status": "pending"
+ },
+ "ridb:251839": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "The Ledge Group Sites",
+  "status": "pending"
+ },
+ "ridb:251840": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Ken's Lake Group Sites",
+  "status": "pending"
+ },
+ "ridb:251841": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Goose Island Group Sites",
+  "status": "pending"
+ },
+ "ridb:251842": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Big Bend Group Sites",
+  "status": "pending"
+ },
+ "ridb:251843": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Gold Bar Group Sites",
+  "status": "pending"
+ },
+ "ridb:251941": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Sand Island Group Sites",
+  "status": "pending"
+ },
+ "ridb:252280": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Indian Creek Falls Group Site",
+  "status": "pending"
+ },
+ "ridb:252281": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Creek Pasture Group Site",
+  "status": "pending"
+ },
+ "ridb:253457": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Hittle Bottom Group Site",
+  "status": "pending"
+ },
+ "ridb:255118": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Lower Onion Creek Group Sites",
+  "status": "pending"
+ },
+ "ridb:255278": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Horsethief Campground",
+  "status": "pending"
+ },
+ "ridb:255307": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Lower Onion Creek Campground",
+  "status": "pending"
+ },
+ "ridb:255308": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Upper Onion Creek Campground",
+  "status": "pending"
+ },
+ "ridb:256895": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Bitter Creek Overlook Camping Area",
+  "status": "pending"
+ },
+ "ridb:256945": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Equestrian Campground",
+  "status": "pending"
+ },
+ "ridb:256956": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Hatch Point Campground",
+  "status": "pending"
+ },
+ "ridb:256959": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Sids Mountain Wilderness - The Wedge",
+  "status": "pending"
+ },
+ "ridb:257007": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Superbowl Group Site",
+  "status": "pending"
+ },
+ "ridb:257029": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Temple Mountain Campground East",
+  "status": "pending"
+ },
+ "ridb:257030": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Temple Moutain Campground West",
+  "status": "pending"
+ },
+ "ridb:257133": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Rock Castle Camping Area",
+  "status": "pending"
+ },
+ "ridb:257157": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Lonesome Beaver Campground",
+  "status": "pending"
+ },
+ "ridb:257158": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Starr Spring Campground",
+  "status": "pending"
+ },
+ "ridb:257159": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "McMillan Spring Campground",
+  "status": "pending"
+ },
+ "ridb:261735": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Stateline Campground",
+  "status": "pending"
+ },
+ "ridb:264749": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Lockett Meadow Campground",
+  "status": "pending"
+ },
+ "ridb:266144": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Sand Flats Recreation Area Group Campsites",
+  "status": "pending"
+ },
+ "ridb:272101": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "Jericho Campground and Picnic Area",
+  "status": "pending"
+ },
+ "ridb:272245": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "FRUITA CAMPGROUND",
+  "status": "pending"
+ },
+ "ridb:272266": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "SOUTH CAMPGROUND (UT)",
+  "status": "pending"
+ },
+ "ridb:273377": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "MAMMOTH CABIN",
+  "status": "pending"
+ },
+ "ridb:273759": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "SPRUCES CAMPGROUND (DIXIE NF)",
+  "status": "pending"
+ },
+ "ridb:273822": {
+  "first_seen": "2026-11-04T13:50:56-0700",
+  "name": "NAVAJO LAKE CAMPGROUND",
+  "status": "pending"
+ }
+}

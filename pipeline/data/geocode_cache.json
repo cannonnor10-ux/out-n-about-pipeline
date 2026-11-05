@@ -1,0 +1,1226 @@
+{
+ "census|00 in, kanab, ut 84741": null,
+ "census|1 zion, springdale, ut 84767": null,
+ "census|10 a.m. to noon, hurricane, ut 84737": null,
+ "census|10 n main, cedar city, ut 84720": {
+  "lat": 37.677536165985,
+  "lon": -113.061590911472,
+  "matched": "10 N MAIN ST, CEDAR CITY, UT, 84720"
+ },
+ "census|10 n. main, cedar city, ut 84720": {
+  "lat": 37.677536165985,
+  "lon": -113.061590911472,
+  "matched": "10 N MAIN ST, CEDAR CITY, UT, 84720"
+ },
+ "census|10 s 600 w, parowan, ut 84761": {
+  "lat": 37.841330922095,
+  "lon": -112.83988802272,
+  "matched": "10 S 600 W, PAROWAN, UT, 84761"
+ },
+ "census|100 lakeshore, page, az 86040": null,
+ "census|100 n 100 w, ivins, ut 84738": {
+  "lat": 37.170030325123,
+  "lon": -113.681841434659,
+  "matched": "100 N 100 W, IVINS, UT, 84738"
+ },
+ "census|100 s main, laverkin, ut 84745": {
+  "lat": 37.199364150066,
+  "lon": -113.269697212435,
+  "matched": "100 S MAIN ST, LA VERKIN, UT, 84745"
+ },
+ "census|100 w center st, cedar city, ut 84720": {
+  "lat": 37.677376104223,
+  "lon": -113.063496667332,
+  "matched": "100 W CENTER ST, CEDAR CITY, UT, 84720"
+ },
+ "census|100 w. old mill rd, mesquite, nv 89027": {
+  "lat": 36.80917563444,
+  "lon": -114.069366916814,
+  "matched": "100 W OLD MILL RD, MESQUITE, NV, 89027"
+ },
+ "census|1002 snow, ivins, ut 84738": null,
+ "census|102 w. old mill road, mesquite, nv 89027": {
+  "lat": 36.8091817934,
+  "lon": -114.069416886222,
+  "matched": "102 W OLD MILL RD, MESQUITE, NV, 89027"
+ },
+ "census|105 n 100 e, cedar city, ut 84720": {
+  "lat": 37.538352909922,
+  "lon": -113.180845670058,
+  "matched": "105 N 100 E, CEDAR CITY, UT, 84720"
+ },
+ "census|105 north 100 east, cedar city, ut 84720": {
+  "lat": 37.538352909922,
+  "lon": -113.180845670058,
+  "matched": "105 N 100 E, CEDAR CITY, UT, 84720"
+ },
+ "census|109 s 800 w, cedar city, ut 84720": {
+  "lat": 37.679096007856,
+  "lon": -113.073933059287,
+  "matched": "109 N 800 W, CEDAR CITY, UT, 84720"
+ },
+ "census|11 s cross, cedar city, ut 84720": null,
+ "census|110 w 535 s, cedar city, ut 84720": {
+  "lat": 37.667971060405,
+  "lon": -113.064060934095,
+  "matched": "110 W 535 S, CEDAR CITY, UT, 84720"
+ },
+ "census|1100 tuacahn, ivins, ut 84738": {
+  "lat": 37.187838869668,
+  "lon": -113.657017418405,
+  "matched": "1100 TUACAHN DR, IVINS, UT, 84738"
+ },
+ "census|111 n 100 e, washington city, ut": {
+  "lat": 37.131807772138,
+  "lon": -113.508260820412,
+  "matched": "111 N 100 E, WASHINGTON, UT, 84780"
+ },
+ "census|111 north 100 east, washington city, ut 84780": {
+  "lat": 37.131807772138,
+  "lon": -113.508260820412,
+  "matched": "111 N 100 E, WASHINGTON, UT, 84780"
+ },
+ "census|1144 n 2400 w, hurricane, ut 84770": null,
+ "census|1162 w 3000 s, hurricane, ut 84737": {
+  "lat": 37.126810402543,
+  "lon": -113.313269776282,
+  "matched": "1162 3000 S, HURRICANE, UT, 84737"
+ },
+ "census|121 w tabernacle, st. george, ut 84770": {
+  "lat": 37.108150754965,
+  "lon": -113.585905342365,
+  "matched": "121 W TABERNACLE, ST GEORGE, UT, 84770"
+ },
+ "census|126 lion, springdale, ut 84767": null,
+ "census|1294 s interstate, cedar city, ut 84720": {
+  "lat": 37.656115001689,
+  "lon": -113.080673578025,
+  "matched": "1294 S INTERSTATE DR, CEDAR CITY, UT, 84720"
+ },
+ "census|13 s 300 w, cedar city, ut 84720": {
+  "lat": 37.675927902614,
+  "lon": -113.066821524871,
+  "matched": "13 S 300 W, CEDAR CITY, UT, 84720"
+ },
+ "census|133 s 400 e, cedar city, ut 84720": {
+  "lat": 37.675058493603,
+  "lon": -113.054764091014,
+  "matched": "133 S 400 E, CEDAR CITY, UT, 84720"
+ },
+ "census|1449 n 1400 w, st. george, ut 84770": {
+  "lat": 37.132382739918,
+  "lon": -113.615166058289,
+  "matched": "1449 W 1400 N, ST GEORGE, UT, 84770"
+ },
+ "census|145 north 100 east, st. george, ut 84770": {
+  "lat": 37.11067513855,
+  "lon": -113.581234565405,
+  "matched": "145 N 100 E, ST GEORGE, UT, 84770"
+ },
+ "census|147 n 870 w, hurricane, ut 84737": {
+  "lat": 37.178562534237,
+  "lon": -113.304578268459,
+  "matched": "147 N 870 W, HURRICANE, UT, 84737"
+ },
+ "census|147 n 870 west, hurricane, ut 84737": {
+  "lat": 37.178562534237,
+  "lon": -113.304578268459,
+  "matched": "147 N 870 W, HURRICANE, UT, 84737"
+ },
+ "census|150 n. yucca st., mesquite, nv 89027": {
+  "lat": 36.80596093154,
+  "lon": -114.067940895454,
+  "matched": "150 N YUCCA ST, MESQUITE, NV, 89027"
+ },
+ "census|150 n. yucca street, mesquite, nv 89027": {
+  "lat": 36.80596093154,
+  "lon": -114.067940895454,
+  "matched": "150 N YUCCA ST, MESQUITE, NV, 89027"
+ },
+ "census|155 s. university ave., st. george, ut 84770": null,
+ "census|16 s main, parowan, ut 84761": {
+  "lat": 37.842538246204,
+  "lon": -112.82755315745,
+  "matched": "16 MAIN ST, PAROWAN, UT, 84761"
+ },
+ "census|1642 e middleton, st. george, ut": {
+  "lat": 37.122532139537,
+  "lon": -113.547329269776,
+  "matched": "1642 E MIDDLETON DR, ST GEORGE, UT, 84770"
+ },
+ "census|166 w 1925 n, cedar city, ut 84721": {
+  "lat": 37.712356751211,
+  "lon": -113.066774506748,
+  "matched": "166 W 1925 N, CEDAR CITY, UT, 84721"
+ },
+ "census|168 n main, parowan, ut 84761": {
+  "lat": 37.84534918434,
+  "lon": -112.827604454046,
+  "matched": "168 N MAIN ST, PAROWAN, UT, 84761"
+ },
+ "census|170 e fiddlers, cedar city, ut 84721": {
+  "lat": 37.711840994797,
+  "lon": -113.059192347546,
+  "matched": "170 E FIDDLERS CANYON RD, CEDAR CITY, UT, 84721"
+ },
+ "census|1770 e red cliffs, st. george, ut 84790": {
+  "lat": 37.117762335239,
+  "lon": -113.546336007663,
+  "matched": "1770 RED CLIFFS DR, ST GEORGE, UT, 84790"
+ },
+ "census|1835 convention, st. george, ut 84790": {
+  "lat": 37.078073707357,
+  "lon": -113.583393803461,
+  "matched": "1835 S CONVENTION CENTER DR, ST GEORGE, UT, 84790"
+ },
+ "census|18630 goblin, green river, ut 84525": null,
+ "census|2025 white, st. george, ut": null,
+ "census|2026 in, cedar city, ut 84720": null,
+ "census|2026 suu signature, cedar city, ut 84720": null,
+ "census|2027 in, cedar city, ut 84720": null,
+ "census|2090 w royal hunte, cedar city, ut 84720": {
+  "lat": 37.659964896802,
+  "lon": -113.089194130299,
+  "matched": "2090 ROYAL HUNT DR, CEDAR CITY, UT, 84720"
+ },
+ "census|2111 n main, cedar city, ut 84721": {
+  "lat": 37.715553331903,
+  "lon": -113.060004109282,
+  "matched": "2111 N MAIN ST, CEDAR CITY, UT, 84721"
+ },
+ "census|220 n 200 e, st. george, ut 84770": {
+  "lat": 37.111909790871,
+  "lon": -113.578954870908,
+  "matched": "220 N 200 ST E, ST GEORGE, UT, 84770"
+ },
+ "census|221 paradise, springdale, ut 84767": null,
+ "census|2232 n main, cedar city, ut 84721": {
+  "lat": 37.71710636235,
+  "lon": -113.05940380117,
+  "matched": "2232 N MAIN ST, CEDAR CITY, UT, 84721"
+ },
+ "census|225 s 700 e, st. george, ut 84770": {
+  "lat": 37.104300917724,
+  "lon": -113.568402194974,
+  "matched": "225 S 700 E, ST GEORGE, UT, 84770"
+ },
+ "census|225 south university ave, st. george, ut 84770": null,
+ "census|2322 w 4375 n, cedar city, ut 84721": {
+  "lat": 37.7567806647,
+  "lon": -113.092966736306,
+  "matched": "2322 W 4375 N, CEDAR CITY, UT, 84721"
+ },
+ "census|255 south 700 east, st. george, ut 84770": {
+  "lat": 37.103804554415,
+  "lon": -113.568420779422,
+  "matched": "255 S 700 E, ST GEORGE, UT, 84770"
+ },
+ "census|26 n 100 e, kanab, ut 84741": {
+  "lat": 37.048362199142,
+  "lon": -112.526328549893,
+  "matched": "26 N 100 E, KANAB, UT, 84741"
+ },
+ "census|2603 santa clara dr, santa clara, ut 84765": {
+  "lat": 37.129275474025,
+  "lon": -113.645348593886,
+  "matched": "2603 SANTA CLARA DR, SANTA CLARA, UT, 84765"
+ },
+ "census|27 n 200 e, ivins, ut 84738": {
+  "lat": 37.16900863032,
+  "lon": -113.675078373903,
+  "matched": "27 N 200 E, IVINS, UT, 84738"
+ },
+ "census|300 s main, ivins, ut 84738": {
+  "lat": 37.162877693896,
+  "lon": -113.679557640828,
+  "matched": "300 S MAIN ST, IVINS, UT, 84738"
+ },
+ "census|300 south 400 east, st. george, ut 84770": {
+  "lat": 37.103022162081,
+  "lon": -113.574884172178,
+  "matched": "300 S 400 E, ST GEORGE, UT, 84770"
+ },
+ "census|303 n 100 e, cedar city, ut 84721": {
+  "lat": 37.682740872102,
+  "lon": -113.060181420182,
+  "matched": "303 N 100 E, CEDAR CITY, UT, 84721"
+ },
+ "census|3052 n iron, cedar city, ut 84721": null,
+ "census|307 n bluff st., st. george, ut 84770": {
+  "lat": 37.113614786344,
+  "lon": -113.595544861361,
+  "matched": "307 N BLUFF ST, ST GEORGE, UT, 84770"
+ },
+ "census|312 west mesquite, mesquite, nv 89027": {
+  "lat": 36.803936691254,
+  "lon": -114.073539443312,
+  "matched": "312 W MESQUITE BLVD, MESQUITE, NV, 89027"
+ },
+ "census|320 n main, laverkin, ut 84745": {
+  "lat": 37.207780181656,
+  "lon": -113.269627933201,
+  "matched": "320 N MAIN ST, LA VERKIN, UT, 84745"
+ },
+ "census|325 s 700 e, st. george, ut 84770": {
+  "lat": 37.102598931282,
+  "lon": -113.568445087648,
+  "matched": "325 S 700 E, ST GEORGE, UT, 84770"
+ },
+ "census|329 s hwy, brian head, ut 84719": null,
+ "census|3308 n bulldog rd, enoch, ut 84721": {
+  "lat": 37.736739672856,
+  "lon": -113.073877396431,
+  "matched": "3308 BULLDOG RD, ENOCH, UT, 84721"
+ },
+ "census|333 n sandhill blvd, mesquite, nv 89027": {
+  "lat": 36.808531987953,
+  "lon": -114.064487818409,
+  "matched": "333 N SANDHILL BLVD, MESQUITE, NV, 89027"
+ },
+ "census|333 n. sandhill blvd., mesquite, nv 89027": {
+  "lat": 36.808531987953,
+  "lon": -114.064487818409,
+  "matched": "333 N SANDHILL BLVD, MESQUITE, NV, 89027"
+ },
+ "census|3351 sand hollow, hurricane, ut 84737": {
+  "lat": 37.111819954564,
+  "lon": -113.392611358052,
+  "matched": "3351 SAND HOLLOW RD, HURRICANE, UT, 84737"
+ },
+ "census|3400 s washington, washington city, ut 84780": null,
+ "census|35 s 300 w, cedar city, ut 84720": {
+  "lat": 37.675686285632,
+  "lon": -113.066816321798,
+  "matched": "35 S 300 W, CEDAR CITY, UT, 84720"
+ },
+ "census|350 community center drive, washington city, ut 84780": {
+  "lat": 37.135266943929,
+  "lon": -113.500448752941,
+  "matched": "350 COMMUNITY CENTER DR, WASHINGTON, UT, 84780"
+ },
+ "census|350 east 700 south, st. george, ut 84770": {
+  "lat": 37.096264562001,
+  "lon": -113.575924104842,
+  "matched": "350 E 700 S, ST GEORGE, UT, 84770"
+ },
+ "census|350 w university blvd, cedar city, ut 84720": null,
+ "census|351 w university blvd, cedar city, ut 84720": null,
+ "census|351 w university blvd, cedar city, ut 84721": null,
+ "census|375 e. red hills, st. george, ut 84770": null,
+ "census|3820 clear creek canyon, sevier, ut": {
+  "lat": 38.57918282875,
+  "lon": -112.321403596332,
+  "matched": "3820 W CLEAR CREEK CANYON RD, SEVIER, UT, 84766"
+ },
+ "census|389 n 100 w, cedar city, ut 84721": {
+  "lat": 37.684205371603,
+  "lon": -113.063608294684,
+  "matched": "389 N 100 W, CEDAR CITY, UT, 84721"
+ },
+ "census|40 main, virgin, ut 84779": {
+  "lat": 37.201113059179,
+  "lon": -113.187382653393,
+  "matched": "40 MAIN ST, VIRGIN, UT, 84779"
+ },
+ "census|425 w center street, toquerville, ut 84774": {
+  "lat": 37.249247219944,
+  "lon": -113.290753633857,
+  "matched": "425 W CENTER ST, TOQUERVILLE, UT, 84774"
+ },
+ "census|4326 n 2100 e, cedar city, ut 84721": {
+  "lat": 37.757041861653,
+  "lon": -113.016214245707,
+  "matched": "4326 2100 E, CEDAR CITY, UT, 84721"
+ },
+ "census|47 east 200 north, st. george, ut 84770": {
+  "lat": 37.111634079156,
+  "lon": -113.581869115748,
+  "matched": "47 E 200 N, ST GEORGE, UT, 84770"
+ },
+ "census|475 donlee, st. george, ut 84770": {
+  "lat": 37.097222316934,
+  "lon": -113.594134931307,
+  "matched": "475 S DONLEE DR, ST GEORGE, UT, 84770"
+ },
+ "census|50 north main, washington city, ut 84780": {
+  "lat": 37.132161858261,
+  "lon": -113.509795670947,
+  "matched": "50 N MAIN ST, WASHINGTON, UT, 84780"
+ },
+ "census|50 south main, st. george, ut 84770": {
+  "lat": 37.107339166168,
+  "lon": -113.583390347228,
+  "matched": "50 S MAIN ST, ST GEORGE, UT, 84770"
+ },
+ "census|505 hope, hurricane, ut 84737": null,
+ "census|526 w 600 north, hurricane, ut 84737": {
+  "lat": 37.185244119253,
+  "lon": -113.297578400586,
+  "matched": "526 W 600 N, HURRICANE, UT, 84737"
+ },
+ "census|5500 700 south, hurricane, ut 84737": null,
+ "census|5500 w. 700 s., hurricane, ut 84737": null,
+ "census|5662 w clubhouse, hurricane, ut 84737": null,
+ "census|5662 w. clubhouse, hurricane, ut 84737": null,
+ "census|598 voll st, green river, ut": null,
+ "census|600 clubhouse, page, az 86040": {
+  "lat": 36.92517584948,
+  "lon": -111.467844528592,
+  "matched": "600 CLUBHOUSE DR, PAGE, AZ, 86040"
+ },
+ "census|63 s 100 w, hurricane, ut 84737": {
+  "lat": 37.175640447419,
+  "lon": -113.289920559751,
+  "matched": "63 S 100 W, HURRICANE, UT, 84737"
+ },
+ "census|635 n main, cedar city, ut 84720": {
+  "lat": 37.665633959692,
+  "lon": -113.064380705724,
+  "matched": "635 S MAIN ST, CEDAR CITY, UT, 84720"
+ },
+ "census|635 n main, cedar city, ut 84721": {
+  "lat": 37.688374947783,
+  "lon": -113.061900799769,
+  "matched": "635 N MAIN ST, CEDAR CITY, UT, 84721"
+ },
+ "census|646 w 600 n, hurricane, ut 84737": {
+  "lat": 37.18525276099,
+  "lon": -113.302229422786,
+  "matched": "646 W 600 N, HURRICANE, UT, 84737"
+ },
+ "census|663 w. 900 s, hurricane, ut 84737": null,
+ "census|68 east tabernacle, st. george, ut 84770": {
+  "lat": 37.108129657466,
+  "lon": -113.581870595745,
+  "matched": "68 E TABERNACLE, ST GEORGE, UT, 84770"
+ },
+ "census|6843 w 1800 n, cedar city, ut 84721": null,
+ "census|685 n main, cedar city, ut 84721": {
+  "lat": 37.689130354312,
+  "lon": -113.06190637199,
+  "matched": "685 N MAIN ST, CEDAR CITY, UT, 84721"
+ },
+ "census|70 n 200 w, cedar city, ut 84720": {
+  "lat": 37.678152875916,
+  "lon": -113.065113408602,
+  "matched": "70 N 200 W, CEDAR CITY, UT, 84720"
+ },
+ "census|75 e telegraph st, washington city, ut 84780": {
+  "lat": 37.13033452905,
+  "lon": -113.508649013417,
+  "matched": "75 E TELEGRAPH ST, WASHINGTON, UT, 84780"
+ },
+ "census|75 east telegraph street, washington city, ut 84780": {
+  "lat": 37.13033452905,
+  "lon": -113.508649013417,
+  "matched": "75 E TELEGRAPH ST, WASHINGTON, UT, 84780"
+ },
+ "census|75 w telegraph st, washington city, ut 84780": {
+  "lat": 37.130225373032,
+  "lon": -113.511091418632,
+  "matched": "75 W TELEGRAPH ST, WASHINGTON, UT, 84780"
+ },
+ "census|820 akoya pearl st., st. george, ut 84790": null,
+ "census|820 valley view, mesquite, nv 89027": {
+  "lat": 36.814015787687,
+  "lon": -114.053435440438,
+  "matched": "820 VALLEY VIEW DR, MESQUITE, NV, 89027"
+ },
+ "census|820 west akoya pearl st., st. george, ut 84790": null,
+ "census|840 e. hafen, mesquite, nv 89027": {
+  "lat": 36.796615776681,
+  "lon": -114.095608011377,
+  "matched": "840 HAFEN LN, MESQUITE, NV, 89027"
+ },
+ "census|881 coyote, ivins, ut 84738": null,
+ "census|897 zion, springdale, ut 84767": null,
+ "census|905 south main, st. george, ut 84790": null,
+ "census|913 s main, cedar city, ut 84720": {
+  "lat": 37.661651921884,
+  "lon": -113.06949972323,
+  "matched": "913 S MAIN ST, CEDAR CITY, UT, 84720"
+ },
+ "census|950 w. mesquite, mesquite, nv 89027": {
+  "lat": 36.803752474896,
+  "lon": -114.099329996574,
+  "matched": "950 W MESQUITE BLVD, MESQUITE, NV, 89027"
+ },
+ "census|965 s washington, washington city, ut 84780": null,
+ "census|97 w center st, cedar city, ut 84720": {
+  "lat": 37.677261721227,
+  "lon": -113.063318555145,
+  "matched": "97 W CENTER ST, CEDAR CITY, UT, 84720"
+ },
+ "census|99 s 1100 w, cedar city, ut 84720": null,
+ "nominatim|00 in, kanab, ut 84741": null,
+ "nominatim|1 zion, springdale, ut 84767": {
+  "lat": 37.2001074,
+  "lon": -112.9869151,
+  "matched": "Zion Canyon Visitor Center, 1, Zion Park Boulevard, Springdale, Washington County, Utah, 84767, United States",
+  "osm_class": "information",
+  "osm_type": "office"
+ },
+ "nominatim|10 a.m. to noon, hurricane, ut 84737": null,
+ "nominatim|100 lakeshore, page, az 86040": null,
+ "nominatim|1144 n 2400 w, hurricane, ut 84770": {
+  "lat": 37.1379332,
+  "lon": -113.3014383,
+  "matched": "West 2400 South, Hurricane, Washington County, Utah, 84737, United States",
+  "osm_class": "highway",
+  "osm_type": "residential"
+ },
+ "nominatim|126 lion, springdale, ut 84767": {
+  "lat": 37.1953949,
+  "lon": -112.9983122,
+  "matched": "Springdale Library, 126, Lion Boulevard, Springdale, Washington County, Utah, 84767, United States",
+  "osm_class": "amenity",
+  "osm_type": "library"
+ },
+ "nominatim|155 s. university ave., st. george, ut 84770": {
+  "lat": 37.1103165,
+  "lon": -113.5684606,
+  "matched": "University Avenue, St. George, Washington County, Utah, 84771, United States",
+  "osm_class": "highway",
+  "osm_type": "unclassified"
+ },
+ "nominatim|18630 goblin, green river, ut 84525": null,
+ "nominatim|2025 white, st. george, ut": {
+  "lat": 37.0065277,
+  "lon": -113.5540818,
+  "matched": "White Canyon, St. George, Washington County, Utah, United States",
+  "osm_class": "landuse",
+  "osm_type": "residential"
+ },
+ "nominatim|2026 in, cedar city, ut 84720": null,
+ "nominatim|2026 suu signature, cedar city, ut 84720": null,
+ "nominatim|2027 in, cedar city, ut 84720": null,
+ "nominatim|221 paradise, springdale, ut 84767": {
+  "lat": 37.1915683,
+  "lon": -112.9998749,
+  "matched": "South Paradise Road, Springdale, Washington County, Utah, 84767, United States",
+  "osm_class": "highway",
+  "osm_type": "residential"
+ },
+ "nominatim|225 south university ave, st. george, ut 84770": {
+  "lat": 37.1030099,
+  "lon": -113.5653354,
+  "matched": "Utah Tech University, 225, University Avenue, St. George, Washington County, Utah, 84771, United States",
+  "osm_class": "amenity",
+  "osm_type": "university"
+ },
+ "nominatim|375 e. red hills, st. george, ut 84770": {
+  "lat": 37.1330396,
+  "lon": -113.5864119,
+  "matched": "Red Hills Parkway, St. George, Washington County, Utah, 84770, United States",
+  "osm_class": "highway",
+  "osm_type": "primary"
+ },
+ "nominatim|505 hope, hurricane, ut 84737": {
+  "lat": 37.159764,
+  "lon": -113.3842959,
+  "matched": "Utah Prep Academy, 505, South Hope Circle, Hurricane, Washington County, Utah, 84737, United States",
+  "osm_class": "building",
+  "osm_type": "school"
+ },
+ "nominatim|5500 700 south, hurricane, ut 84737": {
+  "lat": 37.1433453,
+  "lon": -113.3010279,
+  "matched": "South 700 West, Hurricane, Washington County, Utah, 84737, United States",
+  "osm_class": "highway",
+  "osm_type": "unclassified"
+ },
+ "nominatim|5500 w. 700 s., hurricane, ut 84737": {
+  "lat": 37.1171912,
+  "lon": -113.4120807,
+  "matched": "5500 West, Hurricane, Washington County, Utah, United States",
+  "osm_class": "highway",
+  "osm_type": "residential"
+ },
+ "nominatim|5662 w clubhouse, hurricane, ut 84737": {
+  "lat": 37.1178837,
+  "lon": -113.4115879,
+  "matched": "Sand Hollow Resort, 5662, West Clubhouse Drive, Hurricane, Washington County, Utah, 84737, United States",
+  "osm_class": "leisure",
+  "osm_type": "resort"
+ },
+ "nominatim|5662 w. clubhouse, hurricane, ut 84737": {
+  "lat": 37.1178837,
+  "lon": -113.4115879,
+  "matched": "Sand Hollow Resort, 5662, West Clubhouse Drive, Hurricane, Washington County, Utah, 84737, United States",
+  "osm_class": "leisure",
+  "osm_type": "resort"
+ },
+ "nominatim|598 voll st, green river, ut": null,
+ "nominatim|663 w. 900 s, hurricane, ut 84737": {
+  "lat": 37.1750272,
+  "lon": -113.289888,
+  "matched": "Hurricane, Washington County, Utah, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|820 akoya pearl st., st. george, ut 84790": {
+  "lat": 37.013762,
+  "lon": -113.6011233,
+  "matched": "Akoya Pearl Road, Sun River, St. George, Washington County, Utah, 84730, United States",
+  "osm_class": "highway",
+  "osm_type": "residential"
+ },
+ "nominatim|820 west akoya pearl st., st. george, ut 84790": null,
+ "nominatim|897 zion, springdale, ut 84767": {
+  "lat": 37.1886513,
+  "lon": -112.9988551,
+  "matched": "Porter's, 897, Zion Park Boulevard, Springdale, Washington County, Utah, 84767, United States",
+  "osm_class": "amenity",
+  "osm_type": "restaurant"
+ },
+ "nominatim|905 south main, st. george, ut 84790": {
+  "lat": 37.0914781,
+  "lon": -113.5833101,
+  "matched": "905, Main Street, Bloomington Hills, St. George, Washington County, Utah, 84770, United States",
+  "osm_class": "place",
+  "osm_type": "house"
+ },
+ "nominatim|965 s washington, washington city, ut 84780": null,
+ "nominatim|america first event center, cedar city, utah": null,
+ "nominatim|america first performing arts center (afpac), st. george, utah": null,
+ "nominatim|bowman's cowboy kitchen, cedar city, utah": null,
+ "nominatim|brian head resort, brian head, utah": {
+  "lat": 37.7019016,
+  "lon": -112.8504016,
+  "matched": "Brian Head Resort, 329, Snowshoe Village Road, Brian Head, Iron County, Utah, 84719, United States",
+  "osm_class": "leisure",
+  "osm_type": "resort"
+ },
+ "nominatim|brian head, utah": {
+  "lat": 37.6927551,
+  "lon": -112.850776,
+  "matched": "Brian Head, Iron County, Utah, 84719, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|burns arena, st. george, utah": {
+  "lat": 37.1015093,
+  "lon": -113.5670344,
+  "matched": "Burns Arena, Palm Street, St. George, Washington County, Utah, 84771, United States",
+  "osm_class": "leisure",
+  "osm_type": "stadium"
+ },
+ "nominatim|canyon community center, springdale, utah": null,
+ "nominatim|canyon park west, cedar city, utah": null,
+ "nominatim|canyon view high school, cedar city, utah": {
+  "lat": 37.7143138,
+  "lon": -113.0636822,
+  "matched": "Canyon View High School, 280 West, Cedar City, Iron County, Utah, 84721, United States",
+  "osm_class": "amenity",
+  "osm_type": "school"
+ },
+ "nominatim|casablanca resort and casino, mesquite, nevada": null,
+ "nominatim|cedar city aquatic center & leisure services, cedar city, utah": null,
+ "nominatim|cedar city cemetery, cedar city, utah": {
+  "lat": 37.6911539,
+  "lon": -113.0644231,
+  "matched": "Cedar City Cemetery, Cedar City, Iron County, Utah, United States",
+  "osm_class": "landuse",
+  "osm_type": "cemetery"
+ },
+ "nominatim|cedar city downtown, cedar city, utah": null,
+ "nominatim|cedar city farmers market, cedar city, utah": null,
+ "nominatim|cedar city library, cedar city, utah": {
+  "lat": 37.6824599,
+  "lon": -113.0606281,
+  "matched": "Cedar City Library in the Park, 303 N, 100 East, Cedar City, Iron County, Utah, 84720, United States",
+  "osm_class": "amenity",
+  "osm_type": "library"
+ },
+ "nominatim|cedar city ut 84720, cedar city, utah": {
+  "lat": 37.6748541,
+  "lon": -113.0731048,
+  "matched": "Southern Utah University, 351, 800 West, Cedar City, Iron County, Utah, 84720, United States",
+  "osm_class": "amenity",
+  "osm_type": "university"
+ },
+ "nominatim|cedar city, utah": {
+  "lat": 37.6774238,
+  "lon": -113.061827,
+  "matched": "Cedar City, Iron County, Utah, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|cedar fun center, cedar city, utah": null,
+ "nominatim|center for the arts at kayenta, ivins, utah": {
+  "lat": 37.1842838,
+  "lon": -113.7070371,
+  "matched": "Center for the Arts at Kayenta, 881, Coyote Gulch Court, Kayenta, Ivins, Washington County, Utah, 84738, United States",
+  "osm_class": "amenity",
+  "osm_type": "arts_centre"
+ },
+ "nominatim|city council chambers, cedar city, utah": null,
+ "nominatim|city hall will be closed on december 25, cedar city, utah": null,
+ "nominatim|city hall will be closed on january 1, cedar city, utah": null,
+ "nominatim|city hall will be closed on november 11, cedar city, utah": null,
+ "nominatim|city hall will be closed on november 26-27, cedar city, utah": null,
+ "nominatim|community center & splash pad, hurricane, utah": null,
+ "nominatim|community center park, hurricane, utah": {
+  "lat": 37.1755799,
+  "lon": -113.2890631,
+  "matched": "Community Center Park, Hurricane, Washington County, Utah, United States",
+  "osm_class": "leisure",
+  "osm_type": "park"
+ },
+ "nominatim|community room (santa clara library), santa clara, utah": null,
+ "nominatim|conference room (hildale library), hildale, utah": null,
+ "nominatim|cooper (brooks) field (cooper), st. george, utah": null,
+ "nominatim|council chambers, washington city, utah": null,
+ "nominatim|courtyard by marriott, cedar city, utah": {
+  "lat": 37.6548562,
+  "lon": -113.0805658,
+  "matched": "Courtyard Cedar City, 1294 S, Interstate Drive, Cedar City, Iron County, Utah, 84720, United States",
+  "osm_class": "tourism",
+  "osm_type": "hotel"
+ },
+ "nominatim|crosby family confluence park, st. george, utah": null,
+ "nominatim|cross hollow event center / diamond z arena, cedar city, utah": null,
+ "nominatim|desert color trail park, st. george, utah": null,
+ "nominatim|dixie convention center, st. george, utah": {
+  "lat": 37.0771263,
+  "lon": -113.5822024,
+  "matched": "Dixie Center, 1835, South Convention Center Drive, Bloomington Hills, St. George, Washington County, Utah, 84790, United States",
+  "osm_class": "amenity",
+  "osm_type": "conference_centre"
+ },
+ "nominatim|dixie high school, st. george, utah": {
+  "lat": 37.095227,
+  "lon": -113.5781081,
+  "matched": "Dixie High School, Flood Street, St. George, Washington County, Utah, 84771, United States",
+  "osm_class": "amenity",
+  "osm_type": "school"
+ },
+ "nominatim|dolores dore eccles fine arts center, st. george, utah": null,
+ "nominatim|downtown la verkin, laverkin, utah": null,
+ "nominatim|eccles coliseum, cedar city, utah": {
+  "lat": 37.6757601,
+  "lon": -113.0770849,
+  "matched": "Eccles Coliseum, 1150 West, Cedar City, Iron County, Utah, 84720, United States",
+  "osm_class": "leisure",
+  "osm_type": "stadium"
+ },
+ "nominatim|eccles fine arts center (eccles), st. george, utah": null,
+ "nominatim|eccles fine arts center, st. george, utah": {
+  "lat": 37.1052415,
+  "lon": -113.5673802,
+  "matched": "Eccles Fine Arts Center, University Avenue, St. George, Washington County, Utah, 84771, United States",
+  "osm_class": "building",
+  "osm_type": "university"
+ },
+ "nominatim|electric theater, st. george, utah": null,
+ "nominatim|encampment mall north (emno), st. george, utah": null,
+ "nominatim|enoch, utah": {
+  "lat": 37.7645078,
+  "lon": -113.0443515,
+  "matched": "Enoch, Iron County, Utah, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|festival city farmers market, cedar city, utah": null,
+ "nominatim|festival hall / heritage center conference center, cedar city, utah": null,
+ "nominatim|festival hall / heritage conference center, cedar city, utah": null,
+ "nominatim|fisher family farm, hurricane, utah": null,
+ "nominatim|forsyth community room a (st. george library), st. george, utah": null,
+ "nominatim|fractured lands / fractured narratives brings together artists to answer the question: is the abstract landscape driven by formal choices or metaphor? join us at our opening reception, st. george, utah": null,
+ "nominatim|frisby farms, kanarraville, utah": null,
+ "nominatim|frontier homestead state park museum, cedar city, utah": {
+  "lat": 37.6886193,
+  "lon": -113.0625392,
+  "matched": "Frontier Homestead State Park Museum, 635 N, Main Street, Cedar City, Iron County, Utah, 83721, United States",
+  "osm_class": "tourism",
+  "osm_type": "museum"
+ },
+ "nominatim|frontier homestead state park, cedar city, utah": {
+  "lat": 37.6879798,
+  "lon": -113.0630838,
+  "matched": "Frontier Homestead State Park, 635, Cedar City, Iron County, Utah, 84721, United States",
+  "osm_class": "leisure",
+  "osm_type": "park"
+ },
+ "nominatim|gooseberry mesa national recreation trail, hurricane, utah": null,
+ "nominatim|greater zion stadium (gzs), st. george, utah": null,
+ "nominatim|greater zion stadium, st. george, utah": {
+  "lat": 37.0995461,
+  "lon": -113.5673889,
+  "matched": "Greater Zion Stadium, 800 East, St. George, Washington County, Utah, 84771, United States",
+  "osm_class": "leisure",
+  "osm_type": "stadium"
+ },
+ "nominatim|green river, utah": {
+  "lat": 40.9391158,
+  "lon": -109.5918655,
+  "matched": "Green River, Daggett County, Utah, United States",
+  "osm_class": "waterway",
+  "osm_type": "flowline"
+ },
+ "nominatim|harry bertoia foundation, st. george, utah": null,
+ "nominatim|heritage center theater, cedar city, utah": {
+  "lat": 37.6792662,
+  "lon": -113.0605935,
+  "matched": "Heritage Center Theater, 105 N, 100 East, Cedar City, Iron County, Utah, 84720, United States",
+  "osm_class": "amenity",
+  "osm_type": "theatre"
+ },
+ "nominatim|heritage center theatre, cedar city, utah": {
+  "lat": 37.6792662,
+  "lon": -113.0605935,
+  "matched": "Heritage Center Theater, 105 N, 100 East, Cedar City, Iron County, Utah, 84720, United States",
+  "osm_class": "amenity",
+  "osm_type": "theatre"
+ },
+ "nominatim|hildale community room, hildale, utah": null,
+ "nominatim|hildale library, hildale, utah": {
+  "lat": 37.0060498,
+  "lon": -112.9637055,
+  "matched": "Hildale Library, 440, East Newel Avenue, Hildale, Washington County, Utah, 84784, United States",
+  "osm_class": "amenity",
+  "osm_type": "library"
+ },
+ "nominatim|hildale, utah": {
+  "lat": 37.0030834,
+  "lon": -112.9819546,
+  "matched": "Hildale, Washington County, Utah, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|historic town square, st. george, utah": null,
+ "nominatim|holiday inn resort, mesquite, nevada": null,
+ "nominatim|holland plaza (hccplza), st. george, utah": null,
+ "nominatim|home on the desert range, cedar city, utah": null,
+ "nominatim|human performance center (hpc), st. george, utah": null,
+ "nominatim|human performance center, st. george, utah": {
+  "lat": 37.1034758,
+  "lon": -113.5678205,
+  "matched": "Human Performance Center, Trailblazer Boulevard, St. George, Washington County, Utah, 84771, United States",
+  "osm_class": "leisure",
+  "osm_type": "sports_centre"
+ },
+ "nominatim|hurricane (hurricane library), hurricane, utah": {
+  "lat": 37.1756542,
+  "lon": -113.2942501,
+  "matched": "Hurricane Valley Library, 36, South 300 West, Hurricane, Washington County, Utah, 84737, United States",
+  "osm_class": "amenity",
+  "osm_type": "library"
+ },
+ "nominatim|hurricane city office, hurricane, utah": null,
+ "nominatim|hurricane community room (hurricane library), hurricane, utah": null,
+ "nominatim|hurricane library, hurricane, utah": {
+  "lat": 37.1756542,
+  "lon": -113.2942501,
+  "matched": "Hurricane Valley Library, 36, South 300 West, Hurricane, Washington County, Utah, 84737, United States",
+  "osm_class": "amenity",
+  "osm_type": "library"
+ },
+ "nominatim|hurricane ut 84737, hurricane, utah": {
+  "lat": 37.159764,
+  "lon": -113.3842959,
+  "matched": "Utah Prep Academy, 505, South Hope Circle, Hurricane, Washington County, Utah, 84737, United States",
+  "osm_class": "building",
+  "osm_type": "school"
+ },
+ "nominatim|hurricane, utah": {
+  "lat": 37.1750272,
+  "lon": -113.289888,
+  "matched": "Hurricane, Washington County, Utah, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|hurst baseball complex (hurst), st. george, utah": null,
+ "nominatim|impac studio, cedar city, utah": null,
+ "nominatim|ivins city park, ivins, utah": {
+  "lat": 37.1693178,
+  "lon": -113.6812319,
+  "matched": "Ivins City Park, Ivins, Washington County, Utah, United States",
+  "osm_class": "leisure",
+  "osm_type": "park"
+ },
+ "nominatim|ivins, utah": {
+  "lat": 37.1685907,
+  "lon": -113.6794057,
+  "matched": "Ivins, Washington County, Utah, 84738, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|jimmie hughes campus, mesquite, nevada": null,
+ "nominatim|join mayor fawcett on saturday, hurricane, utah": null,
+ "nominatim|kanab city library has been changed to the second wednesday of each month at 5:00 in the special collection room at the library beginning may 2024., kanab, utah": null,
+ "nominatim|kanab city library, kanab, utah": {
+  "lat": 37.0543727,
+  "lon": -112.5281544,
+  "matched": "Kanab City Library, Main Street, Kanab, Kane County, Utah, 84741, United States",
+  "osm_class": "amenity",
+  "osm_type": "library"
+ },
+ "nominatim|kanab, utah": {
+  "lat": 37.0481715,
+  "lon": -112.5285237,
+  "matched": "Kanab, Kane County, Utah, 84741, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|kanarraville, utah": {
+  "lat": 37.5373094,
+  "lon": -113.1829662,
+  "matched": "Kanarraville, Iron County, Utah, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|laverkin, utah": {
+  "lat": 37.1898305,
+  "lon": -113.2726816,
+  "matched": "Hurricane-LaVerkin Bridge, La Verkin, Washington County, Utah, 84745, United States",
+  "osm_class": "highway",
+  "osm_type": "unclassified"
+ },
+ "nominatim|m. anthony burns arena (burns), st. george, utah": null,
+ "nominatim|mcquarrie memorial dup museum, st. george, utah": {
+  "lat": 37.1105879,
+  "lon": -113.5815627,
+  "matched": "McQuarrie Memorial Pioneer DUP Museum, East 150 North, St. George, Washington County, Utah, 84770, United States",
+  "osm_class": "tourism",
+  "osm_type": "museum"
+ },
+ "nominatim|mesquite blvd between arrowhead & willow, mesquite, nevada": null,
+ "nominatim|mesquite community theatre, mesquite, nevada": {
+  "lat": 36.8065399,
+  "lon": -114.0676884,
+  "matched": "Mesquite Community Theatre, 150, North Yucca Street, Mesquite, Clark County, Nevada, 89027, United States",
+  "osm_class": "amenity",
+  "osm_type": "theatre"
+ },
+ "nominatim|mesquite nevada veteran center, mesquite, nevada": null,
+ "nominatim|mesquite recreation center, mesquite, nevada": {
+  "lat": 36.8084763,
+  "lon": -114.0699845,
+  "matched": "Mesquite Recreation Center, 100, West Old Mill Road, Mesquite, Clark County, Nevada, 89027, United States",
+  "osm_class": "leisure",
+  "osm_type": "sports_centre"
+ },
+ "nominatim|mesquite senior center, mesquite, nevada": {
+  "lat": 36.8071943,
+  "lon": -114.0701423,
+  "matched": "Mesquite Senior Center, 102, West Old Mill Road, Mesquite, Clark County, Nevada, 89027, United States",
+  "osm_class": "amenity",
+  "osm_type": "social_facility"
+ },
+ "nominatim|mesquite to moapa democrats, mesquite, nevada": null,
+ "nominatim|mesquite veterans center, mesquite, nevada": null,
+ "nominatim|mesquite, nevada": {
+  "lat": 36.8035642,
+  "lon": -114.067141,
+  "matched": "Mesquite, Clark County, Nevada, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|moab, utah": {
+  "lat": 38.5738096,
+  "lon": -109.546214,
+  "matched": "Moab, Grand County, Utah, 84532, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|mojave estates park, ivins, utah": {
+  "lat": 37.1624235,
+  "lon": -113.6797767,
+  "matched": "Mojave Estates Park, Ivins, Washington County, Utah, United States",
+  "osm_class": "leisure",
+  "osm_type": "park"
+ },
+ "nominatim|mountain view ranch & carriage museum, parowan, utah": null,
+ "nominatim|nature hills farm, cedar city, utah": null,
+ "nominatim|off the cuff, cedar city, utah": null,
+ "nominatim|okerlund hall, cedar city, utah": null,
+ "nominatim|old school, washington city, utah": null,
+ "nominatim|outdoor amphitheatre, ivins, utah": null,
+ "nominatim|page, arizona": {
+  "lat": 36.9148305,
+  "lon": -111.457294,
+  "matched": "Page, Coconino County, Arizona, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|parking lot a (pla), st. george, utah": null,
+ "nominatim|parking lot y (ply), st. george, utah": null,
+ "nominatim|parowan gap historical site, parowan, utah": null,
+ "nominatim|parowan high school, parowan, utah": {
+  "lat": 37.8446975,
+  "lon": -112.8285552,
+  "matched": "Parowan High School, West 100 North, Parowan, Iron County, Utah, 84761, United States",
+  "osm_class": "amenity",
+  "osm_type": "school"
+ },
+ "nominatim|parowan main street park, parowan, utah": null,
+ "nominatim|parowan main street, parowan, utah": {
+  "lat": 37.84405,
+  "lon": -112.8280194,
+  "matched": "State Bank of Southern Utah, 93, North Main Street, Parowan, Iron County, Utah, 84761, United States",
+  "osm_class": "amenity",
+  "osm_type": "bank"
+ },
+ "nominatim|parowan, parowan, utah": {
+  "lat": 37.7772277,
+  "lon": -112.8363705,
+  "matched": "Parowan Creek, Parowan, Iron County, Utah, United States",
+  "osm_class": "waterway",
+  "osm_type": "stream"
+ },
+ "nominatim|parowan, utah": {
+  "lat": 37.8421975,
+  "lon": -112.8279996,
+  "matched": "Parowan, Iron County, Utah, 84761, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|performing arts campus, st. george, utah": null,
+ "nominatim|randall l. jones theatre, cedar city, utah": {
+  "lat": 37.6764923,
+  "lon": -113.0663609,
+  "matched": "Randall L. Jones Theatre, 30 S, 300 West, Cedar City, Iron County, Utah, 84720, United States",
+  "osm_class": "amenity",
+  "osm_type": "theatre"
+ },
+ "nominatim|red acre farm csa, cedar city, utah": null,
+ "nominatim|red cliff gallery, st. george, utah": null,
+ "nominatim|red cliffs mall, st. george, utah": {
+  "lat": 37.115992,
+  "lon": -113.5456247,
+  "matched": "Red Cliffs Mall, 1770, Red Cliffs Drive, Middleton, St. George, Washington County, Utah, 84690, United States",
+  "osm_class": "shop",
+  "osm_type": "mall"
+ },
+ "nominatim|red hills desert garden, st. george, utah": {
+  "lat": 37.113888,
+  "lon": -113.5744868,
+  "matched": "Red Hills Desert Garden, Red Hills Bike Path, St. George, Washington County, Utah, 84770, United States",
+  "osm_class": "leisure",
+  "osm_type": "garden"
+ },
+ "nominatim|relief society hall, washington city, utah": null,
+ "nominatim|saint jude's episcopal church, cedar city, utah": null,
+ "nominatim|saints & sinners, st. george, utah": null,
+ "nominatim|sand hollow aquatic center, hurricane, utah": null,
+ "nominatim|sand hollow resort, hurricane, utah": {
+  "lat": 37.1178837,
+  "lon": -113.4115879,
+  "matched": "Sand Hollow Resort, 5662, West Clubhouse Drive, Hurricane, Washington County, Utah, 84737, United States",
+  "osm_class": "leisure",
+  "osm_type": "resort"
+ },
+ "nominatim|sand hollow state park, hurricane, utah": {
+  "lat": 37.1129578,
+  "lon": -113.3747975,
+  "matched": "Sand Hollow State Park, Hurricane, Washington County, Utah, United States",
+  "osm_class": "leisure",
+  "osm_type": "park"
+ },
+ "nominatim|santa clara library, santa clara, utah": {
+  "lat": 37.1273264,
+  "lon": -113.6367767,
+  "matched": "Santa Clara Library, 1099, Lava Flow Drive, Canyon Terrace Estates, St. George, Washington County, Utah, 84765, United States",
+  "osm_class": "amenity",
+  "osm_type": "library"
+ },
+ "nominatim|santa clara town hall, santa clara, utah": {
+  "lat": 37.1287926,
+  "lon": -113.6450719,
+  "matched": "Santa Clara City Hall, 2603, Santa Clara Drive, Santa Clara, Washington County, Utah, 84765, United States",
+  "osm_class": "amenity",
+  "osm_type": "townhall"
+ },
+ "nominatim|santa clara, utah": {
+  "lat": 37.1330265,
+  "lon": -113.65414,
+  "matched": "Santa Clara, Washington County, Utah, 84765, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|sears art museum, st. george, utah": {
+  "lat": 37.1056529,
+  "lon": -113.567634,
+  "matched": "Sears Art Museum Gallery, 100 South, Middleton, St. George, Washington County, Utah, 84771, United States",
+  "osm_class": "tourism",
+  "osm_type": "gallery"
+ },
+ "nominatim|sevier, utah": {
+  "lat": 38.7312956,
+  "lon": -111.7866483,
+  "matched": "Sevier County, Utah, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|snow canyon highschool finish line, ivins, utah": null,
+ "nominatim|snow canyon state park, ivins, utah": {
+  "lat": 37.1956975,
+  "lon": -113.6495235,
+  "matched": "Snow Canyon State Park, Ivins, Washington County, Utah, United States",
+  "osm_class": "leisure",
+  "osm_type": "nature_reserve"
+ },
+ "nominatim|sonrise christian church, cedar city, utah": null,
+ "nominatim|southern utah university sharwan smith center, cedar city, utah": null,
+ "nominatim|southern utah university, cedar city, utah": {
+  "lat": 37.6748541,
+  "lon": -113.0731048,
+  "matched": "Southern Utah University, 351, Harding Avenue, Cedar City, Iron County, Utah, 84720, United States",
+  "osm_class": "amenity",
+  "osm_type": "university"
+ },
+ "nominatim|springdale ut 84767, springdale, utah": {
+  "lat": 37.1917881,
+  "lon": -113.0015117,
+  "matched": "Redhawk at Springdale, Springdale, Washington County, Utah, United States",
+  "osm_class": "landuse",
+  "osm_type": "residential"
+ },
+ "nominatim|springdale, utah": {
+  "lat": 37.1888714,
+  "lon": -112.998551,
+  "matched": "Springdale, Washington County, Utah, 84767, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|st george art museum, st. george, utah": {
+  "lat": 37.1118797,
+  "lon": -113.5823074,
+  "matched": "St. George Art Museum, 175, 200 North, St. George, Washington County, Utah, 84770, United States",
+  "osm_class": "tourism",
+  "osm_type": "museum"
+ },
+ "nominatim|st. george library, st. george, utah": {
+  "lat": 37.1068516,
+  "lon": -113.5850713,
+  "matched": "Saint George Library, 88, 100 South, St. George, Washington County, Utah, 84770, United States",
+  "osm_class": "amenity",
+  "osm_type": "library"
+ },
+ "nominatim|st. george museum of art, st. george, utah": null,
+ "nominatim|st. george, utah": {
+  "lat": 37.1098772,
+  "lon": -113.5832063,
+  "matched": "St. George, Washington County, Utah, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|staheli family farm, washington city, utah": null,
+ "nominatim|study room a (santa clara library), santa clara, utah": null,
+ "nominatim|study room b (santa clara library), santa clara, utah": null,
+ "nominatim|sullivan virgin river soccer park, washington city, utah": null,
+ "nominatim|suma, cedar city, utah": {
+  "lat": 37.6770322,
+  "lon": -113.0661593,
+  "matched": "Southern Utah Museum of Art, 15 S, 300 West, Cedar City, Iron County, Utah, 84720, United States",
+  "osm_class": "tourism",
+  "osm_type": "museum"
+ },
+ "nominatim|suu student center, cedar city, utah": null,
+ "nominatim|techridge pavillion, st. george, utah": null,
+ "nominatim|the bumbleberry theatre, springdale, utah": null,
+ "nominatim|the electric theater center, st. george, utah": null,
+ "nominatim|the icebox grill patio stage, ivins, utah": null,
+ "nominatim|the roadhouse bbq, enoch, utah": null,
+ "nominatim|the shores desert color, st. george, utah": null,
+ "nominatim|the tech ridge staircase, st. george, utah": null,
+ "nominatim|three falls park, hurricane, utah": {
+  "lat": 37.1638261,
+  "lon": -113.2990941,
+  "matched": "Three Falls Park, Hurricane, Washington County, Utah, United States",
+  "osm_class": "leisure",
+  "osm_type": "park"
+ },
+ "nominatim|thunder junction all abilities park at tonaquint park, st. george, utah": null,
+ "nominatim|thursday, cedar city, utah": null,
+ "nominatim|toquerville trails center street park, toquerville, utah": null,
+ "nominatim|toquerville, utah": {
+  "lat": 37.2518164,
+  "lon": -113.2853988,
+  "matched": "Toquerville, Washington County, Utah, 84774, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|town hall, virgin, utah": null,
+ "nominatim|town park > pickleball, springdale, utah": null,
+ "nominatim|triple s polaris, cedar city, utah": null,
+ "nominatim|true life center, cedar city, utah": null,
+ "nominatim|tuacahn amphitheatre and center for the arts, ivins, utah": null,
+ "nominatim|tuacahn amphitheatre, ivins, utah": {
+  "lat": 37.1910506,
+  "lon": -113.6590127,
+  "matched": "Tuacahn Amphitheatre, 1100, Tuacahn Drive, Tuacahn Center for the Arts, Ivins, Washington County, Utah, 84738, United States",
+  "osm_class": "amenity",
+  "osm_type": "theatre"
+ },
+ "nominatim|utah prep academy, hurricane, utah": {
+  "lat": 37.159764,
+  "lon": -113.3842959,
+  "matched": "Utah Prep Academy, 505, South Hope Circle, Hurricane, Washington County, Utah, 84737, United States",
+  "osm_class": "building",
+  "osm_type": "school"
+ },
+ "nominatim|various sites in the st. george historic district, st. george, utah": null,
+ "nominatim|vernon worthen park, st. george, utah": {
+  "lat": 37.1038072,
+  "lon": -113.5758867,
+  "matched": "Vernon Worthen Park, 300, St. George, Washington County, Utah, 84770, United States",
+  "osm_class": "leisure",
+  "osm_type": "park"
+ },
+ "nominatim|veterans park \u2013 washington city, washington city, utah": null,
+ "nominatim|veterans park, washington city, utah": null,
+ "nominatim|virgin ut 84779, virgin, utah": {
+  "lat": 37.2038119,
+  "lon": -113.1887017,
+  "matched": "Virgin Goods Cafe, 2, Highway 9, Virgin, Washington County, Utah, 84779, United States",
+  "osm_class": "amenity",
+  "osm_type": "cafe"
+ },
+ "nominatim|virgin valley high school theater, mesquite, nevada": null,
+ "nominatim|virgin, utah": {
+  "lat": 37.201902,
+  "lon": -113.187854,
+  "matched": "Virgin, Washington County, Utah, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|wahweap marina \u2013 rainbow room, page, arizona": null,
+ "nominatim|wahweap marina, page, arizona": {
+  "lat": 36.9934092,
+  "lon": -111.4885889,
+  "matched": "Wahweap Marina Gas Station, 100, Wahweap Boulevard, Wahweap, Page, Coconino County, Arizona, 86040, United States",
+  "osm_class": "amenity",
+  "osm_type": "fuel"
+ },
+ "nominatim|wanlass park, laverkin, utah": null,
+ "nominatim|washington (washington city library), washington city, utah": null,
+ "nominatim|washington city library, washington, utah": {
+  "lat": 37.1343887,
+  "lon": -113.5043559,
+  "matched": "Washington City Library, 220, North 300 East, Washington, Washington County, Utah, 84780, United States",
+  "osm_class": "amenity",
+  "osm_type": "library"
+ },
+ "nominatim|washington city, utah": {
+  "lat": 37.1323804,
+  "lon": -113.5040049,
+  "matched": "Washington City Cemetery, Washington, Washington County, Utah, United States",
+  "osm_class": "landuse",
+  "osm_type": "cemetery"
+ },
+ "nominatim|washington community room (washington city library), washington city, utah": null,
+ "nominatim|washington conference room (b) (washington city library), washington city, utah": null,
+ "nominatim|washington county legacy park, hurricane, utah": null,
+ "nominatim|washington county school district, st. george, utah": null,
+ "nominatim|washington heritage hall, washington city, utah": null,
+ "nominatim|wccc lower parking lot, washington city, utah": null,
+ "nominatim|zion national park, springdale, utah": {
+  "lat": 37.2005744,
+  "lon": -112.9870652,
+  "matched": "Zion National Park, 1, Zion Park Boulevard (Entrance Lane), Washington County, Utah, 84767, United States",
+  "osm_class": "tourism",
+  "osm_type": "attraction"
+ }
+}

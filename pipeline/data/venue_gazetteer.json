@@ -1,0 +1,2595 @@
+{
+ "note": "Venue -> point. Only status=verified entries are used. Set hand_checked=true after a person checks one; it is then never overwritten. Seeded by ona_pipeline.seed_gazetteer.",
+ "venues": [
+  {
+   "name": "Tuacahn Amphitheatre and Center for the Arts",
+   "town": "Ivins",
+   "events": 295,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:tuacahn",
+     "lat": 37.1905948,
+     "lon": -113.6590356
+    },
+    {
+     "via": "source:greater-zion",
+     "lat": 37.1905948,
+     "lon": -113.6590356
+    },
+    {
+     "via": "census",
+     "lat": 37.187838869668,
+     "lon": -113.657017418405,
+     "q": "1100 Tuacahn, Ivins, UT 84738",
+     "matched": "1100 TUACAHN DR, IVINS, UT, 84738"
+    }
+   ],
+   "lat": 37.187839,
+   "lon": -113.657017,
+   "chosen": "census"
+  },
+  {
+   "name": "St. George Museum of Art",
+   "lat": 37.1116,
+   "lon": -113.5819,
+   "town": "St. George",
+   "aliases": [
+    "St George Art Museum"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "Census match 47 E 200 N St George",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Santa Clara Town Hall",
+   "town": "Santa Clara",
+   "events": 63,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.129275474025,
+     "lon": -113.645348593886,
+     "q": "2603 Santa Clara Dr, Santa Clara, UT 84765",
+     "matched": "2603 SANTA CLARA DR, SANTA CLARA, UT, 84765"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.1287926,
+     "lon": -113.6450719,
+     "q": "Santa Clara Town Hall, Santa Clara, Utah",
+     "matched": "Santa Clara City Hall, 2603, Santa Clara Drive, Santa Clara, Washington County, Utah, 84765, United States",
+     "osm": "amenity/townhall"
+    }
+   ],
+   "lat": 37.128793,
+   "lon": -113.645072,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "The Electric Theater Center",
+   "lat": 37.1081,
+   "lon": -113.5819,
+   "town": "St. George",
+   "aliases": [
+    "Electric Theater"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "Census match 68 E Tabernacle St George",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Washington Community Room (Washington City Library)",
+   "town": "Washington City",
+   "events": 43,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Hurricane Community Room (Hurricane Library)",
+   "town": "Hurricane",
+   "events": 40,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Red Hills Desert Garden",
+   "town": "St. George",
+   "events": 37,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "nominatim",
+     "lat": 37.113888,
+     "lon": -113.5744868,
+     "q": "Red Hills Desert Garden, St. George, Utah",
+     "matched": "Red Hills Desert Garden, Red Hills Bike Path, St. George, Washington County, Utah, 84770, United States",
+     "osm": "leisure/garden"
+    }
+   ]
+  },
+  {
+   "name": "Community Room (Santa Clara Library)",
+   "town": "Santa Clara",
+   "events": 35,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Red Cliff Gallery",
+   "town": "St. George",
+   "events": 35,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.111909790871,
+     "lon": -113.578954870908,
+     "q": "220 N 200 E, St. George, UT 84770",
+     "matched": "220 N 200 ST E, ST GEORGE, UT, 84770"
+    }
+   ]
+  },
+  {
+   "name": "Frontier Homestead State Park Museum",
+   "town": "Cedar City",
+   "events": 29,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.688374947783,
+     "lon": -113.061900799769,
+     "q": "635 N Main, Cedar City, UT 84721",
+     "matched": "635 N MAIN ST, CEDAR CITY, UT, 84721"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.6886193,
+     "lon": -113.0625392,
+     "q": "Frontier Homestead State Park Museum, Cedar City, Utah",
+     "matched": "Frontier Homestead State Park Museum, 635 N, Main Street, Cedar City, Iron County, Utah, 83721, United States",
+     "osm": "tourism/museum"
+    }
+   ],
+   "lat": 37.688619,
+   "lon": -113.062539,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Canyon Community Center",
+   "town": "Springdale",
+   "events": 28,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Eccles Fine Arts Center",
+   "lat": 37.1052415,
+   "lon": -113.5673802,
+   "town": "St. George",
+   "aliases": [
+    "Eccles Fine Arts Center (ECCLES)",
+    "Dolores Dore Eccles Fine Arts Center"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM building, Utah Tech campus",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Sears Art Museum",
+   "town": "St. George",
+   "events": 27,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "nominatim",
+     "lat": 37.1056529,
+     "lon": -113.567634,
+     "q": "Sears Art Museum, St. George, Utah",
+     "matched": "Sears Art Museum Gallery, 100 South, Middleton, St. George, Washington County, Utah, 84771, United States",
+     "osm": "tourism/gallery"
+    }
+   ]
+  },
+  {
+   "name": "City Council Chambers",
+   "town": "Cedar City",
+   "events": 26,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.677536165985,
+     "lon": -113.061590911472,
+     "q": "10 N. Main, Cedar City, UT 84720",
+     "matched": "10 N MAIN ST, CEDAR CITY, UT, 84720"
+    }
+   ]
+  },
+  {
+   "name": "UTAH PREP ACADEMY",
+   "town": "Hurricane",
+   "events": 24,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "nominatim",
+     "lat": 37.159764,
+     "lon": -113.3842959,
+     "q": "UTAH PREP ACADEMY, Hurricane, Utah",
+     "matched": "Utah Prep Academy, 505, South Hope Circle, Hurricane, Washington County, Utah, 84737, United States",
+     "osm": "building/school"
+    }
+   ]
+  },
+  {
+   "name": "Fisher Family Farm",
+   "town": "Hurricane",
+   "events": 22,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:greater-zion",
+     "lat": 37.1281,
+     "lon": -113.3124
+    },
+    {
+     "via": "census",
+     "lat": 37.126810402543,
+     "lon": -113.313269776282,
+     "q": "1162 W 3000 S, Hurricane, UT 84737",
+     "matched": "1162 3000 S, HURRICANE, UT, 84737"
+    }
+   ],
+   "lat": 37.12681,
+   "lon": -113.31327,
+   "chosen": "census"
+  },
+  {
+   "name": "Council Chambers",
+   "town": "Washington City",
+   "events": 20,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.131807772138,
+     "lon": -113.508260820412,
+     "q": "111 North 100 East, Washington City, UT 84780",
+     "matched": "111 N 100 E, WASHINGTON, UT, 84780"
+    }
+   ]
+  },
+  {
+   "name": "Town Park > Pickleball",
+   "town": "Springdale",
+   "events": 19,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Forsyth Community Room A (St. George Library)",
+   "town": "St. George",
+   "events": 18,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Snow Canyon State Park",
+   "lat": 37.1957,
+   "lon": -113.6495,
+   "town": "Ivins",
+   "aliases": [],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM park relation centroid; utah-state-parks feed point 37.1765,-113.6469 is the south (Ivins) edge, 2.1 km off",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "America First Performing Arts Center (AFPAC)",
+   "town": "St. George",
+   "events": 15,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.102598931282,
+     "lon": -113.568445087648,
+     "q": "325 S 700 E, St. George, UT 84770",
+     "matched": "325 S 700 E, ST GEORGE, UT, 84770"
+    }
+   ]
+  },
+  {
+   "name": "Hildale Community Room",
+   "town": "Hildale",
+   "events": 13,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Sand Hollow State Park",
+   "lat": 37.11182,
+   "lon": -113.392611,
+   "town": "Hurricane",
+   "aliases": [
+    "Sand Hollow State Park, 3351 Sand Hollow Rd"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "Census match 3351 SAND HOLLOW RD HURRICANE 84737 (park entrance road); OSM park centroid 37.1130,-113.3748 agrees within 1.6 km. Feed point 37.1367,-113.6447 is in Santa Clara (24 km west), rejected",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Festival Hall / Heritage Center Conference Center",
+   "town": "Cedar City",
+   "events": 11,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6788889,
+     "lon": -113.0602778
+    },
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6792913,
+     "lon": -113.0606884
+    },
+    {
+     "via": "census",
+     "lat": 37.538352909922,
+     "lon": -113.180845670058,
+     "q": "105 N 100 E, Cedar City, UT 84720",
+     "matched": "105 N 100 E, CEDAR CITY, UT, 84720"
+    }
+   ]
+  },
+  {
+   "name": "Dixie Convention Center",
+   "town": "St. George",
+   "events": 10,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.078073707357,
+     "lon": -113.583393803461,
+     "q": "1835 Convention, St. George, UT 84790",
+     "matched": "1835 S CONVENTION CENTER DR, ST GEORGE, UT, 84790"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.0771263,
+     "lon": -113.5822024,
+     "q": "Dixie Convention Center, St. George, Utah",
+     "matched": "Dixie Center, 1835, South Convention Center Drive, Bloomington Hills, St. George, Washington County, Utah, 84790, United States",
+     "osm": "amenity/conference_centre"
+    }
+   ],
+   "lat": 37.077126,
+   "lon": -113.582202,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "SUMA",
+   "town": "Cedar City",
+   "events": 9,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.677072,
+     "lon": -113.0662961
+    },
+    {
+     "via": "census",
+     "lat": 37.675927902614,
+     "lon": -113.066821524871,
+     "q": "13 S 300 W, Cedar City, UT 84720",
+     "matched": "13 S 300 W, CEDAR CITY, UT, 84720"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.6770322,
+     "lon": -113.0661593,
+     "q": "SUMA, Cedar City, Utah",
+     "matched": "Southern Utah Museum of Art, 15 S, 300 West, Cedar City, Iron County, Utah, 84720, United States",
+     "osm": "tourism/museum"
+    }
+   ],
+   "lat": 37.677032,
+   "lon": -113.066159,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Vernon Worthen Park",
+   "town": "St. George",
+   "events": 9,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.103022162081,
+     "lon": -113.574884172178,
+     "q": "300 South 400 East, St. George, UT 84770",
+     "matched": "300 S 400 E, ST GEORGE, UT, 84770"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.1038072,
+     "lon": -113.5758867,
+     "q": "Vernon Worthen Park, St. George, Utah",
+     "matched": "Vernon Worthen Park, 300, St. George, Washington County, Utah, 84770, United States",
+     "osm": "leisure/park"
+    }
+   ],
+   "lat": 37.103807,
+   "lon": -113.575887,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Thunder Junction All Abilities Park at Tonaquint Park",
+   "town": "St. George",
+   "events": 9,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Electric Theater",
+   "town": "St. George",
+   "events": 8,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Veterans Park \u2013 Washington City",
+   "town": "Washington City",
+   "events": 7,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.13033452905,
+     "lon": -113.508649013417,
+     "q": "75 East Telegraph Street, Washington City, UT 84780",
+     "matched": "75 E TELEGRAPH ST, WASHINGTON, UT, 84780"
+    }
+   ]
+  },
+  {
+   "name": "The IceBox Grill Patio Stage",
+   "town": "Ivins",
+   "events": 7,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.16900863032,
+     "lon": -113.675078373903,
+     "q": "27 N 200 E, Ivins, UT 84738",
+     "matched": "27 N 200 E, IVINS, UT, 84738"
+    }
+   ]
+  },
+  {
+   "name": "Performing Arts Campus",
+   "town": "St. George",
+   "events": 7,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "M. Anthony Burns Arena (BURNS)",
+   "town": "St. George",
+   "events": 6,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Community Center Park",
+   "town": "Hurricane",
+   "events": 6,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:greater-zion",
+     "lat": 37.175601,
+     "lon": -113.289514
+    },
+    {
+     "via": "census",
+     "lat": 37.175640447419,
+     "lon": -113.289920559751,
+     "q": "63 S 100 W, Hurricane, UT 84737",
+     "matched": "63 S 100 W, HURRICANE, UT, 84737"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.1755799,
+     "lon": -113.2890631,
+     "q": "Community Center Park, Hurricane, Utah",
+     "matched": "Community Center Park, Hurricane, Washington County, Utah, United States",
+     "osm": "leisure/park"
+    }
+   ],
+   "lat": 37.17558,
+   "lon": -113.289063,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Kanab City Library has been changed to the second Wednesday of each month at 5:00 in the Special Collection room at the library beginning May 2024.",
+   "town": "Kanab",
+   "events": 6,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Relief Society Hall",
+   "town": "Washington City",
+   "events": 6,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.130225373032,
+     "lon": -113.511091418632,
+     "q": "75 W Telegraph St, Washington City, UT 84780",
+     "matched": "75 W TELEGRAPH ST, WASHINGTON, UT, 84780"
+    }
+   ]
+  },
+  {
+   "name": "Conference Room (Hildale Library)",
+   "town": "Hildale",
+   "events": 5,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Washington County Legacy Park",
+   "town": "Hurricane",
+   "events": 5,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Frontier Homestead State Park",
+   "town": "Cedar City",
+   "events": 5,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6888262,
+     "lon": -113.0627569
+    },
+    {
+     "via": "census",
+     "lat": 37.665633959692,
+     "lon": -113.064380705724,
+     "q": "635 N Main, Cedar City, UT 84720",
+     "matched": "635 S MAIN ST, CEDAR CITY, UT, 84720"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.6879798,
+     "lon": -113.0630838,
+     "q": "Frontier Homestead State Park, Cedar City, Utah",
+     "matched": "Frontier Homestead State Park, 635, Cedar City, Iron County, Utah, 84721, United States",
+     "osm": "leisure/park"
+    }
+   ],
+   "lat": 37.68798,
+   "lon": -113.063084,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Human Performance Center",
+   "lat": 37.1034758,
+   "lon": -113.5678205,
+   "town": "St. George",
+   "aliases": [
+    "Human Performance Center (HPC)"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM sports_centre",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Greater Zion Stadium",
+   "lat": 37.0995461,
+   "lon": -113.5673889,
+   "town": "St. George",
+   "aliases": [
+    "Greater Zion Stadium (GZS)"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM leisure=stadium",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Washington (Washington City Library)",
+   "town": "Washington City",
+   "events": 4,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "St George Art Museum",
+   "town": "St. George",
+   "events": 4,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "nominatim",
+     "lat": 37.1118797,
+     "lon": -113.5823074,
+     "q": "St George Art Museum, St. George, Utah",
+     "matched": "St. George Art Museum, 175, 200 North, St. George, Washington County, Utah, 84770, United States",
+     "osm": "tourism/museum"
+    }
+   ]
+  },
+  {
+   "name": "America First Event Center",
+   "town": "Cedar City",
+   "events": 4,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6760755,
+     "lon": -113.0735046
+    },
+    {
+     "via": "census",
+     "lat": 37.679096007856,
+     "lon": -113.073933059287,
+     "q": "109 S 800 W, Cedar City, UT 84720",
+     "matched": "109 N 800 W, CEDAR CITY, UT, 84720"
+    }
+   ],
+   "lat": 37.679096,
+   "lon": -113.073933,
+   "chosen": "census"
+  },
+  {
+   "name": "Zion National Park",
+   "town": "Springdale",
+   "events": 3,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "nominatim",
+     "lat": 37.2005744,
+     "lon": -112.9870652,
+     "q": "Zion National Park, Springdale, Utah",
+     "matched": "Zion National Park, 1, Zion Park Boulevard (Entrance Lane), Washington County, Utah, 84767, United States",
+     "osm": "tourism/attraction"
+    }
+   ]
+  },
+  {
+   "name": "Outdoor Amphitheatre",
+   "town": "Ivins",
+   "events": 3,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:tuacahn",
+     "lat": 37.1905948,
+     "lon": -113.6590356
+    },
+    {
+     "via": "census",
+     "lat": 37.187838869668,
+     "lon": -113.657017418405,
+     "q": "1100 Tuacahn, Ivins, UT 84738",
+     "matched": "1100 TUACAHN DR, IVINS, UT, 84738"
+    }
+   ],
+   "lat": 37.187839,
+   "lon": -113.657017,
+   "chosen": "census"
+  },
+  {
+   "name": "Courtyard by Marriott",
+   "town": "Cedar City",
+   "events": 3,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6549302,
+     "lon": -113.0806289
+    },
+    {
+     "via": "census",
+     "lat": 37.656115001689,
+     "lon": -113.080673578025,
+     "q": "1294 S Interstate, Cedar City, UT 84720",
+     "matched": "1294 S INTERSTATE DR, CEDAR CITY, UT, 84720"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.6548562,
+     "lon": -113.0805658,
+     "q": "Courtyard by Marriott, Cedar City, Utah",
+     "matched": "Courtyard Cedar City, 1294 S, Interstate Drive, Cedar City, Iron County, Utah, 84720, United States",
+     "osm": "tourism/hotel"
+    }
+   ],
+   "lat": 37.654856,
+   "lon": -113.080566,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Hurricane City Office",
+   "town": "Hurricane",
+   "events": 3,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.178562534237,
+     "lon": -113.304578268459,
+     "q": "147 N 870 W, Hurricane, UT 84737",
+     "matched": "147 N 870 W, HURRICANE, UT, 84737"
+    }
+   ]
+  },
+  {
+   "name": "WCCC Lower Parking Lot",
+   "town": "Washington City",
+   "events": 3,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.135266943929,
+     "lon": -113.500448752941,
+     "q": "350 Community Center Drive, Washington City, UT 84780",
+     "matched": "350 COMMUNITY CENTER DR, WASHINGTON, UT, 84780"
+    }
+   ]
+  },
+  {
+   "name": "Dolores Dore Eccles Fine Arts Center",
+   "town": "St. George",
+   "events": 3,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.103804554415,
+     "lon": -113.568420779422,
+     "q": "255 South 700 East, St. George, UT 84770",
+     "matched": "255 S 700 E, ST GEORGE, UT, 84770"
+    }
+   ]
+  },
+  {
+   "name": "Old School",
+   "town": "Washington City",
+   "events": 3,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Tuacahn Amphitheatre",
+   "town": "Ivins",
+   "events": 2,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.187838869668,
+     "lon": -113.657017418405,
+     "q": "1100 Tuacahn, Ivins, UT 84738",
+     "matched": "1100 TUACAHN DR, IVINS, UT, 84738"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.1910506,
+     "lon": -113.6590127,
+     "q": "Tuacahn Amphitheatre, Ivins, Utah",
+     "matched": "Tuacahn Amphitheatre, 1100, Tuacahn Drive, Tuacahn Center for the Arts, Ivins, Washington County, Utah, 84738, United States",
+     "osm": "amenity/theatre"
+    }
+   ],
+   "lat": 37.191051,
+   "lon": -113.659013,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Home on the Desert Range",
+   "town": "Cedar City",
+   "events": 2,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6771612,
+     "lon": -113.0632339
+    },
+    {
+     "via": "census",
+     "lat": 37.677261721227,
+     "lon": -113.063318555145,
+     "q": "97 W Center St, Cedar City, UT 84720",
+     "matched": "97 W CENTER ST, CEDAR CITY, UT, 84720"
+    }
+   ],
+   "lat": 37.677262,
+   "lon": -113.063319,
+   "chosen": "census"
+  },
+  {
+   "name": "Okerlund Hall",
+   "town": "Cedar City",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6770559,
+     "lon": -113.0705136
+    }
+   ]
+  },
+  {
+   "name": "Randall L. Jones Theatre",
+   "town": "Cedar City",
+   "events": 2,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6765187,
+     "lon": -113.0663232
+    },
+    {
+     "via": "census",
+     "lat": 37.675686285632,
+     "lon": -113.066816321798,
+     "q": "35 S 300 W, Cedar City, UT 84720",
+     "matched": "35 S 300 W, CEDAR CITY, UT, 84720"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.6764923,
+     "lon": -113.0663609,
+     "q": "Randall L. Jones Theatre, Cedar City, Utah",
+     "matched": "Randall L. Jones Theatre, 30 S, 300 West, Cedar City, Iron County, Utah, 84720, United States",
+     "osm": "amenity/theatre"
+    }
+   ],
+   "lat": 37.676492,
+   "lon": -113.066361,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Canyon Park West",
+   "town": "Cedar City",
+   "events": 2,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6751801,
+     "lon": -113.0541128
+    },
+    {
+     "via": "census",
+     "lat": 37.675058493603,
+     "lon": -113.054764091014,
+     "q": "133 S 400 E, Cedar City, UT 84720",
+     "matched": "133 S 400 E, CEDAR CITY, UT, 84720"
+    }
+   ],
+   "lat": 37.675058,
+   "lon": -113.054764,
+   "chosen": "census"
+  },
+  {
+   "name": "Various sites in the St. George Historic District",
+   "town": "St. George",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Holiday Inn Resort",
+   "town": "Mesquite",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 36.808531987953,
+     "lon": -114.064487818409,
+     "q": "333 N. Sandhill Blvd., Mesquite, NV 89027",
+     "matched": "333 N SANDHILL BLVD, MESQUITE, NV, 89027"
+    }
+   ]
+  },
+  {
+   "name": "Mesquite Community Theatre",
+   "town": "Mesquite",
+   "events": 2,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 36.80596093154,
+     "lon": -114.067940895454,
+     "q": "150 N. Yucca Street, Mesquite, NV 89027",
+     "matched": "150 N YUCCA ST, MESQUITE, NV, 89027"
+    },
+    {
+     "via": "nominatim",
+     "lat": 36.8065399,
+     "lon": -114.0676884,
+     "q": "Mesquite Community Theatre, Mesquite, Nevada",
+     "matched": "Mesquite Community Theatre, 150, North Yucca Street, Mesquite, Clark County, Nevada, 89027, United States",
+     "osm": "amenity/theatre"
+    }
+   ],
+   "lat": 36.80654,
+   "lon": -114.067688,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Cedar City Library",
+   "town": "Cedar City",
+   "events": 2,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6824935,
+     "lon": -113.0606167
+    },
+    {
+     "via": "census",
+     "lat": 37.682740872102,
+     "lon": -113.060181420182,
+     "q": "303 N 100 E, Cedar City, UT 84721",
+     "matched": "303 N 100 E, CEDAR CITY, UT, 84721"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.6824599,
+     "lon": -113.0606281,
+     "q": "Cedar City Library, Cedar City, Utah",
+     "matched": "Cedar City Library in the Park, 303 N, 100 East, Cedar City, Iron County, Utah, 84720, United States",
+     "osm": "amenity/library"
+    }
+   ],
+   "lat": 37.68246,
+   "lon": -113.060628,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Veterans Park",
+   "town": "Washington City",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.13033452905,
+     "lon": -113.508649013417,
+     "q": "75 E Telegraph St, Washington City, UT 84780",
+     "matched": "75 E TELEGRAPH ST, WASHINGTON, UT, 84780"
+    }
+   ]
+  },
+  {
+   "name": "Jimmie Hughes Campus",
+   "town": "Mesquite",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 36.80596093154,
+     "lon": -114.067940895454,
+     "q": "150 N. Yucca St., Mesquite, NV 89027",
+     "matched": "150 N YUCCA ST, MESQUITE, NV, 89027"
+    }
+   ]
+  },
+  {
+   "name": "Desert Color Trail Park",
+   "town": "St. George",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Eccles Coliseum",
+   "town": "Cedar City",
+   "events": 2,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6757341,
+     "lon": -113.0776134
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.6757601,
+     "lon": -113.0770849,
+     "q": "Eccles Coliseum, Cedar City, Utah",
+     "matched": "Eccles Coliseum, 1150 West, Cedar City, Iron County, Utah, 84720, United States",
+     "osm": "leisure/stadium"
+    }
+   ],
+   "lat": 37.67576,
+   "lon": -113.077085,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Community Center & Splash Pad",
+   "town": "Hurricane",
+   "events": 2,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:hurricane",
+     "lat": 37.175601,
+     "lon": -113.289514
+    },
+    {
+     "via": "census",
+     "lat": 37.175640447419,
+     "lon": -113.289920559751,
+     "q": "63 S 100 W, Hurricane, UT 84737",
+     "matched": "63 S 100 W, HURRICANE, UT, 84737"
+    }
+   ],
+   "lat": 37.17564,
+   "lon": -113.289921,
+   "chosen": "census"
+  },
+  {
+   "name": "Hurricane (Hurricane Library)",
+   "town": "Hurricane",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "nominatim",
+     "lat": 37.1756542,
+     "lon": -113.2942501,
+     "q": "Hurricane (Hurricane Library), Hurricane, Utah",
+     "matched": "Hurricane Valley Library, 36, South 300 West, Hurricane, Washington County, Utah, 84737, United States",
+     "osm": "amenity/library"
+    }
+   ]
+  },
+  {
+   "name": "Canyon View High School",
+   "town": "Cedar City",
+   "events": 2,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.7144114,
+     "lon": -113.0632218
+    },
+    {
+     "via": "census",
+     "lat": 37.712356751211,
+     "lon": -113.066774506748,
+     "q": "166 W 1925 N, Cedar City, UT 84721",
+     "matched": "166 W 1925 N, CEDAR CITY, UT, 84721"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.7143138,
+     "lon": -113.0636822,
+     "q": "Canyon View High School, Cedar City, Utah",
+     "matched": "Canyon View High School, 280 West, Cedar City, Iron County, Utah, 84721, United States",
+     "osm": "amenity/school"
+    }
+   ],
+   "lat": 37.714314,
+   "lon": -113.063682,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Wahweap Marina \u2013 Rainbow Room",
+   "town": "Page",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Nature Hills Farm",
+   "town": "Cedar City",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.7581895,
+     "lon": -113.6103816
+    },
+    {
+     "via": "census",
+     "lat": 37.757041861653,
+     "lon": -113.016214245707,
+     "q": "4326 N 2100 E, Cedar City, UT 84721",
+     "matched": "4326 2100 E, CEDAR CITY, UT, 84721"
+    }
+   ]
+  },
+  {
+   "name": "Wahweap Marina",
+   "town": "Page",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "nominatim",
+     "lat": 36.9934092,
+     "lon": -111.4885889,
+     "q": "Wahweap Marina, Page, Arizona",
+     "matched": "Wahweap Marina Gas Station, 100, Wahweap Boulevard, Wahweap, Page, Coconino County, Arizona, 86040, United States",
+     "osm": "amenity/fuel"
+    }
+   ]
+  },
+  {
+   "name": "Washington Heritage Hall",
+   "town": "Washington City",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.132161858261,
+     "lon": -113.509795670947,
+     "q": "50 North Main, Washington City, UT 84780",
+     "matched": "50 N MAIN ST, WASHINGTON, UT, 84780"
+    }
+   ]
+  },
+  {
+   "name": "Parowan Main Street Park",
+   "town": "Parowan",
+   "events": 2,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.8416877,
+     "lon": -112.8281003
+    },
+    {
+     "via": "census",
+     "lat": 37.842538246204,
+     "lon": -112.82755315745,
+     "q": "16 S Main, Parowan, UT 84761",
+     "matched": "16 MAIN ST, PAROWAN, UT, 84761"
+    }
+   ],
+   "lat": 37.842538,
+   "lon": -112.827553,
+   "chosen": "census"
+  },
+  {
+   "name": "Downtown La Verkin",
+   "town": "LaVerkin",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.199364150066,
+     "lon": -113.269697212435,
+     "q": "100 S Main, LaVerkin, UT 84745",
+     "matched": "100 S MAIN ST, LA VERKIN, UT, 84745"
+    }
+   ]
+  },
+  {
+   "name": "Sullivan Virgin River Soccer Park",
+   "town": "Washington City",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Staheli Family Farm",
+   "town": "Washington City",
+   "events": 2,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:greater-zion",
+     "lat": 37.08495,
+     "lon": -113.49924
+    }
+   ]
+  },
+  {
+   "name": "Mesquite to Moapa Democrats",
+   "town": "Mesquite",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 36.803936691254,
+     "lon": -114.073539443312,
+     "q": "312 West Mesquite, Mesquite, NV 89027",
+     "matched": "312 W MESQUITE BLVD, MESQUITE, NV, 89027"
+    }
+   ]
+  },
+  {
+   "name": "Bowman's Cowboy kitchen",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.7539342,
+     "lon": -113.2425599
+    }
+   ]
+  },
+  {
+   "name": "Thursday",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Cooper (Brooks) Field (COOPER)",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "SUU Student Center",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6758885,
+     "lon": -113.0734252
+    }
+   ]
+  },
+  {
+   "name": "Center for the Arts at Kayenta",
+   "town": "Ivins",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:greater-zion",
+     "lat": 37.1846962,
+     "lon": -113.7068712
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.1842838,
+     "lon": -113.7070371,
+     "q": "Center for the Arts at Kayenta, Ivins, Utah",
+     "matched": "Center for the Arts at Kayenta, 881, Coyote Gulch Court, Kayenta, Ivins, Washington County, Utah, 84738, United States",
+     "osm": "amenity/arts_centre"
+    }
+   ],
+   "lat": 37.184284,
+   "lon": -113.707037,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Brian Head Resort",
+   "town": "Brian Head",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6926111,
+     "lon": -112.8476104
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.7019016,
+     "lon": -112.8504016,
+     "q": "Brian Head Resort, Brian Head, Utah",
+     "matched": "Brian Head Resort, 329, Snowshoe Village Road, Brian Head, Iron County, Utah, 84719, United States",
+     "osm": "leisure/resort"
+    }
+   ],
+   "lat": 37.701902,
+   "lon": -112.850402,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Off The Cuff",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6598179,
+     "lon": -113.0685623
+    },
+    {
+     "via": "census",
+     "lat": 37.661651921884,
+     "lon": -113.06949972323,
+     "q": "913 S Main, Cedar City, UT 84720",
+     "matched": "913 S MAIN ST, CEDAR CITY, UT, 84720"
+    }
+   ],
+   "lat": 37.661652,
+   "lon": -113.0695,
+   "chosen": "census"
+  },
+  {
+   "name": "Parowan Gap Historical Site",
+   "town": "Parowan",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.908957,
+     "lon": -112.984353
+    }
+   ]
+  },
+  {
+   "name": "Gooseberry Mesa National Recreation Trail",
+   "town": "Hurricane",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Sand Hollow Resort",
+   "town": "Hurricane",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "nominatim",
+     "lat": 37.1178837,
+     "lon": -113.4115879,
+     "q": "Sand Hollow Resort, Hurricane, Utah",
+     "matched": "Sand Hollow Resort, 5662, West Clubhouse Drive, Hurricane, Washington County, Utah, 84737, United States",
+     "osm": "leisure/resort"
+    }
+   ]
+  },
+  {
+   "name": "Sonrise Christian Church",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.7098406,
+     "lon": -113.1964069
+    }
+   ]
+  },
+  {
+   "name": "Red Cliffs Mall",
+   "town": "St. George",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.117762335239,
+     "lon": -113.546336007663,
+     "q": "1770 E Red Cliffs, St. George, UT 84790",
+     "matched": "1770 RED CLIFFS DR, ST GEORGE, UT, 84790"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.115992,
+     "lon": -113.5456247,
+     "q": "Red Cliffs Mall, St. George, Utah",
+     "matched": "Red Cliffs Mall, 1770, Red Cliffs Drive, Middleton, St. George, Washington County, Utah, 84690, United States",
+     "osm": "shop/mall"
+    }
+   ],
+   "lat": 37.115992,
+   "lon": -113.545625,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "The RoadHouse BBQ",
+   "town": "Enoch",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.7727394,
+     "lon": -113.073876
+    },
+    {
+     "via": "census",
+     "lat": 37.736739672856,
+     "lon": -113.073877396431,
+     "q": "3308 N Bulldog Rd, Enoch, UT 84721",
+     "matched": "3308 BULLDOG RD, ENOCH, UT, 84721"
+    }
+   ]
+  },
+  {
+   "name": "Casablanca Resort and Casino",
+   "town": "Mesquite",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 36.803752474896,
+     "lon": -114.099329996574,
+     "q": "950 W. Mesquite, Mesquite, NV 89027",
+     "matched": "950 W MESQUITE BLVD, MESQUITE, NV, 89027"
+    }
+   ]
+  },
+  {
+   "name": "City Hall will be closed on November 11",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Triple S Polaris",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6684482,
+     "lon": -113.0632804
+    },
+    {
+     "via": "census",
+     "lat": 37.667971060405,
+     "lon": -113.064060934095,
+     "q": "110 W 535 S, Cedar City, UT 84720",
+     "matched": "110 W 535 S, CEDAR CITY, UT, 84720"
+    }
+   ],
+   "lat": 37.667971,
+   "lon": -113.064061,
+   "chosen": "census"
+  },
+  {
+   "name": "Cedar City Aquatic Center & Leisure Services",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6605343,
+     "lon": -113.0879258
+    },
+    {
+     "via": "census",
+     "lat": 37.659964896802,
+     "lon": -113.089194130299,
+     "q": "2090 W Royal Hunte, Cedar City, UT 84720",
+     "matched": "2090 ROYAL HUNT DR, CEDAR CITY, UT, 84720"
+    }
+   ],
+   "lat": 37.659965,
+   "lon": -113.089194,
+   "chosen": "census"
+  },
+  {
+   "name": "Fractured Lands / Fractured Narratives brings together artists to answer the question: is the abstract landscape driven by formal choices or metaphor? Join us at our opening reception",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Southern Utah University",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6758885,
+     "lon": -113.0734252
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.6748541,
+     "lon": -113.0731048,
+     "q": "Southern Utah University, Cedar City, Utah",
+     "matched": "Southern Utah University, 351, Harding Avenue, Cedar City, Iron County, Utah, 84720, United States",
+     "osm": "amenity/university"
+    }
+   ],
+   "lat": 37.674854,
+   "lon": -113.073105,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Harry Bertoia Foundation",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.132382739918,
+     "lon": -113.615166058289,
+     "q": "1449 N 1400 W, St. George, UT 84770",
+     "matched": "1449 W 1400 N, ST GEORGE, UT, 84770"
+    }
+   ]
+  },
+  {
+   "name": "Snow Canyon Highschool Finish Line",
+   "town": "Ivins",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Festival City Farmers Market",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6776219,
+     "lon": -113.0638391
+    },
+    {
+     "via": "census",
+     "lat": 37.677376104223,
+     "lon": -113.063496667332,
+     "q": "100 W Center St, Cedar City, UT 84720",
+     "matched": "100 W CENTER ST, CEDAR CITY, UT, 84720"
+    }
+   ],
+   "lat": 37.677376,
+   "lon": -113.063497,
+   "chosen": "census"
+  },
+  {
+   "name": "Parking Lot A (PLA)",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Join Mayor Fawcett on Saturday",
+   "town": "Hurricane",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Parking Lot Y (PLY)",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Washington Conference Room (B) (Washington City Library)",
+   "town": "Washington City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Mesquite Nevada Veteran Center",
+   "town": "Mesquite",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 36.796615776681,
+     "lon": -114.095608011377,
+     "q": "840 E. Hafen, Mesquite, NV 89027",
+     "matched": "840 HAFEN LN, MESQUITE, NV, 89027"
+    }
+   ]
+  },
+  {
+   "name": "Cedar Fun Center",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.7115002,
+     "lon": -113.0592285
+    },
+    {
+     "via": "census",
+     "lat": 37.711840994797,
+     "lon": -113.059192347546,
+     "q": "170 E Fiddlers, Cedar City, UT 84721",
+     "matched": "170 E FIDDLERS CANYON RD, CEDAR CITY, UT, 84721"
+    }
+   ],
+   "lat": 37.711841,
+   "lon": -113.059192,
+   "chosen": "census"
+  },
+  {
+   "name": "Mountain View Ranch & Carriage Museum",
+   "town": "Parowan",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.841774,
+     "lon": -112.8406917
+    },
+    {
+     "via": "census",
+     "lat": 37.841330922095,
+     "lon": -112.83988802272,
+     "q": "10 S 600 W, Parowan, UT 84761",
+     "matched": "10 S 600 W, PAROWAN, UT, 84761"
+    }
+   ],
+   "lat": 37.841331,
+   "lon": -112.839888,
+   "chosen": "census"
+  },
+  {
+   "name": "Mesquite Recreation Center",
+   "town": "Mesquite",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 36.80917563444,
+     "lon": -114.069366916814,
+     "q": "100 W. Old Mill Rd, Mesquite, NV 89027",
+     "matched": "100 W OLD MILL RD, MESQUITE, NV, 89027"
+    },
+    {
+     "via": "nominatim",
+     "lat": 36.8084763,
+     "lon": -114.0699845,
+     "q": "Mesquite Recreation Center, Mesquite, Nevada",
+     "matched": "Mesquite Recreation Center, 100, West Old Mill Road, Mesquite, Clark County, Nevada, 89027, United States",
+     "osm": "leisure/sports_centre"
+    }
+   ],
+   "lat": 36.808476,
+   "lon": -114.069985,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Mesquite Veterans Center",
+   "town": "Mesquite",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 36.796615776681,
+     "lon": -114.095608011377,
+     "q": "840 E. Hafen, Mesquite, NV 89027",
+     "matched": "840 HAFEN LN, MESQUITE, NV, 89027"
+    }
+   ]
+  },
+  {
+   "name": "Hurst Baseball Complex (HURST)",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Cedar City Farmers Market",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.7175938,
+     "lon": -113.0586346
+    },
+    {
+     "via": "census",
+     "lat": 37.71710636235,
+     "lon": -113.05940380117,
+     "q": "2232 N Main, Cedar City, UT 84721",
+     "matched": "2232 N MAIN ST, CEDAR CITY, UT, 84721"
+    }
+   ],
+   "lat": 37.717106,
+   "lon": -113.059404,
+   "chosen": "census"
+  },
+  {
+   "name": "Mojave Estates Park",
+   "town": "Ivins",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.162877693896,
+     "lon": -113.679557640828,
+     "q": "300 S Main, Ivins, UT 84738",
+     "matched": "300 S MAIN ST, IVINS, UT, 84738"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.1624235,
+     "lon": -113.6797767,
+     "q": "Mojave Estates Park, Ivins, Utah",
+     "matched": "Mojave Estates Park, Ivins, Washington County, Utah, United States",
+     "osm": "leisure/park"
+    }
+   ],
+   "lat": 37.162424,
+   "lon": -113.679777,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "McQuarrie Memorial DUP Museum",
+   "town": "St. George",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.11067513855,
+     "lon": -113.581234565405,
+     "q": "145 North 100 East, St. George, UT 84770",
+     "matched": "145 N 100 E, ST GEORGE, UT, 84770"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.1105879,
+     "lon": -113.5815627,
+     "q": "McQuarrie Memorial DUP Museum, St. George, Utah",
+     "matched": "McQuarrie Memorial Pioneer DUP Museum, East 150 North, St. George, Washington County, Utah, 84770, United States",
+     "osm": "tourism/museum"
+    }
+   ],
+   "lat": 37.110588,
+   "lon": -113.581563,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Virgin Valley High School Theater",
+   "town": "Mesquite",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 36.814015787687,
+     "lon": -114.053435440438,
+     "q": "820 Valley View, Mesquite, NV 89027",
+     "matched": "820 VALLEY VIEW DR, MESQUITE, NV, 89027"
+    }
+   ]
+  },
+  {
+   "name": "Mesquite Senior Center",
+   "town": "Mesquite",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 36.8091817934,
+     "lon": -114.069416886222,
+     "q": "102 W. Old Mill Road, Mesquite, NV 89027",
+     "matched": "102 W OLD MILL RD, MESQUITE, NV, 89027"
+    },
+    {
+     "via": "nominatim",
+     "lat": 36.8071943,
+     "lon": -114.0701423,
+     "q": "Mesquite Senior Center, Mesquite, Nevada",
+     "matched": "Mesquite Senior Center, 102, West Old Mill Road, Mesquite, Clark County, Nevada, 89027, United States",
+     "osm": "amenity/social_facility"
+    }
+   ],
+   "lat": 36.807194,
+   "lon": -114.070142,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "City Hall will be closed on November 26-27",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "TECHRIDGE Pavillion",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.097222316934,
+     "lon": -113.594134931307,
+     "q": "475 Donlee, St. George, UT 84770",
+     "matched": "475 S DONLEE DR, ST GEORGE, UT, 84770"
+    }
+   ]
+  },
+  {
+   "name": "Toquerville Trails Center Street Park",
+   "town": "Toquerville",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.249247219944,
+     "lon": -113.290753633857,
+     "q": "425 W Center Street, Toquerville, UT 84774",
+     "matched": "425 W CENTER ST, TOQUERVILLE, UT, 84774"
+    }
+   ]
+  },
+  {
+   "name": "Parowan",
+   "town": "Parowan",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.8421975,
+     "lon": -112.8279996
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.7772277,
+     "lon": -112.8363705,
+     "q": "Parowan, Parowan, Utah",
+     "matched": "Parowan Creek, Parowan, Iron County, Utah, United States",
+     "osm": "waterway/stream"
+    }
+   ]
+  },
+  {
+   "name": "Parowan Main Street",
+   "town": "Parowan",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.8489454,
+     "lon": -112.8277252
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.84405,
+     "lon": -112.8280194,
+     "q": "Parowan Main Street, Parowan, Utah",
+     "matched": "State Bank of Southern Utah, 93, North Main Street, Parowan, Iron County, Utah, 84761, United States",
+     "osm": "amenity/bank"
+    }
+   ],
+   "lat": 37.84405,
+   "lon": -112.828019,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Cedar City Downtown",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6777021,
+     "lon": -113.0613724
+    },
+    {
+     "via": "census",
+     "lat": 37.677536165985,
+     "lon": -113.061590911472,
+     "q": "10 N Main, Cedar City, UT 84720",
+     "matched": "10 N MAIN ST, CEDAR CITY, UT, 84720"
+    }
+   ],
+   "lat": 37.677536,
+   "lon": -113.061591,
+   "chosen": "census"
+  },
+  {
+   "name": "Saint Jude's Episcopal Church",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6787254,
+     "lon": -113.0648161
+    },
+    {
+     "via": "census",
+     "lat": 37.678152875916,
+     "lon": -113.065113408602,
+     "q": "70 N 200 W, Cedar City, UT 84720",
+     "matched": "70 N 200 W, CEDAR CITY, UT, 84720"
+    }
+   ],
+   "lat": 37.678153,
+   "lon": -113.065113,
+   "chosen": "census"
+  },
+  {
+   "name": "Study Room A (Santa Clara Library)",
+   "town": "Santa Clara",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Study Room B (Santa Clara Library)",
+   "town": "Santa Clara",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "True Life Center",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.7159628,
+     "lon": -113.061313
+    },
+    {
+     "via": "census",
+     "lat": 37.715553331903,
+     "lon": -113.060004109282,
+     "q": "2111 N Main, Cedar City, UT 84721",
+     "matched": "2111 N MAIN ST, CEDAR CITY, UT, 84721"
+    }
+   ],
+   "lat": 37.715553,
+   "lon": -113.060004,
+   "chosen": "census"
+  },
+  {
+   "name": "Historic Town Square",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Holland Plaza (HCCPLZA)",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "IMPAC Studio",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6840571,
+     "lon": -113.0642271
+    },
+    {
+     "via": "census",
+     "lat": 37.684205371603,
+     "lon": -113.063608294684,
+     "q": "389 N 100 W, Cedar City, UT 84721",
+     "matched": "389 N 100 W, CEDAR CITY, UT, 84721"
+    }
+   ],
+   "lat": 37.684205,
+   "lon": -113.063608,
+   "chosen": "census"
+  },
+  {
+   "name": "Mesquite Blvd between Arrowhead & Willow",
+   "town": "Mesquite",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Town Hall",
+   "town": "Virgin",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.201113059179,
+     "lon": -113.187382653393,
+     "q": "40 Main, Virgin, UT 84779",
+     "matched": "40 MAIN ST, VIRGIN, UT, 84779"
+    }
+   ]
+  },
+  {
+   "name": "Frisby Farms",
+   "town": "Kanarraville",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.4821341,
+     "lon": -113.2184403
+    }
+   ]
+  },
+  {
+   "name": "Festival Hall / Heritage Conference Center",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6654494,
+     "lon": -113.0728668
+    },
+    {
+     "via": "census",
+     "lat": 37.538352909922,
+     "lon": -113.180845670058,
+     "q": "105 N 100 E, Cedar City, UT 84720",
+     "matched": "105 N 100 E, CEDAR CITY, UT, 84720"
+    }
+   ]
+  },
+  {
+   "name": "Saints & Sinners",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.113614786344,
+     "lon": -113.595544861361,
+     "q": "307 N Bluff St., St. George, UT 84770",
+     "matched": "307 N BLUFF ST, ST GEORGE, UT, 84770"
+    }
+   ]
+  },
+  {
+   "name": "Wanlass Park",
+   "town": "LaVerkin",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.207780181656,
+     "lon": -113.269627933201,
+     "q": "320 N Main, LaVerkin, UT 84745",
+     "matched": "320 N MAIN ST, LA VERKIN, UT, 84745"
+    }
+   ]
+  },
+  {
+   "name": "Red Acre Farm CSA",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.7572638,
+     "lon": -113.0927372
+    },
+    {
+     "via": "census",
+     "lat": 37.7567806647,
+     "lon": -113.092966736306,
+     "q": "2322 W 4375 N, Cedar City, UT 84721",
+     "matched": "2322 W 4375 N, CEDAR CITY, UT, 84721"
+    }
+   ],
+   "lat": 37.756781,
+   "lon": -113.092967,
+   "chosen": "census"
+  },
+  {
+   "name": "The Bumbleberry Theatre",
+   "town": "Springdale",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Heritage Center Theater",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6788889,
+     "lon": -113.0602778
+    },
+    {
+     "via": "census",
+     "lat": 37.538352909922,
+     "lon": -113.180845670058,
+     "q": "105 N 100 E, Cedar City, UT 84720",
+     "matched": "105 N 100 E, CEDAR CITY, UT, 84720"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.6792662,
+     "lon": -113.0605935,
+     "q": "Heritage Center Theater, Cedar City, Utah",
+     "matched": "Heritage Center Theater, 105 N, 100 East, Cedar City, Iron County, Utah, 84720, United States",
+     "osm": "amenity/theatre"
+    }
+   ],
+   "lat": 37.679266,
+   "lon": -113.060593,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Parowan High School",
+   "town": "Parowan",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.8455991,
+     "lon": -112.8291709
+    },
+    {
+     "via": "census",
+     "lat": 37.84534918434,
+     "lon": -112.827604454046,
+     "q": "168 N Main, Parowan, UT 84761",
+     "matched": "168 N MAIN ST, PAROWAN, UT, 84761"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.8446975,
+     "lon": -112.8285552,
+     "q": "Parowan High School, Parowan, Utah",
+     "matched": "Parowan High School, West 100 North, Parowan, Iron County, Utah, 84761, United States",
+     "osm": "amenity/school"
+    }
+   ],
+   "lat": 37.844698,
+   "lon": -112.828555,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Crosby Family Confluence Park",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Three Falls Park",
+   "town": "Hurricane",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "nominatim",
+     "lat": 37.1638261,
+     "lon": -113.2990941,
+     "q": "Three Falls Park, Hurricane, Utah",
+     "matched": "Three Falls Park, Hurricane, Washington County, Utah, United States",
+     "osm": "leisure/park"
+    }
+   ]
+  },
+  {
+   "name": "Cross Hollow Event Center / Diamond Z Arena",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6781878,
+     "lon": -113.1083781
+    }
+   ]
+  },
+  {
+   "name": "Dixie High School",
+   "town": "St. George",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.096264562001,
+     "lon": -113.575924104842,
+     "q": "350 East 700 South, St. George, UT 84770",
+     "matched": "350 E 700 S, ST GEORGE, UT, 84770"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.095227,
+     "lon": -113.5781081,
+     "q": "Dixie High School, St. George, Utah",
+     "matched": "Dixie High School, Flood Street, St. George, Washington County, Utah, 84771, United States",
+     "osm": "amenity/school"
+    }
+   ],
+   "lat": 37.095227,
+   "lon": -113.578108,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Ivins City Park",
+   "town": "Ivins",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:greater-zion",
+     "lat": 37.169991,
+     "lon": -113.681906
+    },
+    {
+     "via": "census",
+     "lat": 37.170030325123,
+     "lon": -113.681841434659,
+     "q": "100 N 100 W, Ivins, UT 84738",
+     "matched": "100 N 100 W, IVINS, UT, 84738"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.1693178,
+     "lon": -113.6812319,
+     "q": "Ivins City Park, Ivins, Utah",
+     "matched": "Ivins City Park, Ivins, Washington County, Utah, United States",
+     "osm": "leisure/park"
+    }
+   ],
+   "lat": 37.169318,
+   "lon": -113.681232,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Cedar City Cemetery",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6906362,
+     "lon": -113.0630012
+    },
+    {
+     "via": "census",
+     "lat": 37.689130354312,
+     "lon": -113.06190637199,
+     "q": "685 N Main, Cedar City, UT 84721",
+     "matched": "685 N MAIN ST, CEDAR CITY, UT, 84721"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.6911539,
+     "lon": -113.0644231,
+     "q": "Cedar City Cemetery, Cedar City, Utah",
+     "matched": "Cedar City Cemetery, Cedar City, Iron County, Utah, United States",
+     "osm": "landuse/cemetery"
+    }
+   ],
+   "lat": 37.691154,
+   "lon": -113.064423,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "City Hall will be closed on December 25",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "City Hall will be closed on January 1",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "The Tech Ridge Staircase",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Heritage Center Theatre",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "verified",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6773637,
+     "lon": -113.0617596
+    },
+    {
+     "via": "census",
+     "lat": 37.538352909922,
+     "lon": -113.180845670058,
+     "q": "105 N 100 E, Cedar City, UT 84720",
+     "matched": "105 N 100 E, CEDAR CITY, UT, 84720"
+    },
+    {
+     "via": "nominatim",
+     "lat": 37.6792662,
+     "lon": -113.0605935,
+     "q": "Heritage Center Theatre, Cedar City, Utah",
+     "matched": "Heritage Center Theater, 105 N, 100 East, Cedar City, Iron County, Utah, 84720, United States",
+     "osm": "amenity/theatre"
+    }
+   ],
+   "lat": 37.679266,
+   "lon": -113.060593,
+   "chosen": "nominatim"
+  },
+  {
+   "name": "Southern Utah University Sharwan Smith Center",
+   "town": "Cedar City",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "source:visit-cedar-city",
+     "lat": 37.6758885,
+     "lon": -113.0734252
+    }
+   ]
+  },
+  {
+   "name": "Encampment Mall North (EMNO)",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Sand Hollow Aquatic Center",
+   "town": "Hurricane",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "The Shores Desert Color",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": []
+  },
+  {
+   "name": "Washington County School District",
+   "town": "St. George",
+   "events": 1,
+   "status": "needs_check",
+   "hand_checked": false,
+   "candidates": [
+    {
+     "via": "census",
+     "lat": 37.108150754965,
+     "lon": -113.585905342365,
+     "q": "121 W Tabernacle, St. George, UT 84770",
+     "matched": "121 W TABERNACLE, ST GEORGE, UT, 84770"
+    }
+   ]
+  }
+ ]
+}

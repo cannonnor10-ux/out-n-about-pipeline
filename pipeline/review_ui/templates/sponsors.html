@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review sponsors · Out N About</title>
+<link rel="icon" href="{{ url_for('static', filename='logo-circle.png') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='review.css') }}">
+<style>.tabs{display:flex;gap:10px;margin:8px 16px}.tabs a{font-weight:700}.prob{color:#8f3412;font-size:14px}.lab{font-size:11px;font-weight:800;padding:2px 7px;border-radius:999px;background:#efe6d8}
+.addf{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;margin:12px 16px;padding:12px;border:1px solid #ddd;border-radius:12px}.addf label{display:flex;flex-direction:column;font-size:13px}
+.msg{margin:8px 16px;padding:8px 12px;background:#fff4c2;border-radius:8px}.rules{margin:8px 16px;font-size:14px}</style>
+</head><body>
+<header class="bar">
+  <img src="{{ url_for('static', filename='logo-circle.png') }}" alt="">
+  <div><h1>Review sponsors</h1><p>{{ counts.pending or 0 }} pending · {{ counts.approved or 0 }} approved · {{ counts.rejected or 0 }} rejected · <b>{{ public }}</b> in sponsors_public.json</p></div>
+  <div style="margin-left:auto;font-size:13px">{% if login_mode == 'local-dev' %}<b>Local dev, no login</b>{% elif reviewer %}Signed in as {{ reviewer }} <form method="post" action="/logout" style="display:inline"><button class="btn outline">Sign out</button></form>{% endif %}</div>
+</header>
+<nav class="tabs"><a href="{{ url_for('index') }}">Events</a><a href="{{ url_for('hikes_index') }}">Hikes</a><b>Sponsors</b></nav>
+{% if msg %}<div class="msg" role="status">{{ msg }}</div>{% endif %}
+<div class="rules"><b>Rules.</b> Nothing shows on the site until a record is approved and today is between its start and end dates. Labels on the site: {% for k,v in kinds.items() %}<span class="lab">{{ v }}</span> ({{ k }}){{ ', ' if not loop.last }}{% endfor %}.
+Never accepted: adult content, drugs and substances (cannabis, CBD, THC, vapes, kratom), and bars, nightclubs, breweries, liquor stores or adult parties where alcohol or adult content is the service or brand. A restaurant that serves alcohol is fine. Featured event pins sit in their own row; the event list keeps date order so free events are never pushed down.</div>
+<main id="list">
+{% for r in recs %}
+<article class="ev {{ r.review_status }}" id="{{ r.id }}">
+ <h2>{{ r.name }} <span class="lab">{{ kinds.get(r.kind, r.kind) }}</span></h2>
+ <p class="meta">{{ r.id }} · {{ r.category }} · {{ r.start }} to {{ r.end }} {% if not r.in_date %}(not in date today){% endif %} · status <b>{{ r.review_status }}</b></p>
+ <p>{{ r.description }}</p>
+ <p class="meta">Placements: {{ r.placements|join(', ') }}{% if r.towns %} · towns: {{ r.towns|join(', ') }}{% endif %} · <a href="{{ r.link }}" target="_blank" rel="noopener">{{ r.link }}</a></p>
+ {% if r.problems %}<p class="prob"><b>Cannot be approved:</b> {{ r.problems|join('; ') }}</p>{% endif %}
+ {% if r.review_note %}<p class="meta">Note: {{ r.review_note }}</p>{% endif %}
+ <form method="post" action="/sponsors/decide" class="row">
+  <input type="hidden" name="id" value="{{ r.id }}"><input name="note" placeholder="Note (optional)">
+  <button class="btn navy" name="status" value="approved" {{ 'disabled' if r.problems }}>Approve</button>
+  <button class="btn outline" name="status" value="rejected">Reject</button>
+  <button class="btn outline" name="status" value="pending">Reset</button>
+ </form>
+</article>
+{% else %}
+<p class="count">No sponsor records yet, so every sponsor slot on the site stays empty and hidden.</p>
+{% endfor %}
+</main>
+<h2 style="margin:16px">Add a record (starts as pending)</h2>
+<form class="addf" method="post" action="/sponsors/add">
+ <label>Id (lowercase, dashes)<input name="id" required pattern="[a-z0-9-]+"></label>
+ <label>Name<input name="name" required></label>
+ <label>Kind<select name="kind">{% for k,v in kinds.items() %}<option value="{{k}}">{{ v }}</option>{% endfor %}</select></label>
+ <label>Category<input name="category" required placeholder="restaurant, outfitter, lodging"></label>
+ <label>Link (https)<input name="link" required type="url"></label>
+ <label>Start<input name="start" type="date" required></label>
+ <label>End<input name="end" type="date" required></label>
+ <label>Placements (comma list)<input name="placements" required placeholder="presented_by:home, event_pin:ID, plan_trip"></label>
+ <label>Towns for Plan your trip (optional)<input name="towns" placeholder="Springdale, St. George"></label>
+ <label style="grid-column:1/-1">Description<input name="description"></label>
+ <button class="btn navy" type="submit">Add as pending</button>
+</form>
+</body></html>

@@ -1,0 +1,200 @@
+{
+ "note": "Hand-checked venues (Nov 4, 2026). These override seeded entries. Add an entry here after checking a venue on a map.",
+ "venues": [
+  {
+   "name": "Washington City Library",
+   "lat": 37.1343887,
+   "lon": -113.5043559,
+   "town": "Washington City",
+   "aliases": [
+    "Washington Community Room (Washington City Library)",
+    "Washington (Washington City Library)"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM amenity=library, 220 N 300 E Washington",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Hurricane Valley Library",
+   "lat": 37.1756542,
+   "lon": -113.2942501,
+   "town": "Hurricane",
+   "aliases": [
+    "Hurricane Community Room (Hurricane Library)",
+    "Hurricane Community Room",
+    "Hurricane (Hurricane Library)"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM amenity=library, 36 S 300 W Hurricane",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Santa Clara Library",
+   "lat": 37.1273264,
+   "lon": -113.6367767,
+   "town": "Santa Clara",
+   "aliases": [
+    "Community Room (Santa Clara Library)"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM amenity=library, 1099 Lava Flow Dr",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "St. George Library",
+   "lat": 37.1068516,
+   "lon": -113.5850713,
+   "town": "St. George",
+   "aliases": [
+    "Forsyth Community Room A (St. George Library)"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM amenity=library, 88 W 100 S",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Hildale Library",
+   "lat": 37.0060498,
+   "lon": -112.9637055,
+   "town": "Hildale",
+   "aliases": [
+    "Hildale Community Room - Side A (Hildale Library)",
+    "Hildale Community Room",
+    "Conference Room (Hildale Library)"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM amenity=library, 440 E Newel Ave",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Kanab City Library",
+   "lat": 37.0543727,
+   "lon": -112.5281544,
+   "town": "Kanab",
+   "aliases": [],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM amenity=library, Main St Kanab",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Eccles Fine Arts Center",
+   "lat": 37.1052415,
+   "lon": -113.5673802,
+   "town": "St. George",
+   "aliases": [
+    "Eccles Fine Arts Center (ECCLES)",
+    "Dolores Dore Eccles Fine Arts Center"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM building, Utah Tech campus",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Greater Zion Stadium",
+   "lat": 37.0995461,
+   "lon": -113.5673889,
+   "town": "St. George",
+   "aliases": [
+    "Greater Zion Stadium (GZS)"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM leisure=stadium",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Burns Arena",
+   "lat": 37.1015093,
+   "lon": -113.5670344,
+   "town": "St. George",
+   "aliases": [
+    "M. Anthony Burns Arena (BURNS)"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM leisure=stadium",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Human Performance Center",
+   "lat": 37.1034758,
+   "lon": -113.5678205,
+   "town": "St. George",
+   "aliases": [
+    "Human Performance Center (HPC)"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM sports_centre",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Snow Canyon State Park",
+   "lat": 37.1957,
+   "lon": -113.6495,
+   "town": "Ivins",
+   "aliases": [],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "OSM park relation centroid; utah-state-parks feed point 37.1765,-113.6469 is the south (Ivins) edge, about 2 km off, accepted",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Sand Hollow State Park",
+   "lat": 37.11182,
+   "lon": -113.392611,
+   "town": "Hurricane",
+   "aliases": [
+    "Sand Hollow State Park, 3351 Sand Hollow Rd"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "Census match 3351 SAND HOLLOW RD HURRICANE 84737; OSM park centroid 37.1130,-113.3748 agrees within 1.6 km. utah-state-parks feed point 37.1367,-113.6447 is in Santa Clara, about 22 km west, rejected",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "St. George Museum of Art",
+   "lat": 37.1116,
+   "lon": -113.5819,
+   "town": "St. George",
+   "aliases": [
+    "St George Art Museum"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "Census match 47 E 200 N St George",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "The Electric Theater Center",
+   "lat": 37.1081,
+   "lon": -113.5819,
+   "town": "St. George",
+   "aliases": [
+    "Electric Theater"
+   ],
+   "status": "verified",
+   "hand_checked": true,
+   "note": "Census match 68 E Tabernacle St George",
+   "checked": "2026-11-04"
+  },
+  {
+   "name": "Nature Hills Farm",
+   "lat": 37.757042,
+   "lon": -113.016214,
+   "town": "Cedar City",
+   "aliases": [],
+   "status": "verified",
+   "hand_checked": true,
+   "checked": "2026-11-04",
+   "note": "Address 4326 N 2100 E, Cedar City UT 84721 confirmed by naturehillsfarm.com/directions.html, agritourism.utah.gov listing and visitcedarcity.com farms page; Census geocode 37.757042,-113.016214 (a public place listing gives 37.756985,-113.015826, 0.04 km apart). visit-cedar-city feed point 37.7582,-113.6104 is about 52 km west (longitude typo), rejected"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+From: TEST Example City <news@news.example.org>
+To: pivottrue@mail.grokbot.com
+Subject: TEST FIXTURE - November Community Calendar
+Date: Mon, 02 Nov 2026 08:00:00 -0700
+Message-ID: <test-fixture-01@news.example.org>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<p><a href="https://us1.campaign-archive.com/?e=abc123&u=111&id=222">View this email in your browser</a></p>
+<h2>TEST FIXTURE: not real events</h2>
+<h3>Saturday, November 14</h3>
+<p><a href="https://example.org/events/test-tree-lighting?utm_source=newsletter&mc_eid=xyz">TEST Tree Lighting</a> — 6:00 p.m. at Veterans Park, Washington, UT. Free cocoa.</p>
+<p><a href="https://news.us1.list-manage.com/track/click?u=1&id=2&e=3">TEST Craft Fair</a> — 10 a.m. - 2 p.m. at the Community Center</p>
+<h3>Dec. 5</h3>
+<p>TEST Holiday Concert: 7 pm at Heritage Hall, 25 E Telegraph St, Washington, UT 84780</p>
+<p>Utility office closures and other news below.</p>
+<p>Join us every Tuesday for TEST story time.</p>
+<p>TEST Food Drive coming soon, date to be announced.</p>
+<p>You are receiving this email because you signed up. <a href="https://news.us1.list-manage.com/unsubscribe?u=1">Unsubscribe</a></p>
+<p>Nov 30 TEST should not parse (after footer)</p>
+</body></html>

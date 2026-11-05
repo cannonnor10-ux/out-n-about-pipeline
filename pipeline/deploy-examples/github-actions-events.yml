@@ -1,0 +1,26 @@
+# EXAMPLE ONLY. Not installed. Copy to .github/workflows/ in the site repo when approved.
+name: ingest-events
+on:
+  schedule:
+    # once a day. Cron is UTC: 13:17 UTC = 6:17 AM MST (Nov to Mar) / 7:17 AM MDT (Mar to Nov).
+    # Use "17 12 * * *" instead to sit at 6:17 AM during daylight time (5:17 AM in winter).
+    - cron: "17 13 * * *"
+  workflow_dispatch: {}
+concurrency: ingest-events
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r pipeline/requirements.txt
+      - run: cd pipeline && python -m ona_pipeline.run
+      - name: Save outputs
+        run: |
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          git add pipeline/data/events.json pipeline/data/events_public.json pipeline/data/review_state.json pipeline/data/report.md
+          git commit -m "events: scheduled ingest" || echo "no changes"
+          git push

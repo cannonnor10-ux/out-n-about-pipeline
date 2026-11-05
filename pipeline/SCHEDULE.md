@@ -1,0 +1,39 @@
+# Schedule (not set up)
+
+Target cadence: once a day, early morning Mountain time (Cannon's call, Nov 3, 2026), at minute 17 to
+avoid top-of-hour load on source sites. All cron times are UTC because Vercel Cron and GitHub
+Actions both use UTC, and Utah shifts between MST (UTC-7) and MDT (UTC-6):
+
+    cron: "17 13 * * *"       # 6:17 AM MST (early Nov to mid Mar), 7:17 AM MDT (mid Mar to early Nov)
+    cron: "17 12 * * *"       # 5:17 AM MST, 6:17 AM MDT (pick this one to be at 6 AM in summer)
+
+A run takes about 6 to 10 minutes: about 3 minutes to fetch 19 sources (polite per-host delays,
+LibCal and Brian Head ask for a 10 second crawl delay) and the rest for link checks. Link results
+that were OK within 24 hours (7 days for hosts with a long crawl delay) are reused, and each host
+gets at most 7 minutes of link checking per run, so runs stay bounded as sources grow.
+
+After the ingest, the site build runs in the same workflow (see PLAN-real-data.md), so the site
+refreshes once a day too. A "Publish now" button in the review UI can trigger an extra build at any time.
+
+## Option A: GitHub Actions (recommended for the Python pipeline)
+
+See deploy-examples/github-actions-events.yml. It runs the pipeline, then commits
+data/events_public.json or uploads it to storage. The review state
+(data/review_state.json) must persist between runs, so either commit it to the
+repo or move it to the database (Supabase) once the site has one.
+
+## Option B: Vercel Cron
+
+Vercel Cron calls an HTTP route on a schedule (Hobby plans allow daily crons, which now fits).
+Vercel Python functions have time limits, so the cron route should only trigger the job (for example
+a GitHub Actions workflow_dispatch) or the pipeline should be ported to a Node route that
+writes to the database. Example vercel.json:
+
+    { "crons": [ { "path": "/api/cron/ingest-events", "schedule": "17 13 * * *" } ] }
+
+Nothing here has been installed, deployed or scheduled.
+
+## Weekly Sunday run (Nov 5, 2026, Cannon: "once a week on Sunday mornings")
+- Chosen cron: "17 13 * * 0" = Sundays 6:17 AM MST in winter, 7:17 AM MDT in summer. ("17 12 * * 0" would be 5:17 AM MST / 6:17 AM MDT.)
+- Draft workflow: deploy-examples/github-actions-weekly.yml (events only; hikes as committed prebuilt data; demo build with ONA_DEMO_AUTO_APPROVE=1; deploy only if shoot_and_verify passes fully).
+- NOT installed yet: the GitHub connector here can't create repos, push files, set Actions secrets or dispatch workflows. Needs Cannon (see LAUNCH-PROGRESS.md).

@@ -1,0 +1,12 @@
+{
+ "_note": "SAMPLE businesses for layout and demo only. Not real places. Names, perks, hours and pin locations are placeholders (pins sit near the town center, not at a real address). Replace with real partner listings before launch.",
+ "businesses": [
+  {"slug": "sample-ice-cream-shop", "name": "Sample Ice Cream Shop", "category": "Dessert", "emoji": "🍦", "town": "St. George", "lat": 37.1041, "lon": -113.5841, "perk": "Show this screen: free topping", "hours": "Sample hours: open until 10 PM", "sponsored": true, "blurb": "Sample listing used to show how a sponsored partner card looks."},
+  {"slug": "sample-coffee-co", "name": "Sample Coffee Co.", "category": "Coffee", "emoji": "☕", "town": "St. George", "lat": 37.0952, "lon": -113.5753, "perk": "Free kids cocoa with any drink", "hours": "Sample hours: open until 6 PM", "sponsored": false, "blurb": "Sample listing used to show a perk card."},
+  {"slug": "sample-bike-and-trail-outfitters", "name": "Sample Bike & Trail Outfitters", "category": "Gear", "emoji": "🚲", "town": "Hurricane", "lat": 37.1760, "lon": -113.2870, "perk": "10% off trail maps and rentals", "hours": "Sample hours: open until 7 PM", "sponsored": false, "blurb": "Sample listing for an outdoor gear shop."},
+  {"slug": "sample-taco-stand", "name": "Sample Taco Stand", "category": "Food", "emoji": "🌮", "town": "Washington", "lat": 37.1310, "lon": -113.5080, "perk": "Free chips and salsa for families", "hours": "Sample hours: open until 9 PM", "sponsored": false, "blurb": "Sample listing for a casual food spot."},
+  {"slug": "sample-canyon-bakery", "name": "Sample Canyon Bakery", "category": "Food", "emoji": "🥐", "town": "Springdale", "lat": 37.1885, "lon": -112.9990, "perk": "Trail snack pack: 2 for 1 before 9 AM", "hours": "Sample hours: open until 3 PM", "sponsored": false, "blurb": "Sample listing near the park entrance."},
+  {"slug": "sample-family-fun-center", "name": "Sample Family Fun Center", "category": "Family fun", "emoji": "🎳", "town": "Cedar City", "lat": 37.6780, "lon": -113.0610, "perk": "Kids bowl free on Tuesdays", "hours": "Sample hours: open until 11 PM", "sponsored": false, "blurb": "Sample listing for an indoor rainy-day spot."},
+  {"slug": "sample-outfitter-kanab", "name": "Sample Kanab Outfitter", "category": "Gear", "emoji": "🧭", "town": "Kanab", "lat": 37.0480, "lon": -112.5270, "perk": "Free trail conditions briefing", "hours": "Sample hours: open until 5 PM", "sponsored": false, "blurb": "Sample listing for a guide and gear shop."}
+ ]
+}

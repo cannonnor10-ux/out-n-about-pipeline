@@ -1,0 +1,14 @@
+.secrets/
+**/.venv/
+__pycache__/
+app/dist/
+app/dist-*/
+app/cache/
+app/screenshots/
+app/demo-data/
+app/deploy/*
+!app/deploy/vercel.json
+pipeline/data/backups/
+pipeline/hikes/raw/pbf/
+*.lock
+.env

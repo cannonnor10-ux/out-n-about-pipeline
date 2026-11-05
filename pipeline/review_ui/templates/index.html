@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review events · Out N About</title>
+<link rel="icon" href="{{ url_for('static', filename='logo-circle.png') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='review.css') }}">
+</head><body>
+{% if sample %}<div class="sampletag">Sample review state</div>{% endif %}
+<header class="bar">
+  <img src="{{ url_for('static', filename='logo-circle.png') }}" alt="">
+  <div><h1>Review events</h1><p>{{ counts.pending or 0 }} pending · {{ counts.approved or 0 }} approved · {{ counts.rejected or 0 }} rejected · <b id="pubcount">{{ public_count }}</b> live in events_public.json</p></div>
+  <div style="margin-left:auto;font-size:13px">{% if login_mode == 'local-dev' %}<b>Local dev, no login</b>{% elif reviewer %}Signed in as {{ reviewer }} <form method="post" action="/logout" style="display:inline"><button class="btn outline">Sign out</button></form>{% endif %}</div>
+</header>
+<nav style="display:flex;gap:10px;margin:8px 16px;font-weight:700"><b>Events</b><a href="{{ url_for('hikes_index') }}">Hikes</a><a href="/sponsors">Sponsors</a></nav>
+{% if request.args.msg %}<div class="flash">{{ request.args.msg }}</div>{% endif %}
+
+<form class="filters" method="get">
+  <label>Status<select name="status">{% for s in ['pending','approved','rejected','all'] %}<option value="{{s}}" {{'selected' if f.status==s}}>{{ s|capitalize }}</option>{% endfor %}</select></label>
+  <label>Source<select name="source"><option value="">All sources</option>{% for s in sources %}<option value="{{s}}" {{'selected' if f.source==s}}>{{ labels.get(s, s) }}</option>{% endfor %}</select></label>
+  <label>Town<select name="town"><option value="">All towns</option>{% for t in towns %}<option {{'selected' if f.town==t}}>{{t}}</option>{% endfor %}</select></label>
+  <label>Category<select name="category"><option value="">All categories</option>{% for c in categories %}<option {{'selected' if f.category==c}}>{{c}}</option>{% endfor %}</select></label>
+  <label>Civic meetings<select name="civic">{% for v,l in [('hide','Hide'),('show','Show'),('only','Only civic')] %}<option value="{{v}}" {{'selected' if f.civic==v}}>{{l}}</option>{% endfor %}</select></label>
+  <label class="wide">Search<input name="q" value="{{ f.q }}" placeholder="Title or venue"></label>
+  <button class="btn navy" type="submit">Apply filters</button>
+</form>
+
+<details class="bulk">
+  <summary>Bulk approve a source</summary>
+  <form method="post" action="{{ url_for('bulk') }}" onsubmit="return confirm('Approve every pending item from this source?')">
+    <select name="source" required><option value="">Choose a source</option>{% for s, n in pending_by_source.most_common() if s != "newsletters" %}<option value="{{s}}">{{ labels.get(s, s) }} ({{n}} pending)</option>{% endfor %}</select>
+    <label class="check"><input type="checkbox" name="include_civic" value="1"> Include civic meetings</label>
+    <button class="btn primary" type="submit">Approve all pending</button>
+  </form>
+</details>
+
+<p class="count">{{ total }} match{{ '' if total==1 else 'es' }}{% if total > limit %}, showing {{ limit }}{% endif %}</p>
+
+<main id="list">
+{% for e in events %}{% set w = e|when %}
+<article class="ev {{ e.review_status }}" id="{{ e.id }}" data-id="{{ e.id }}">
+  <div class="when"><b>{{ w.day }}</b><span>{{ w.range }}</span></div>
+  <h2>{{ e.title }}</h2>
+  <p class="meta">{{ e.venue or 'Venue not given' }}{% if e.town %} · {{ e.town }}{% endif %}</p>
+  <p class="meta src">{{ labels.get(e.source, e.source) }}{% if e.also_listed_on %} · also on {% for a in e.also_listed_on %}{{ labels.get(a.source, a.source) }}{{ ', ' if not loop.last }}{% endfor %}{% endif %}
+    · <a href="{{ e.url }}" target="_blank" rel="noopener">Original{% if e.url_kind == 'listing' %} (listing page){% endif %} ↗</a>
+    {% if e.url_ok is false %}<span class="bad">link failed</span>{% endif %}</p>
+  {% if e.is_civic %}<p class="civic">Civic: {{ e.civic_reason }}. Hidden on the site by default.</p>{% endif %}
+  <div class="actions">
+    <form method="post" action="{{ url_for('category') }}" class="catf">
+      <input type="hidden" name="id" value="{{ e.id }}"><input type="hidden" name="next" value="{{ request.full_path }}">
+      <select name="category" aria-label="Category">{% for c in categories %}<option {{'selected' if e.category==c}}>{{c}}</option>{% endfor %}</select>
+      {% if e.category_edited %}<span class="edited">edited</span>{% endif %}
+      <noscript><button class="btn outline">Save</button></noscript>
+    </form>
+    <span class="status s-{{ e.review_status }}">{{ e.review_status }}</span>
+    <form method="post" action="{{ url_for('decide') }}" class="dec">
+      <input type="hidden" name="id" value="{{ e.id }}"><input type="hidden" name="next" value="{{ request.full_path }}">
+      <button class="btn outline" name="status" value="rejected">Reject</button>
+      <button class="btn primary" name="status" value="approved">Approve</button>
+    </form>
+  </div>
+</article>
+{% else %}
+<div class="empty"><h2>Nothing to review here</h2><p>No events match these filters. Try another status or source, or run the pipeline to pull new events.</p></div>
+{% endfor %}
+</main>
+{% if total > limit %}<p class="more"><a class="btn outline" href="?{{ request.query_string.decode() }}&limit={{ limit + 40 }}">Show more</a></p>{% endif %}
+<footer>Data: {{ data_dir }}</footer>
+<script>
+// Progressive enhancement: act in place without reloading the list.
+document.querySelectorAll('form.dec').forEach(f => f.addEventListener('submit', async ev => {
+  ev.preventDefault();
+  const btn = ev.submitter, fd = new FormData(f); fd.set('status', btn.value);
+  const r = await fetch(f.action, {method: 'POST', body: fd, headers: {Accept: 'application/json'}});
+  if (!r.ok) { alert('Could not save'); return; }
+  const j = await r.json(), card = f.closest('.ev');
+  card.className = 'ev ' + j.status; card.querySelector('.status').className = 'status s-' + j.status;
+  card.querySelector('.status').textContent = j.status; document.getElementById('pubcount').textContent = j.public;
+}));
+document.querySelectorAll('form.catf select').forEach(s => s.addEventListener('change', async () => {
+  const f = s.form, r = await fetch(f.action, {method: 'POST', body: new FormData(f), headers: {Accept: 'application/json'}});
+  if (!r.ok) { alert('Could not save category'); return; }
+  const j = await r.json(); document.getElementById('pubcount').textContent = j.public;
+  if (!f.querySelector('.edited')) { const t = document.createElement('span'); t.className = 'edited'; t.textContent = 'edited'; s.after(t); }
+}));
+</script>
+</body></html>

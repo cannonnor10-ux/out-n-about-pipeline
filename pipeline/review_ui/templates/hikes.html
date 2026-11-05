@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review hikes · Out N About</title>
+<link rel="icon" href="{{ url_for('static', filename='logo-circle.png') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='review.css') }}">
+<style>.hk{display:grid;grid-template-columns:150px 1fr;gap:14px}.hk svg{border-radius:10px}.facts{font-size:14px;margin:4px 0}.flags{font-size:13px;color:#8f3412;margin:4px 0}
+.st{font-size:11px;font-weight:800;padding:1px 6px;border-radius:999px;margin-left:3px}.st.estimated{background:#fff4c2;color:#6b5200}.st.verified{background:#e3f3ea;color:#1f6b45}.st.sourced{background:#e8f2fa;color:#2f6f9f}.st.unverified{background:#fde5d8;color:#8f3412}
+.tabs{display:flex;gap:10px;margin:8px 16px}.tabs a{font-weight:700}@media(max-width:520px){.hk{grid-template-columns:1fr}}</style>
+</head><body>
+{% if sample %}<div class="sampletag">Sample review state</div>{% endif %}
+<header class="bar">
+  <img src="{{ url_for('static', filename='logo-circle.png') }}" alt="">
+  <div><h1>Review hikes</h1><p>{{ counts.pending or 0 }} pending · {{ counts.approved or 0 }} approved · {{ counts.rejected or 0 }} rejected · {{ hidden_n }} hidden by default · <b id="pubcount">{{ public_count }}</b> live in hikes_public.json</p></div>
+  <div style="margin-left:auto;font-size:13px">{% if login_mode == 'local-dev' %}<b>Local dev, no login</b>{% elif reviewer %}Signed in as {{ reviewer }} <form method="post" action="/logout" style="display:inline"><button class="btn outline">Sign out</button></form>{% endif %}</div>
+</header>
+<nav class="tabs"><a href="{{ url_for('index') }}">Events</a><b>Hikes</b><a href="/sponsors">Sponsors</a></nav>
+<form class="filters" method="get">
+  <label>Status<select name="status">{% for s in ['pending','approved','rejected','all'] %}<option value="{{s}}" {{'selected' if f.status==s}}>{{ s|capitalize }}</option>{% endfor %}</select></label>
+  <label>Show<select name="show">{% for v,l in [('shown','Publishable'),('hidden','Hidden by default'),('all','All')] %}<option value="{{v}}" {{'selected' if f.show==v}}>{{l}}</option>{% endfor %}</select></label>
+  <label>Town<select name="town"><option value="">All towns</option>{% for t in towns %}<option {{'selected' if f.town==t}}>{{t}}</option>{% endfor %}</select></label>
+  <label>Min quality<select name="min">{% for v in ['','40','60','75','90'] %}<option value="{{v}}" {{'selected' if f.min==v}}>{{ v or 'Any' }}</option>{% endfor %}</select></label>
+  <label>Source<select name="src"><option value="">Any</option>{% for v,l in [('osm_rel','OSM hiking route'),('osm_path','OSM path'),('nps','NPS'),('usfs','USFS'),('ugrc','UGRC'),('nps_api','NPS API'),('legacy','Earlier list')] %}<option value="{{v}}" {{'selected' if f.src==v}}>{{l}}</option>{% endfor %}</select></label>
+  <label class="wide">Search<input name="q" value="{{ f.q }}" placeholder="Hike name"></label>
+  <button class="btn navy" type="submit">Apply filters</button>
+</form>
+<p class="count">{{ total }} match{{ '' if total==1 else 'es' }}{% if total > limit %}, showing {{ limit }}{% endif %}. Approve one at a time. Unverified and estimated numbers stay labeled on the site.</p>
+<main id="list">
+{% for h in hikes %}
+<article class="ev {{ h.review_status }}" id="{{ h.id }}">
+ <div class="hk"><div>{{ route_svg(h)|safe }}</div><div>
+  <h2>{{ h.name }}</h2>
+  <p class="meta">{{ h.area or '' }}{{ ' · ' if h.area }}Near {{ h.town }} · quality {{ h.quality.score }}/100 · {{ h.id }}</p>
+  {% if h.distance %}<p class="facts">{{ h.distance.value }} mi {{ h.distance.kind }}<span class="st {{ h.distance.status }}">{{ h.distance.status }}</span>
+   {% if h.climb %} · {{ h.climb.value }} ft climb<span class="st {{ h.climb.status }}">{{ h.climb.status }}</span>{% endif %}
+   {% if h.difficulty %} · {{ h.difficulty.value }}<span class="st {{ h.difficulty.status }}">{{ h.difficulty.status }}</span>{% endif %}
+   · trailhead<span class="st {{ h.trailhead.status }}">{{ h.trailhead.status }}</span></p>{% endif %}
+  {% if h.hidden_reasons %}<p class="flags">Hidden: {{ h.hidden_reasons|join('; ') }}</p>{% endif %}
+  <p class="meta src">{% for s in h.sources %}{% if s.url %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.name }}</a>{% else %}{{ s.name }}{% endif %}{{ ' · ' if not loop.last }}{% endfor %}
+   · <a href="https://www.openstreetmap.org/?mlat={{ h.trailhead.lat }}&mlon={{ h.trailhead.lon }}#map=15/{{ h.trailhead.lat }}/{{ h.trailhead.lon }}" target="_blank" rel="noopener">Trailhead on map ↗</a></p>
+  {% if h.legacy %}<p class="meta">Earlier list: "{{ h.legacy.name }}" (unverified){% if h.legacy.distance_miles %}, said {{ h.legacy.distance_miles }} mi{% endif %}{% if h.legacy.elevation_gain_ft %} / {{ h.legacy.elevation_gain_ft }} ft{% endif %}</p>{% endif %}
+  <div class="actions"><span class="status s-{{ h.review_status }}">{{ h.review_status }}</span>
+   <form method="post" action="{{ url_for('hikes_decide') }}" class="dec"><input type="hidden" name="id" value="{{ h.id }}"><input type="hidden" name="next" value="{{ request.full_path }}">
+    <button class="btn outline" name="status" value="rejected">Reject</button><button class="btn primary" name="status" value="approved" {{ 'disabled title="Hidden by default: fix the data first"' if h.hidden_by_default }}>Approve</button></form></div>
+ </div></div>
+</article>
+{% else %}<div class="empty"><h2>Nothing to review here</h2><p>No hikes match these filters.</p></div>{% endfor %}
+</main>
+{% if total > limit %}<p class="more"><a class="btn outline" href="?{{ request.query_string.decode() }}&limit={{ limit + 40 }}">Show more</a></p>{% endif %}
+<footer>Data: {{ data_dir }}</footer>
+<script>
+document.querySelectorAll('form.dec').forEach(f => f.addEventListener('submit', async ev => {
+  ev.preventDefault();
+  const btn = ev.submitter, fd = new FormData(f); fd.set('status', btn.value);
+  const r = await fetch(f.action, {method: 'POST', body: fd, headers: {Accept: 'application/json'}});
+  if (!r.ok) { alert('Could not save'); return; }
+  const j = await r.json(), card = f.closest('.ev');
+  card.className = 'ev ' + j.status; card.querySelector('.status').className = 'status s-' + j.status;
+  card.querySelector('.status').textContent = j.status; document.getElementById('pubcount').textContent = j.public;
+}));
+</script>
+</body></html>

@@ -1,0 +1,88 @@
+# Weekly Out N About events refresh. Approved by Cannon Nov 5, 2026 ("once a week on Sunday mornings").
+# Cron is UTC: "17 13 * * 0" = Sundays 6:17 AM MST (Nov to Mar) / 7:17 AM MDT (Mar to Nov).
+# Hikes are committed prebuilt data (no 600 MB pbfs); only events are refreshed.
+# Deploys to the demo Vercel project only if every shoot_and_verify check passes.
+name: weekly-events
+on:
+  schedule:
+    - cron: "17 13 * * 0"
+  workflow_dispatch: {}
+concurrency: weekly-events
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      ONA_DEMO_AUTO_APPROVE: "1"
+      TZ: America/Denver
+      NPS_API_KEY: ${{ secrets.NPS_API_KEY }}
+      RIDB_API_KEY: ${{ secrets.RIDB_API_KEY }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Code expects /workspace/ona
+        run: sudo mkdir -p /workspace && sudo ln -s "$GITHUB_WORKSPACE" /workspace/ona
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: Install
+        run: |
+          python -m venv pipeline/.venv
+          pipeline/.venv/bin/pip install -q -r requirements-ci.txt
+          pipeline/.venv/bin/python -m playwright install --with-deps chromium
+      - uses: actions/cache@v4
+        with:
+          path: app/cache
+          key: img-cache-${{ github.run_id }}
+          restore-keys: img-cache-
+      - name: Pull human review decisions (Supabase)
+        working-directory: /workspace/ona/pipeline
+        run: .venv/bin/python -m ona_pipeline.review_store pull
+      - name: Events pipeline
+        working-directory: /workspace/ona/pipeline
+        run: ./run.sh
+      - name: Demo build (auto-approve in the demo copy only)
+        working-directory: /workspace/ona/app
+        run: |
+          export ONA_COUNT_URL="$SUPABASE_URL/rest/v1/rpc/count_click" ONA_COUNT_KEY="$SUPABASE_ANON_KEY"
+          PY=../pipeline/.venv/bin/python
+          $PY scripts/make_demo_state.py
+          $PY scripts/make_demo_hikes.py
+          $PY build.py --demo --site-url https://out-n-about-southern-utah.vercel.app
+          echo '{"generated_at":"","count":0,"events":[]}' > /tmp/empty_events.json
+          echo '{"generated_at":"","attribution":{},"count":0,"hikes":[]}' > /tmp/empty_hikes.json
+          ONA_COUNT_URL= $PY build.py --events /tmp/empty_events.json --hikes /tmp/empty_hikes.json --out dist-empty --skip-images
+      - name: Verify (deploy only if every check passes)
+        working-directory: /workspace/ona/app
+        run: |
+          nohup ../pipeline/.venv/bin/python tests/serve.py dist 8090 >/tmp/s90.log 2>&1 &
+          nohup ../pipeline/.venv/bin/python tests/serve.py dist-empty 8091 >/tmp/s91.log 2>&1 &
+          sleep 3
+          ../pipeline/.venv/bin/python tests/shoot_and_verify.py --base http://localhost:8090 --empty http://localhost:8091 | tee /tmp/sv.txt
+          grep FAIL /tmp/sv.txt || true
+          tail -1 /tmp/sv.txt | grep -Eq '^([0-9]+)/\1 checks passed'
+      - name: No secrets in the built site
+        working-directory: /workspace/ona/app
+        env:
+          V: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          for s in "$SUPABASE_SERVICE_KEY" "$NPS_API_KEY" "$RIDB_API_KEY" "$V"; do
+            [ -z "$s" ] && continue
+            if grep -rqF -- "$s" dist; then echo "secret found in dist"; exit 1; fi
+          done
+      - name: Deploy demo
+        working-directory: /workspace/ona/app
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: ../pipeline/.venv/bin/python -u scripts/deploy_vercel.py | tee /tmp/deploy.txt && grep -q "state READY" /tmp/deploy.txt
+      - name: Save pipeline data (review state, caches, events)
+        if: always()
+        run: |
+          git config user.name "ona-events-bot"
+          git config user.email "ona-events-bot@users.noreply.github.com"
+          git add pipeline/data/events.json pipeline/data/events_public.json pipeline/data/review_state.json pipeline/data/geocode_cache.json pipeline/data/linkcheck.json pipeline/data/report.md pipeline/data/report.json pipeline/data/locations_report.json pipeline/data/locations_report.md pipeline/data/announcements.json 2>/dev/null || true
+          git commit -m "events: weekly ingest $(date +%F)" || echo "no changes"
+          git push || echo "push failed"

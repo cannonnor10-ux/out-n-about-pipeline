@@ -1,0 +1,29 @@
+From: TEST Example Venue <tickets@venue.example.net>
+To: pivottrue@mail.grokbot.com
+Subject: TEST FIXTURE - you are invited (ics)
+Date: Tue, 03 Nov 2026 09:00:00 -0800
+Message-ID: <test-fixture-03@venue.example.net>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6018006299965679587=="
+
+--===============6018006299965679587==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+TEST FIXTURE, not a real event. Details attached.
+
+--===============6018006299965679587==
+Content-Type: text/calendar
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invite.ics"
+MIME-Version: 1.0
+
+QkVHSU46VkNBTEVOREFSDQpWRVJTSU9OOjIuMA0KUFJPRElEOi0vL1RFU1QgRklYVFVSRS8vRU4N
+CkJFR0lOOlZFVkVOVA0KVUlEOnRlc3QtZml4dHVyZS0wMy0xDQpEVFNUQVJUO1RaSUQ9QW1lcmlj
+YS9Mb3NfQW5nZWxlczoyMDI2MTEyMVQxOTAwMDANCkRURU5EO1RaSUQ9QW1lcmljYS9Mb3NfQW5n
+ZWxlczoyMDI2MTEyMVQyMTAwMDANClNVTU1BUlk6VEVTVCBWYXJpZXR5IFNob3cNCkxPQ0FUSU9O
+OlRFU1QgSGFsbCwgMTAgRSBNZXNxdWl0ZSBCbHZkLCBNZXNxdWl0ZSwgTlYgODkwMjcNClVSTDpo
+dHRwczovL3ZlbnVlLmV4YW1wbGUubmV0L3Nob3dzL3Rlc3QtdmFyaWV0eQ0KRU5EOlZFVkVOVA0K
+RU5EOlZDQUxFTkRBUg0K
+
+--===============6018006299965679587==--

@@ -1,0 +1,15 @@
+{"_note": "Official figures typed from the linked official pages (checked Nov 4, 2026). Matched by name and within 5 km of the point.",
+ "items": [
+ {"name": "Angels Landing", "lat": 37.2594, "lon": -112.9507, "distance_mi": 5.4, "distance_kind": "round trip", "climb_ft": 1488, "climb_kind": "elevation gain",
+  "url": "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm", "by": "National Park Service"},
+ {"name": "Watchman Trail", "lat": 37.199, "lon": -112.987, "distance_mi": 3.3, "distance_kind": "round trip", "climb_ft": 368, "climb_kind": "elevation gain",
+  "url": "https://www.nps.gov/thingstodo/hike-watchman-trail.htm", "by": "National Park Service"},
+ {"name": "Delicate Arch Trail", "lat": 38.736, "lon": -109.52, "distance_mi": 3.0, "distance_kind": "round trip", "climb_ft": 538, "climb_kind": "elevation change",
+  "url": "https://www.nps.gov/places/wolfe-ranch-trailhead.htm", "by": "National Park Service"},
+ {"name": "Hickman Bridge Trail", "lat": 38.288, "lon": -111.227, "distance_mi": 1.8, "distance_kind": "round trip (0.9 mi one way)", "climb_ft": 400, "climb_kind": "elevation change",
+  "url": "https://www.nps.gov/care/planyourvisit/trailguide.htm", "by": "National Park Service"},
+ {"name": "Navajo Loop Trail", "lat": 37.623, "lon": -112.166, "distance_mi": 1.3, "distance_kind": "loop", "climb_ft": 515, "climb_kind": "total ascent",
+  "url": "https://www.nps.gov/thingstodo/navajo-loop-trail.htm", "by": "National Park Service"},
+ {"name": "Lower Calf Creek Falls Trail", "lat": 37.83, "lon": -111.42, "distance_mi": 6.0, "distance_kind": "round trip", "climb_ft": null, "climb_kind": null,
+  "url": "https://www.blm.gov/visit/lower-calf-creek-falls-trail", "by": "Bureau of Land Management"}
+ ]}

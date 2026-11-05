@@ -1,0 +1,17 @@
+{
+ "_comment": "TEST FIXTURE sender map",
+ "news.example.org": {
+  "label": "TEST Example City newsletter",
+  "default_town": "Washington City",
+  "listing_url": "https://example.org/events"
+ },
+ "patch.example.com": {
+  "label": "TEST Example Patch AM",
+  "default_town": null,
+  "listing_url": "https://patch.example.com/utah/kanab-test"
+ },
+ "venue.example.net": {
+  "label": "TEST Example Venue",
+  "default_town": "Mesquite"
+ }
+}

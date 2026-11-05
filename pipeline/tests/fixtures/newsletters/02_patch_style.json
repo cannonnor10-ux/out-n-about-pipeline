@@ -1,0 +1,8 @@
+{
+ "message_id": "test-fixture-02@patch.example.com",
+ "from": "TEST Example Patch AM <am@patch.example.com>",
+ "to": "pivottrue@mail.grokbot.com",
+ "subject": "TEST FIXTURE - Kanab Patch AM",
+ "date": "2026-11-03T06:00:00-07:00",
+ "text": "TEST FIXTURE, not real events\nToday's calendar:\nNo date here: TEST Mystery Event \u2192 Kanab\nTuesday November 17\nTEST Quilt Show \u2192 Kanab Center, 20 N 100 E, Kanab, UT 9:00 am\nTEST Bingo Night \u2192 Mesquite Senior Center, 102 W Old Mill Rd, Mesquite, NV 6:30 pm\nhttps://example.com/kanab/test-bingo\nFriday November 20\nTEST Lantern Walk \u2192 Page, AZ 5:30 pm\nHave we missed something on our calendar? Add an event yourself!\n"
+}

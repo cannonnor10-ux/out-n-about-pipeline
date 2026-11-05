@@ -1,0 +1,91 @@
+{
+ "framework": null,
+ "buildCommand": "",
+ "installCommand": "",
+ "outputDirectory": ".",
+ "cleanUrls": false,
+ "headers": [
+  {
+   "source": "/h/(.*)/route.gpx",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "application/gpx+xml"
+    },
+    {
+     "key": "Content-Disposition",
+     "value": "attachment"
+    }
+   ]
+  },
+  {
+   "source": "/sw.js",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache, no-store, must-revalidate"
+    },
+    {
+     "key": "Service-Worker-Allowed",
+     "value": "/"
+    },
+    {
+     "key": "Content-Type",
+     "value": "application/javascript; charset=utf-8"
+    }
+   ]
+  },
+  {
+   "source": "/manifest.webmanifest",
+   "headers": [
+    {
+     "key": "Content-Type",
+     "value": "application/manifest+json"
+    }
+   ]
+  },
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex"
+    }
+   ]
+  }
+ ],
+ "rewrites": [
+  {
+   "source": "/events",
+   "destination": "/events.html"
+  },
+  {
+   "source": "/map",
+   "destination": "/map.html"
+  },
+  {
+   "source": "/trails",
+   "destination": "/trails.html"
+  },
+  {
+   "source": "/saved",
+   "destination": "/saved.html"
+  },
+  {
+   "source": "/local",
+   "destination": "/local.html"
+  },
+  {
+   "source": "/links",
+   "destination": "/links.html"
+  },
+  {
+   "source": "/offline",
+   "destination": "/offline.html"
+  },
+  {
+   "source": "/hikes",
+   "destination": "/hikes.html"
+  }
+ ]
+}
