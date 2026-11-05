@@ -97,7 +97,7 @@ def load_events(path, now):
             "approx_lat": ev.get("approx_lat") if loc_q == "town_only" else None, "approx_lon": ev.get("approx_lon") if loc_q == "town_only" else None,
             "cat": ev["category"], "cat_label": cat[0], "emoji": cat[1], "scene": tod, "tod": tod_info,
             "free": ev.get("free") is True, "family": ev["category"] == "family-kids",
-            "url": ev["url"], "url_kind": ev.get("url_kind"), "auto_demo": ev.get("review_mode") == "auto_demo", "source": LABELS.get(ev["source"], ev["source"]),
+            "url": ev["url"], "url_kind": ev.get("url_kind"), "auto_demo": ev.get("review_mode") in ("auto", "auto_demo"), "source": LABELS.get(ev["source"], ev["source"]),
             "source_key": ev["source"],
             "fetched": f"{fetched:%b} {fetched.day}, " + fetched.strftime("%I:%M %p").lstrip("0") + f" {fetched.tzname()}",
             "ics": {"start": utc_stamp(ev["start"], ev["all_day"]), "end": utc_stamp(iend, ev["all_day"]) if iend else None,

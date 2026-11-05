@@ -43,7 +43,7 @@ if AUTO.ON:
     n, held = AUTO.events(st, evs)
     R.save_state(st)
     R._rewrite_status(st)
-    print(f"demo AUTO-APPROVE: {n} events auto_demo, {len(held)} held back (see demo-data/auto_approve_report.json); real state untouched")
+    print(f"AUTO-APPROVE: {n} events auto, {len(held)} held back (see demo-data/auto_approve_report.json); real state untouched")
     sys.exit(0)
 env = dict(os.environ, ONA_DATA_DIR=DEMO)
 subprocess.run([sys.executable, "-m", "ona_pipeline.review", "approve", *pick, "--note", "DEMO approval for the prototype, not a client decision"],

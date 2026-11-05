@@ -52,3 +52,9 @@ Nothing here has been installed, deployed or scheduled.
 - Log: /workspace/ona/pipeline/logs/weekly-YYYYMMDD.log. A lock file stops two runs at once.
 - Run by hand: bash /workspace/ona-pipeline-repo/pipeline/run_weekly_local.sh   (add --no-deploy to skip the deploy)
 - Takes about 35 to 50 minutes. First box run Nov 5: 88/88 checks, 1151 visible events, deployed dpl_2MqZmj5tNC9U36eu7GUC7ur3dzXG (rollback dpl_8pm31KhRaSnGRnUrpc5eiZ1X1k13).
+
+## Live auto-approve (Nov 5, 2026, Carrol via Cannon; branch live-auto-approve, not merged)
+- Switch renamed to ONA_AUTO_APPROVE=1 (ONA_DEMO_AUTO_APPROVE=1 still works as an alias). New records use mode "auto"; older "auto_demo" records are treated the same.
+- Holds kept: content keyword check (adult, alcohol, drugs, gambling as a service or brand), flagged locations, duplicates, civic or out of scope, hike quality rules. Held items wait for a person on the review site.
+- Human decisions win: each run copies the real review state (pulled from Supabase) and never overrides an approve or reject made by a person, so a hide or reject sticks every week.
+- Visitor wording: item pages say "Added automatically. Spot something off? Let us know." The top banner says "Preview" instead of "Demo data".

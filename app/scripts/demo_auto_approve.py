@@ -1,10 +1,10 @@
-"""DEMO-ONLY auto-approve switch: ONA_DEMO_AUTO_APPROVE=1.
+"""Auto-approve switch: ONA_AUTO_APPROVE=1 (alias ONA_DEMO_AUTO_APPROVE=1).
 
 Runs on the demo copies in app/demo-data/ only (the real review state and Supabase are never written).
-Every still-pending item that passes the holds below gets status "approved" with mode "auto_demo",
+Every still-pending item that passes the holds below gets status "approved" with mode "auto",
 so it is distinguishable from a person's decision. Carrol has NOT reviewed these. Any human decision
 (approved or rejected, from the CLI, the review screen or Supabase) is left as it is and always wins.
-Turn it off: build without ONA_DEMO_AUTO_APPROVE (the normal demo selection is used again).
+Turn it off: build without ONA_AUTO_APPROVE (the normal demo selection is used again).
 Writes app/demo-data/auto_approve_report.json with everything held back and why.
 """
 import json
@@ -12,8 +12,12 @@ import os
 import re
 from collections import Counter
 
-ON = os.environ.get("ONA_DEMO_AUTO_APPROVE") == "1"
-NOTE = "Auto-approved for the demo (ONA_DEMO_AUTO_APPROVE). Carrol has NOT reviewed this."
+# ONA_AUTO_APPROVE=1 is the live setting (Carrol asked for permanent auto-approve, Nov 5, 2026).
+# ONA_DEMO_AUTO_APPROVE=1 is kept as an alias so older scripts still work.
+ON = os.environ.get("ONA_AUTO_APPROVE") == "1" or os.environ.get("ONA_DEMO_AUTO_APPROVE") == "1"
+MODE = "auto"
+AUTO_MODES = ("auto", "auto_demo")  # "auto_demo" = records written before the live switch
+NOTE = "Added automatically (ONA_AUTO_APPROVE). Not reviewed by a person; a human decision always wins."
 REPORT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "demo-data", "auto_approve_report.json")
 
 # not family friendly as the service or brand; "wine pairing dinner" at a restaurant is still matched, so held for a person
@@ -43,7 +47,7 @@ def events(state, evs):
         rec = state.get(e["id"])
         if rec is None:
             continue
-        if rec["status"] != "pending" and rec.get("mode") != "auto_demo":
+        if rec["status"] != "pending" and rec.get("mode") not in AUTO_MODES:
             human += 1
             continue
         reason = None
@@ -61,11 +65,11 @@ def events(state, evs):
             reason = f"duplicate of {seen[key]}"
         if reason:
             held.append((e["id"], e["title"], reason))
-            if rec.get("mode") == "auto_demo":
+            if rec.get("mode") in AUTO_MODES:
                 rec.update(status="pending"); rec.pop("mode", None); rec.pop("note", None)
             continue
         seen[key] = e["id"]
-        rec.update(status="approved", mode="auto_demo", note=NOTE)
+        rec.update(status="approved", mode=MODE, note=NOTE)
         n += 1
     _report("events", held, n, human)
     return n, held
@@ -77,7 +81,7 @@ def hikes(state, hk):
         rec = state.get(h["id"])
         if rec is None:
             continue
-        if rec["status"] != "pending" and rec.get("mode") != "auto_demo":
+        if rec["status"] != "pending" and rec.get("mode") not in AUTO_MODES:
             human += 1
             continue
         reason = None
@@ -89,7 +93,7 @@ def hikes(state, hk):
         if reason:
             held.append((h["id"], h["name"], reason))
             continue
-        rec.update(status="approved", mode="auto_demo", note=NOTE)
+        rec.update(status="approved", mode=MODE, note=NOTE)
         n += 1
     _report("hikes", held, n, human)
     return n, held

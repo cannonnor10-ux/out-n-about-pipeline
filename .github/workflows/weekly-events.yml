@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
-      ONA_DEMO_AUTO_APPROVE: "1"
+      ONA_AUTO_APPROVE: "1"
       TZ: America/Denver
       NPS_API_KEY: ${{ secrets.NPS_API_KEY }}
       RIDB_API_KEY: ${{ secrets.RIDB_API_KEY }}

@@ -117,7 +117,7 @@ class Site:
         canon = self.abs(path)
         full_title = f"{title} · Out N About Southern Utah" if title != "Out N About Southern Utah" else title
         desc = desc or "Family-friendly events, hikes and local finds across southern Utah, updated daily."
-        demo = ('<div class="demoflag" role="note"><b>Demo data</b> Real feed events approved for testing, not by the client yet. '
+        demo = ('<div class="demoflag" role="note"><b>Preview</b> Events and hikes are added automatically from public sources. '
                 'Businesses are samples.</div>') if self.demo else ""
         data_tag = f'<script id="ona-data" type="application/json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>' if data is not None else ""
         sc = "".join(f'<script src="{s}" defer></script>' for s in ("/assets/app.js", *scripts))

@@ -14,7 +14,7 @@ exec 9>/tmp/ona-weekly.lock; flock -n 9 || { echo "another run is active"; exit 
 
 set -a; . "$ONA/.secrets/env"; set +a
 export SUPABASE_SERVICE_KEY="${SUPABASE_SERVICE_KEY:-${SUPABASE_SERVICE_ROLE_KEY:-}}"
-export ONA_DEMO_AUTO_APPROVE=1 TZ=America/Denver
+export ONA_AUTO_APPROVE=1 TZ=America/Denver
 [ -n "${VERCEL_TOKEN:-}" ] || { [ -f "$ONA/.secrets/vercel_token" ] && export VERCEL_TOKEN="$(cat "$ONA/.secrets/vercel_token")"; }
 
 # redact every secret value from the log

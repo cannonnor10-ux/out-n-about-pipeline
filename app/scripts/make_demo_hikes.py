@@ -29,7 +29,7 @@ if AUTO.ON:
     n, held = AUTO.hikes(st, hk)
     HR.save_state(st, DEMO)
     HR.write_public(DEMO)
-    print(f"demo AUTO-APPROVE: {n} hikes auto_demo, {len(held)} held back (real state untouched)")
+    print(f"AUTO-APPROVE: {n} hikes auto, {len(held)} held back (real state untouched)")
 else:
     subprocess.run([sys.executable, "-m", "hikes.review", "approve", *pick, "--note", "DEMO approval for the prototype, not a client decision"],
                    cwd="/workspace/ona/pipeline", env=env, check=True, stdout=subprocess.DEVNULL)

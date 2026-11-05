@@ -30,7 +30,7 @@ Trail page, Saved, Local, Business page (sample), Link in bio, Offline page. Scr
 
 | Part | Source | Status |
 |---|---|---|
-| Events | Real events from the feeds (Greater Zion, Springdale, Tuacahn, Utah State Parks, Cedar City, Utah Tech, Hurricane) | **Demo approvals.** 167 events in the next 21 days were approved in a copy (`demo-data/`) so there is something to see. Carrol has not approved them. The real review state is unchanged. |
+| Events | Real events from the feeds (Greater Zion, Springdale, Tuacahn, Utah State Parks, Cedar City, Utah Tech, Hurricane) | **Auto-approved (ONA_AUTO_APPROVE=1), human decisions win.** Older note: 167 events in the next 21 days were approved in a copy (`demo-data/`) so there is something to see. Carrol has not approved them. The real review state is unchanged. |
 | Event times | Feed times, formatted at build time in each event's zone (Utah MST/MDT, Arizona "MST (Arizona)", Nevada) | Same text in any browser time zone and with JavaScript off |
 | Hikes | `/workspace/ona/data.json` | 72 kept, 17 dropped as outside the service area (Moab 7, Grand Canyon Village 3, Torrey 3, Payson 2, Hanksville 2). Trail facts are not fact-checked yet; pages say so. |
 | Weather and alerts | National Weather Service, api.weather.gov (no key) | Real. Snapshot at build time (3 h cache) and live refresh in the browser, both labeled with the fetch time. Falls back to a weather.gov link. |

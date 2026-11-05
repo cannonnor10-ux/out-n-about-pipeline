@@ -61,7 +61,7 @@ CATEGORIES = ["music", "theater-arts", "festival", "market", "outdoors", "sports
 
 def _apply_rec(ev, rec):
     ev["review_status"] = rec["status"]
-    ev["review_mode"] = rec.get("mode", "human") if rec["status"] != "pending" else None  # "auto_demo" = demo switch, not a person
+    ev["review_mode"] = rec.get("mode", "human") if rec["status"] != "pending" else None  # "auto" (or older "auto_demo") = auto-approve switch, not a person
     if rec.get("note"):
         ev["review_note"] = rec["note"]
     if rec.get("category"):
