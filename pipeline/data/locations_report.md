@@ -1,26 +1,24 @@
 # Event locations report
 
-Events: 788
+Events: 840
 
 - exact: 654
-- address: 78
-- town_only: 56
+- address: 124
+- town_only: 62
 - none: 0
 
 ## Venues most often town_only / none
 
+- 13 x Springdale UT 84767 (Springdale)
 - 6 x Virgin UT 84779 (Virgin)
 - 6 x Kanab City Library has been changed to the second Wednesday of each month at 5:00 in the Special Collection room at the library beginning May 2024. (Kanab)
-- 4 x Cedar City (Cedar City)
 - 4 x Goblin Valley State Park, 18630 Goblin Valley Rd, Green River, UT 84525, USA (Green River)
 - 3 x America First Performing Arts Center (AFPAC) (St. George)
 - 3 x Old School (Washington City)
 - 2 x Goblin Valley State Park (Green River)
-- 2 x 105 North 100 EastCedar City (Cedar City)
 - 2 x Hurricane UT 84737 (Hurricane)
 - 2 x (no venue) (Washington City)
 - 2 x (no venue) (Virgin)
-- 1 x R. Haze Hunter Conference Center (Cedar City)
 - 1 x Cooper (Brooks) Field (COOPER) (St. George)
 - 1 x (no venue) (Brian Head)
 - 1 x Utahraptor State Park, BLM 142, Moab, UT 84532, USA (Moab)
@@ -34,6 +32,8 @@ Events: 788
 - 1 x Fremont Indian State Park and Museum (Sevier)
 - 1 x Study Room A (Santa Clara Library) (Santa Clara)
 - 1 x Study Room B (Santa Clara Library) (Santa Clara)
+- 1 x Historic Town Square (St. George)
+- 1 x Holland Plaza (HCCPLZA) (St. George)
 
 ## Suspicious (rejected coordinates, one line per venue + reason)
 

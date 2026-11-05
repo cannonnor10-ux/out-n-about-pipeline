@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-11-05T08:20:50+00:00",
- "run_seconds": 1092.3,
+ "generated_at": "2026-11-05T08:47:55+00:00",
+ "run_seconds": 1023.9,
  "totals": {
-  "raw_normalized": 913,
-  "after_filters": 793,
-  "after_dedupe": 788,
-  "duplicates_merged": 5,
+  "raw_normalized": 960,
+  "after_filters": 840,
+  "after_dedupe": 840,
+  "duplicates_merged": 0,
   "dropped": {
    "past": 9,
    "outside_area": 107,
    "no_location": 4
   },
-  "visible_by_default": 713,
-  "civic_hidden": 75,
-  "new_pending_this_run": 17,
+  "visible_by_default": 761,
+  "civic_hidden": 79,
+  "new_pending_this_run": 2,
   "review_status": {
    "approved": 1,
-   "pending": 787
+   "pending": 839
   },
   "approved_public": 1
  },
@@ -35,7 +35,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 16.8,
+   "seconds": 18.3,
    "status": "ok",
    "after_filters": 292,
    "after_dedupe": 292,
@@ -50,7 +50,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 31.3,
+   "seconds": 30.3,
    "status": "ok",
    "after_filters": 65,
    "after_dedupe": 65,
@@ -58,25 +58,23 @@
   },
   "cedar-city": {
    "label": "Cedar City (CivicPlus iCal, RSS fallback)",
-   "endpoint": "https://www.cedarcityut.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
-   "method": "rss-fallback",
-   "raw_items": 12,
-   "normalized": 12,
-   "problems": 1,
-   "problem_samples": [
-    "category discovery failed: HTTPSConnectionPool(host='www.cedarcityut.gov', port=443): Read timed out. (read timeout=30); using RSS"
-   ],
-   "announcements": 0,
-   "seconds": 144.4,
-   "status": "ok",
-   "after_filters": 12,
-   "after_dedupe": 12,
-   "civic_hidden": 3
+   "status": "failed",
+   "error": "HTTPSConnectionPool(host='www.cedarcityut.gov', port=443): Max retries exceeded with url: /RSSFeed.aspx?ModID=58&CID=All-calendar.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cedarcityut.gov', port=443) at 0x7fd7b8307890>, 'Connection to www.cedarcityut.gov timed out. (connect timeo"
   },
   "springdale": {
    "label": "Town of Springdale (CivicPlus iCal)",
-   "status": "failed",
-   "error": "HTTPSConnectionPool(host='www.springdale.utah.gov', port=443): Read timed out. (read timeout=30)"
+   "endpoint": "https://www.springdale.utah.gov/iCalendar.aspx",
+   "method": "ical x8 categories",
+   "raw_items": 83,
+   "normalized": 59,
+   "problems": 0,
+   "problem_samples": [],
+   "announcements": 0,
+   "seconds": 88.4,
+   "status": "ok",
+   "after_filters": 59,
+   "after_dedupe": 59,
+   "civic_hidden": 7
   },
   "kanab": {
    "label": "Kanab City (CivicPlus iCal, mostly meetings)",
@@ -87,7 +85,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 11.0,
+   "seconds": 10.4,
    "status": "ok",
    "after_filters": 23,
    "after_dedupe": 23,
@@ -117,7 +115,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 1.5,
+   "seconds": 1.4,
    "status": "ok",
    "after_filters": 54,
    "after_dedupe": 54,
@@ -162,7 +160,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 70.4,
+   "seconds": 70.5,
    "status": "ok",
    "after_filters": 158,
    "after_dedupe": 158,
@@ -177,7 +175,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 1.1,
+   "seconds": 1.0,
    "status": "ok",
    "after_filters": 18,
    "after_dedupe": 18,
@@ -212,7 +210,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 1.1,
+   "seconds": 0.6,
    "status": "ok",
    "after_filters": 3,
    "after_dedupe": 3,
@@ -227,10 +225,10 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 4.5,
+   "seconds": 4.2,
    "status": "ok",
    "after_filters": 92,
-   "after_dedupe": 87,
+   "after_dedupe": 92,
    "civic_hidden": 0
   },
   "brian-head": {
@@ -286,10 +284,11 @@
  },
  "per_town": {
   "Ivins": 309,
-  "Cedar City": 116,
+  "Cedar City": 109,
   "St. George": 90,
   "Washington City": 82,
   "Hurricane": 65,
+  "Springdale": 59,
   "Santa Clara": 37,
   "Kanab": 23,
   "Hildale": 16,
@@ -305,9 +304,10 @@
  },
  "per_town_visible": {
   "Ivins": 309,
-  "Cedar City": 113,
+  "Cedar City": 109,
   "St. George": 90,
   "Washington City": 54,
+  "Springdale": 52,
   "Hurricane": 52,
   "Santa Clara": 37,
   "Hildale": 16,
@@ -322,30 +322,30 @@
   "Kanarraville": 1
  },
  "per_category": {
-  "theater-arts": 189,
-  "community": 145,
+  "theater-arts": 197,
+  "community": 152,
   "family-kids": 97,
-  "music": 85,
-  "civic": 75,
+  "music": 86,
+  "civic": 79,
   "learning": 61,
+  "sports": 52,
   "holiday": 44,
   "market": 27,
-  "sports": 24,
-  "outdoors": 20,
-  "festival": 15,
-  "food-drink": 6
+  "outdoors": 21,
+  "festival": 17,
+  "food-drink": 7
  },
  "upcoming_14_days": {
-  "all": 194,
-  "visible": 177,
-  "civic_hidden": 17,
+  "all": 219,
+  "visible": 201,
+  "civic_hidden": 18,
   "by_source": {
    "wc-library": 53,
+   "visit-cedar-city": 39,
    "utah-tech": 39,
-   "visit-cedar-city": 35,
+   "springdale": 28,
    "utah-state-parks": 13,
    "tuacahn": 10,
-   "cedar-city": 8,
    "mesquite": 7,
    "st-george": 6,
    "hv-chamber": 2,
@@ -355,8 +355,8 @@
   }
  },
  "links": {
-  "checked": 716,
-  "ok": 716,
+  "checked": 769,
+  "ok": 769,
   "broken": 0,
   "broken_list": [],
   "listing_urls": 90,
@@ -370,13 +370,8 @@
   },
   {
    "source": "cedar-city",
-   "error": "category discovery failed: HTTPSConnectionPool(host='www.cedarcityut.gov', port=443): Read timed out. (read timeout=30); using RSS",
-   "degraded": true
-  },
-  {
-   "source": "springdale",
-   "error": "HTTPSConnectionPool(host='www.springdale.utah.gov', port=443): Read timed out. (read timeout=30)",
-   "trace": "rams=params, **kwargs)\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/.venv/lib/python3.13/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/.venv/lib/python3.13/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/.venv/lib/python3.13/site-packages/requests/adapters.py\", line 742, in send\n    raise ReadTimeout(e, request=request)\nrequests.exceptions.ReadTimeout: HTTPSConnectionPool(host='www.springdale.utah.gov', port=443): Read timed out. (read timeout=30)\n"
+   "error": "HTTPSConnectionPool(host='www.cedarcityut.gov', port=443): Max retries exceeded with url: /RSSFeed.aspx?ModID=58&CID=All-calendar.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cedarcityut.gov', port=443) at 0x7fd7b8307890>, 'Connection to www.cedarcityut.gov timed out. (connect timeo",
+   "trace": "line 651, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/.venv/lib/python3.13/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/.venv/lib/python3.13/site-packages/requests/adapters.py\", line 717, in send\n    raise ConnectTimeout(e, request=request)\nrequests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.cedarcityut.gov', port=443): Max retries exceeded with url: /RSSFeed.aspx?ModID=58&CID=All-calendar.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cedarcityut.gov', port=443) at 0x7fd7b8307890>, 'Connection to www.cedarcityut.gov timed out. (connect timeout=30)'))\n"
   },
   {
    "source": "santa-clara",
@@ -391,8 +386,8 @@
  ],
  "announcements": 10,
  "locations": {
-  "address": 78,
+  "address": 124,
   "exact": 654,
-  "town_only": 56
+  "town_only": 62
  }
 }
