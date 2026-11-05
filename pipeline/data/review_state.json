@@ -6720,6 +6720,12 @@
   "status": "pending",
   "title": "FH: Holidays at the Homestead"
  },
+ "visit-cedar-city-09d509f12c61": {
+  "first_seen": "2026-11-05T09:14:13+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Wonder Wednesday (artsFUSION at SUMA)"
+ },
  "visit-cedar-city-0d2a05059705": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "visit-cedar-city",
@@ -6864,11 +6870,23 @@
   "status": "pending",
   "title": "CCMA: Camerata Nordica Octet"
  },
+ "visit-cedar-city-4916b9910f9e": {
+  "first_seen": "2026-11-05T09:14:13+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Big Iron Country Swing Dance"
+ },
  "visit-cedar-city-4f4a6c01c14b": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "IMPAC: Annie"
+ },
+ "visit-cedar-city-51b2e79e2669": {
+  "first_seen": "2026-11-05T09:14:13+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Bowman's Wednesdays Family Movie Night"
  },
  "visit-cedar-city-5722b2163113": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -7158,6 +7176,12 @@
   "status": "pending",
   "title": "Off the Cuff - Weekly Show"
  },
+ "visit-cedar-city-cfa4bed8be31": {
+  "first_seen": "2026-11-05T09:14:13+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "SUMA Tooveep Exhibition"
+ },
  "visit-cedar-city-d9e418161c30": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "visit-cedar-city",
@@ -7187,6 +7211,12 @@
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "CCMA: Night of Double Duets"
+ },
+ "visit-cedar-city-e62b07549474": {
+  "first_seen": "2026-11-05T09:14:13+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Rock & Gem Show"
  },
  "visit-cedar-city-e67bd26af0b8": {
   "first_seen": "2026-11-03T21:52:36+00:00",
