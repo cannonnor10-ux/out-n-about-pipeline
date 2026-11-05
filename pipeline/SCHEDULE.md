@@ -1,4 +1,4 @@
-# Schedule (not set up)
+# Schedule (weekly GitHub Actions run installed Nov 5, 2026)
 
 Target cadence: once a day, early morning Mountain time (Cannon's call, Nov 3, 2026), at minute 17 to
 avoid top-of-hour load on source sites. All cron times are UTC because Vercel Cron and GitHub
@@ -36,4 +36,9 @@ Nothing here has been installed, deployed or scheduled.
 ## Weekly Sunday run (Nov 5, 2026, Cannon: "once a week on Sunday mornings")
 - Chosen cron: "17 13 * * 0" = Sundays 6:17 AM MST in winter, 7:17 AM MDT in summer. ("17 12 * * 0" would be 5:17 AM MST / 6:17 AM MDT.)
 - Draft workflow: deploy-examples/github-actions-weekly.yml (events only; hikes as committed prebuilt data; demo build with ONA_DEMO_AUTO_APPROVE=1; deploy only if shoot_and_verify passes fully).
-- NOT installed yet: the GitHub connector here can't create repos, push files, set Actions secrets or dispatch workflows. Needs Cannon (see LAUNCH-PROGRESS.md).
+- INSTALLED: private repo https://github.com/cannonnor10-ux/out-n-about-pipeline, .github/workflows/weekly-events.yml, cron "17 13 * * 0" plus workflow_dispatch (Actions tab, Run workflow).
+- Secrets (Actions): VERCEL_TOKEN, NPS_API_KEY, RIDB_API_KEY, SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_KEY (only to pull human review decisions).
+- First successful run: 41999347405 (Nov 5, about 40 min), deployed dpl_8pm31KhRaSnGRnUrpc5eiZ1X1k13.
+- Blocked from GitHub runners: greater-zion and santa-clara (403), page-chamber (429), cedar-city (sometimes times out). run.py keeps their last good upcoming events (carried_over).
+- Steps: pull Supabase decisions, ./run.sh, demo build with ONA_DEMO_AUTO_APPROVE=1, empty build, shoot_and_verify (all checks must pass), secret scan of dist, event count guard (>= 80% of last run), deploy_vercel.py, commit pipeline data back (review state, caches, events).
+- Code paths expect /workspace/ona, so the job symlinks it to the checkout. Share images are cached with actions/cache. Box changes to code must be copied into the repo (/workspace/ona-pipeline-repo) and pushed.

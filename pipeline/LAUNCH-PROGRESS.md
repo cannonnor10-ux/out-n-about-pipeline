@@ -75,7 +75,20 @@
 - Public: dpl_DhBSFd7WYWmmZ9DnxsFYzpSMUF8n READY. Rollback: dpl_9y1sKJEN52Gv9Q2ogvLABMbLeVvV.
 - click_counts: cleared 2 rows created by the live test run (view:links direct 4, bio 2, Nov 5); table empty.
 
-## Weekly schedule (Nov 5, 00:55 MST): blocked, draft only
+## Weekly schedule (Nov 5, 00:55 MST): first attempt blocked (superseded below)
 - Draft workflow pipeline/deploy-examples/github-actions-weekly.yml, cron 17 13 * * 0 (Sun 6:17 AM MST / 7:17 AM MDT).
 - Blocked: cursor-github connector has no create-repo, push/contents, Actions-secrets or workflow_dispatch tools; gh CLI not logged in. No repo created, nothing pushed, no secrets stored, no deploy.
 - Options for Cannon: (a) create private repo cannonnor10-ux/out-n-about-pipeline and add the 7 Actions secrets himself (I push code via a fine-grained token he provides for that repo only), or (b) approve gh CLI login on the box with the vault GitHub account (device code he approves).
+
+## Weekly schedule installed (Nov 5, 01:00 to 02:30 MST)
+- Private repo https://github.com/cannonnor10-ux/out-n-about-pipeline (gh CLI as cannonnor10-ux). Old out-n-about-southern-utah repo untouched. 93 MB, largest file tiles/region-z13.pmtiles 70 MB. Excluded: .secrets, venvs, backups, hikes/raw except ridb.json, app/dist*, app/cache, screenshots, demo-data. Secret scan of repo: 0 hits.
+- Workflow .github/workflows/weekly-events.yml: cron "17 13 * * 0" (Sun 6:17 AM MST / 7:17 AM MDT) + workflow_dispatch. Deploy step runs only after shoot_and_verify passes every check and a dist secret scan passes.
+- Actions secrets (gh secret set, values piped from files/env): NPS_API_KEY, RIDB_API_KEY, SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_KEY (pulls human decisions), VERCEL_TOKEN.
+- Run 41991376761: failed at demo build (hike share fonts missing on runner). Fix: OFL Fraunces/Inter in app/fonts, hikes.py falls back to them (box copy patched too).
+- Run 41994911334: failed at demo build (app/cache/hikeimg missing). Fix: workflow mkdir. That run also showed GitHub runner IPs are blocked or limited by greater-zion (403), santa-clara (403), page-chamber (429) and cedar-city (timeout); its committed events.json had lost those sources.
+- Fix: run.py now keeps the last good upcoming events of a failed source (carried_over: true, noted in report.md). Tested on a data copy. Repo data restored from the box copy (Nov 4 live run).
+- Run 41999347405 (workflow_dispatch, 09:04 to 09:43 UTC = 02:04 to 02:43 MST, about 40 min): SUCCESS. greater-zion 403, santa-clara 403, page-chamber 429 failed from the runner; carry-over kept 456 of their upcoming events (cedar-city worked this time). Pipeline 1330 events (1150 visible); demo 1141 events (box copy 1135) and 2309 hikes; shoot_and_verify 88/88; dist secret scan passed.
+- Public: dpl_8pm31KhRaSnGRnUrpc5eiZ1X1k13 READY (deployed by Actions). Rollback: dpl_DhBSFd7WYWmmZ9DnxsFYzpSMUF8n. Live 200 on / events map hikes links, PMTiles 206, counter attribute present, 1141 events.
+- Added after the run (not yet exercised by a run): event count guard, no deploy if visible events < 80% of the previous run. YAML validated.
+- Known limits: carried-over events for blocked sources go stale (no new Greater Zion, Santa Clara, Page events from Actions). First run without image cache took ~17 min of image rendering; cache now saved.
+- Vercel project out-n-about-southern-utah is still git-linked to github cannonnor10-ux/out-n-about-southern-utah (branch main). Not changed.
