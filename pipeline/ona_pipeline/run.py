@@ -104,6 +104,24 @@ def main(argv=None):
         for k in ("_start_obj", "_end_obj", "_loc_text"):
             e.pop(k, None)
 
+    # a source that failed this run (blocked, rate limited, down) keeps its last good upcoming events,
+    # marked carried_over, so one bad fetch does not empty it from the site
+    failed = {f["source"] for f in failures if not f.get("degraded")}
+    prev_path = os.path.join(DATA, "events.json")
+    if failed and os.path.exists(prev_path):
+        have = {e["id"] for e in deduped}
+        today = now.date().isoformat()
+        carried = [e for e in json.load(open(prev_path))["events"]
+                   if e["source"] in failed and e["id"] not in have and (e.get("end") or e["start"])[:10] >= today]
+        for e in carried:
+            e["carried_over"] = True
+        review.apply_state(carried, st)
+        review.save_state(st)
+        deduped += carried
+        for name in failed:
+            per_source[name]["carried_over"] = sum(1 for e in carried if e["source"] == name)
+        log(f"carried over {len(carried)} upcoming events from failed sources {sorted(failed)}")
+
     gen = util.iso(util.now_utc())
     with open(os.path.join(DATA, "events.json"), "w") as f:
         json.dump({"generated_at": gen, "count": len(deduped), "events": deduped}, f, indent=1)
@@ -166,7 +184,7 @@ def render_md(r):
          "|---|---|---|---|---|---|---|---|---|"]
     for n, s in r["per_source"].items():
         if s.get("status") != "ok":
-            L.append(f"| {n} | - | - | - | - | - | - | - | FAILED: {s.get('error')} |")
+            L.append(f"| {n} | - | - | - | - | - | - | - | FAILED: {s.get('error')}{f" (kept {s['carried_over']} earlier events)" if s.get('carried_over') else ''} |")
             continue
         L.append(f"| {n} | {s['method']} | {s['raw_items']} | {s['normalized']} | {s.get('after_filters')} | "
                  f"{s.get('after_dedupe')} | {s.get('civic_hidden')} | {s['problems']} | ok |")

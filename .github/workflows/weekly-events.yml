@@ -48,6 +48,7 @@ jobs:
         working-directory: /workspace/ona/app
         run: |
           export ONA_COUNT_URL="$SUPABASE_URL/rest/v1/rpc/count_click" ONA_COUNT_KEY="$SUPABASE_ANON_KEY"
+          mkdir -p cache/hikeimg cache/shareimg
           PY=../pipeline/.venv/bin/python
           $PY scripts/make_demo_state.py
           $PY scripts/make_demo_hikes.py
