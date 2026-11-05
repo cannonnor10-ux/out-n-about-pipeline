@@ -91,7 +91,14 @@ grep -iE "greater.zion|santa.clara|page.chamber|carried" "$ONA/pipeline/data/rep
 # 7. deploy
 if [ $NODEPLOY = 0 ]; then
   [ -n "${VERCEL_TOKEN:-}" ] || fail "no VERCEL_TOKEN"
-  $PY -u scripts/deploy_vercel.py | tee /tmp/deploy.txt; grep -q "state READY" /tmp/deploy.txt || fail "deploy"
+  ok=0; for i in 1 2 3; do
+    $PY -u scripts/deploy_vercel.py > /tmp/deploy.txt 2>&1; tail -3 /tmp/deploy.txt
+    grep -q "state READY" /tmp/deploy.txt && { ok=1; break; }
+    D=$(grep -o 'dpl_[A-Za-z0-9]*' /tmp/deploy.txt | tail -1)
+    if [ -n "$D" ]; then sleep 60; st=$(curl -s -H "Authorization: Bearer $VERCEL_TOKEN" "https://api.vercel.com/v13/deployments/$D" | python3 -c "import json,sys;print(json.load(sys.stdin).get('readyState'))")
+      echo "deploy $D state $st"; [ "$st" = READY ] && { ok=1; break; }; fi
+    echo "deploy attempt $i failed, retrying"; sleep 30
+  done; [ $ok = 1 ] || fail "deploy"
 else echo "deploy skipped (--no-deploy)"; fi
 
 # 8. save data back to the repo

@@ -1,4 +1,4 @@
-# Schedule (weekly GitHub Actions run installed Nov 5, 2026)
+# Schedule (weekly run on the box, Sundays; GitHub cron disabled)
 
 Target cadence: once a day, early morning Mountain time (Cannon's call, Nov 3, 2026), at minute 17 to
 avoid top-of-hour load on source sites. All cron times are UTC because Vercel Cron and GitHub
@@ -42,3 +42,13 @@ Nothing here has been installed, deployed or scheduled.
 - Blocked from GitHub runners: greater-zion and santa-clara (403), page-chamber (429), cedar-city (sometimes times out). run.py keeps their last good upcoming events (carried_over).
 - Steps: pull Supabase decisions, ./run.sh, demo build with ONA_DEMO_AUTO_APPROVE=1, empty build, shoot_and_verify (all checks must pass), secret scan of dist, event count guard (>= 80% of last run), deploy_vercel.py, commit pipeline data back (review state, caches, events).
 - Code paths expect /workspace/ona, so the job symlinks it to the checkout. Share images are cached with actions/cache. Box changes to code must be copied into the repo (/workspace/ona-pipeline-repo) and pushed.
+
+## Weekly run moved to the box (Nov 5, 2026, Cannon approved)
+- GitHub cron is disabled (workflow_dispatch kept for a manual fallback). Reason: GitHub runners get 403 from greater-zion and santa-clara and 429 from page-chamber. From the box all three load.
+- Script: /workspace/ona-pipeline-repo/pipeline/run_weekly_local.sh (also linked at /workspace/ona/pipeline/run_weekly_local.sh).
+- Source of truth: the git working copy /workspace/ona-pipeline-repo. Each run does git pull, copies all tracked files into /workspace/ona (the runtime dir the code expects), runs there, then copies refreshed data back, commits and pushes. Edit code in the repo copy, not in /workspace/ona, or it gets overwritten.
+- Steps: pull Supabase review decisions, ./run.sh (failed sources keep last good events), demo build with ONA_DEMO_AUTO_APPROVE=1 plus empty build, shoot_and_verify (all checks must pass), secret scan of dist, 80% visible-event guard, deploy_vercel.py (3 tries), commit and push data.
+- Secrets come from /workspace/ona/.secrets/env and the box VERCEL_TOKEN; logs are redacted.
+- Log: /workspace/ona/pipeline/logs/weekly-YYYYMMDD.log. A lock file stops two runs at once.
+- Run by hand: bash /workspace/ona-pipeline-repo/pipeline/run_weekly_local.sh   (add --no-deploy to skip the deploy)
+- Takes about 35 to 50 minutes. First box run Nov 5: 88/88 checks, 1151 visible events, deployed dpl_2MqZmj5tNC9U36eu7GUC7ur3dzXG (rollback dpl_8pm31KhRaSnGRnUrpc5eiZ1X1k13).

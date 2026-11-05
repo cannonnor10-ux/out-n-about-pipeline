@@ -4,8 +4,10 @@
 # Deploys to the demo Vercel project only if every shoot_and_verify check passes.
 name: weekly-events
 on:
-  schedule:
-    - cron: "17 13 * * 0"
+  # schedule disabled Nov 5, 2026: the weekly run now happens on the box (pipeline/run_weekly_local.sh)
+  # because GitHub runners are blocked by greater-zion, santa-clara (403) and page-chamber (429).
+  # schedule:
+  #   - cron: "17 13 * * 0"
   workflow_dispatch: {}
 concurrency: weekly-events
 permissions:
