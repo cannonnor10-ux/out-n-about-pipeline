@@ -58,3 +58,9 @@ Nothing here has been installed, deployed or scheduled.
 - Holds kept: content keyword check (adult, alcohol, drugs, gambling as a service or brand), flagged locations, duplicates, civic or out of scope, hike quality rules. Held items wait for a person on the review site.
 - Human decisions win: each run copies the real review state (pulled from Supabase) and never overrides an approve or reject made by a person, so a hide or reject sticks every week.
 - Visitor wording: item pages say "Added automatically. Spot something off? Let us know." The top banner says "Preview" instead of "Demo data".
+
+## Public build (Nov 5, 2026, Cannon approved go-live)
+- live-auto-approve and map-location-sheet merged into main.
+- run_weekly_local.sh and the manual GitHub workflow now build with `build.py --public` (auto-approved content, no demo UI, no sample businesses, indexable). ONA_AUTO_APPROVE=1 stays on, keyword holds stay on, human decisions pulled from Supabase still win.
+- "Let us know" on item pages links to the Out N About Instagram.
+- Still on the vercel.app address until Cannon gives the custom domain (then change --site-url and add the domain in Vercel).

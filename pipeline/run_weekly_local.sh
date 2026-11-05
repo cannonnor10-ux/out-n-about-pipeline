@@ -52,11 +52,11 @@ $PY -m ona_pipeline.review_store pull || fail "review pull"
 BEFORE=$(visible); echo "visible events before: $BEFORE"
 ./run.sh || fail "events pipeline"
 
-# 3. demo build + empty build
+# 3. public build (auto-approved content, no demo UI) + empty build
 cd "$ONA/app"
 export ONA_COUNT_URL="$SUPABASE_URL/rest/v1/rpc/count_click" ONA_COUNT_KEY="$SUPABASE_ANON_KEY"
 $PY scripts/make_demo_state.py && $PY scripts/make_demo_hikes.py \
- && $PY build.py --demo --site-url https://out-n-about-southern-utah.vercel.app || fail "demo build"
+ && $PY build.py --public --site-url https://out-n-about-southern-utah.vercel.app || fail "public build"
 echo '{"generated_at":"","count":0,"events":[]}' > /tmp/empty_events.json
 echo '{"generated_at":"","attribution":{},"count":0,"hikes":[]}' > /tmp/empty_hikes.json
 ONA_COUNT_URL= $PY build.py --events /tmp/empty_events.json --hikes /tmp/empty_hikes.json --out dist-empty --skip-images || fail "empty build"

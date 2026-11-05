@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 
 import requests
 
-CONTACT = os.environ.get("ONA_NWS_CONTACT", "local prototype, contact not set")
+CONTACT = os.environ.get("ONA_NWS_CONTACT", "Out N About Southern Utah, https://out-n-about-southern-utah.vercel.app")
 UA = f"OutNAboutSouthernUtah/0.2 ({CONTACT})"
 CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "cache", "nws.json")
 MAX_AGE = 3 * 3600

@@ -1,4 +1,14 @@
-# Out N About demo site
+# Out N About site
+
+## Live build (Nov 5, 2026, Cannon: "remove all demo talk ... get this ready for the public")
+The public site is built with `build.py --public --site-url https://out-n-about-southern-utah.vercel.app`
+(with ONA_AUTO_APPROVE=1, after make_demo_state.py and make_demo_hikes.py). It uses the auto-approved copy in
+demo-data/ for content but shows no demo banner, no DEMO DATA tag on share images, no "Preview" or "sample" wording,
+no sample businesses (old sample saves hidden without deleting device data, no Local tab, no Businesses map tab, /local.html redirects home, no /b/ pages), and lets
+search engines index it (robots.txt Allow, no noindex meta, no X-Robots-Tag header in deploy/vercel.json).
+`--demo` still builds the old demo with the yellow flag and sample businesses for internal use.
+The notes below describe the original demo.
+
 
 A phone-first, installable demo of the Out N About Southern Utah site. Static files, built by Python, served locally.
 

@@ -94,16 +94,17 @@ TABS = [("Home", "home", "/"), ("Events", "cal", "/events.html"), ("Map", "map",
         ("Saved", "heart", "/saved.html"), ("Local", "store", "/local.html")]
 
 
-def tabbar(active):
+def tabbar(active, public=False):
     return '<nav class="tabbar" aria-label="Main">' + "".join(
         f'<a class="tab {"on" if t == active else ""}" href="{h}"{" aria-current=page" if t == active else ""}><span class="pill">{ic(i)}</span>{t}</a>'
-        for t, i, h in TABS) + "</nav>"
+        for t, i, h in TABS if not (public and t == "Local")) + "</nav>"
 
 
 class Site:
-    def __init__(self, url, demo, built_label):
+    def __init__(self, url, demo, built_label, public=False):
         self.url = url.rstrip("/")
         self.demo = demo
+        self.public = public  # live site: no Local tab (sample businesses are hidden)
         self.built_label = built_label
         # cookie-free click counter (Supabase RPC count_click). Unset means no counting at all.
         self.count_url = os.environ.get("ONA_COUNT_URL", "")
@@ -135,8 +136,8 @@ class Site:
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Out N About">
 <link rel="preload" href="/assets/fonts/Inter-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/Fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/app.css">{extra_head}</head><body data-page="{page_id}"{' class="demo"' if self.demo else ""}{f' data-count="{esc(self.count_url)}" data-count-key="{esc(self.count_key)}"' if self.count_url else ""}>
-{scene_defs()}{demo}{body}{tabbar(active) if active is not None else ""}
+<link rel="stylesheet" href="/assets/app.css">{extra_head}</head><body data-page="{page_id}"{' data-public="1"' if self.public else ""}{' class="demo"' if self.demo else ""}{f' data-count="{esc(self.count_url)}" data-count-key="{esc(self.count_key)}"' if self.count_url else ""}>
+{scene_defs()}{demo}{body}{tabbar(active, self.public) if active is not None else ""}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>{data_tag}{sc}</body></html>'''
 
 

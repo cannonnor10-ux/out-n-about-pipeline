@@ -1,4 +1,4 @@
-"""Headless Chrome checks for the v2 demo site at 390x844.
+"""Headless Chrome checks for the Out N About site (demo or public build) at 390x844.
 
     cd /workspace/ona/app && python3 tests/shoot_and_verify.py [--base http://localhost:8090] [--empty http://localhost:8091]
 
@@ -69,7 +69,14 @@ def main():
         # ---------- home
         watch(pg, "home"); pg.goto(B + "/"); settle(pg, 1500)
         shot(pg, "01-home")
-        ok("demo flag visible", pg.locator(".demoflag").is_visible())
+        PUB = bool(rep.get("public"))
+        DEMO_RX = re.compile(r"\bdemo\b|sample business|\(sample\)|before launch|\bpreview\b", re.I)
+        if rep["demo"]:
+            ok("demo flag visible", pg.locator(".demoflag").is_visible())
+        else:
+            ok("public build: no demo flag", pg.locator(".demoflag").count() == 0)
+            ok("public build: home has no demo or sample wording", not DEMO_RX.search(pg.inner_text("body")), DEMO_RX.findall(pg.inner_text("body")))
+            ok("public build: indexable (no robots noindex)", pg.locator('meta[name="robots"]').count() == 0)
         live = pg.locator(".homewx [data-nws]").get_attribute("data-live")
         ok("home NWS block present", pg.locator(".homewx .nws").count() == 1, pg.locator(".homewx").inner_text()[:120])
         ok("home NWS label names a time zone", re.search(r"(Fetched|Live, fetched) .*M[SD]T", pg.locator(".homewx").inner_text()), pg.locator(".homewx").inner_text())
@@ -111,6 +118,8 @@ def main():
         # ---------- event detail
         watch(pg, "event"); pg.goto(B + cta.replace("#share", "")); settle(pg)
         shot(pg, "05-event-detail")
+        if PUB:
+            ok("public build: event has no demo wording", not DEMO_RX.search(pg.inner_text("body")))
         su = pg.locator("[data-share-url]").first.get_attribute("data-share-url")
         ok("event share url = Out N About page", su.startswith(site + "/e/"), su)
         og = pg.locator('meta[property="og:image"]').get_attribute("content")
@@ -149,6 +158,8 @@ def main():
         al = next(h for h in idx if h["n"].startswith("Angels Landing") and h["mk"] == "verified")
         watch(pg, "hike"); pg.goto(B + al["u"]); settle(pg, 2500)
         shot(pg, "08-hike-detail-official")
+        if PUB:
+            ok("public build: hike has no demo wording", not DEMO_RX.search(pg.inner_text("body")))
         body = pg.inner_text("main")
         ok("official distance shown with badge", "5.4 mi" in body and pg.locator(".stats .est.ok").count() >= 1, body[:200])
         ok("elevation profile svg", pg.locator("svg.prof").count() == 1)
@@ -191,7 +202,7 @@ def main():
         # ---------- map
         watch(pg, "map"); pg.goto(B + "/map.html#hikes"); settle(pg, 2500)
         shot(pg, "10-map-hikes")
-        ok("tile demo note visible", pg.locator(".tilenote").is_visible())
+        ok("map zoom note visible", pg.locator(".tilenote").is_visible())
         ok("OSM attribution visible", "OpenStreetMap" in pg.locator(".leaflet-control-attribution").inner_text())
         ok("cluster pins render", pg.locator(".mclu").count() > 0, pg.locator(".mclu").count())
         cnt = pg.locator("#mcount").inner_text()
@@ -246,9 +257,12 @@ def main():
            pg.locator(".leaflet-cluster-spider-leg").count())
         shot(pg, "12b-map-location-sheet")
         pg.evaluate("ONAMAP.closeLocSheet && ONAMAP.closeLocSheet()"); pg.wait_for_timeout(300)
-        pg.click('.seg [data-mode="biz"]'); pg.wait_for_timeout(1500)
-        shot(pg, "13-map-businesses")
-        ok("business mode labeled sample", "sample" in pg.locator("#mcount").inner_text())
+        if PUB:
+            ok("public build: no Businesses tab on the map", pg.locator('.seg [data-mode="biz"]').count() == 0)
+        else:
+            pg.click('.seg [data-mode="biz"]'); pg.wait_for_timeout(1500)
+            shot(pg, "13-map-businesses")
+            ok("business mode labeled sample", "sample" in pg.locator("#mcount").inner_text())
 
         # ---------- saved
         watch(pg, "saved"); pg.goto(B + "/saved.html"); settle(pg)
@@ -270,15 +284,29 @@ def main():
         shot(pg, "16-saved-weekend")
 
         # ---------- local + biz
-        watch(pg, "local"); pg.goto(B + "/local.html"); settle(pg)
-        shot(pg, "17-local")
-        ok("local page says sample", "Sample businesses" in pg.inner_text("body"))
-        names = pg.locator(".biz h3").all_inner_texts()
-        ok("every business name starts with Sample", all(n.startswith("Sample") for n in names), names)
-        pg.locator(".biz a.bizmain").first.click(); settle(pg)
-        watch(pg, "biz"); shot(pg, "18-business-detail")
-        bsu = pg.locator("[data-share-url]").first.get_attribute("data-share-url")
-        ok("business share url = Out N About page", bsu.startswith(site + "/b/"), bsu)
+        if PUB:
+            pg.evaluate("""() => {
+              const st = JSON.parse(localStorage.getItem('ona.saved.v2'));
+              st.items['biz:sample-coffee-co'] = {k:'biz:sample-coffee-co',type:'biz',title:'Sample Coffee Co.',sub:'Sample business',url:'/b/sample-coffee-co/',list:'weekend'};
+              localStorage.setItem('ona.saved.v2', JSON.stringify(st));
+            }""")
+            pg.reload(); settle(pg)
+            ok("public build: old sample saves stay hidden", not DEMO_RX.search(pg.inner_text("body")))
+            ok("public build: old saves preserved on device", pg.evaluate("!!JSON.parse(localStorage.getItem('ona.saved.v2')).items['biz:sample-coffee-co']"))
+            ok("public build: no Local tab", pg.locator('.tabbar a[href="/local.html"]').count() == 0)
+            ok("public build: no sample business pages", not os.path.exists(os.path.join(HERE, "dist", "b")))
+            pg.goto(B + "/local.html"); pg.wait_for_timeout(1200)
+            ok("public build: old /local.html goes home", pg.url.rstrip("/") == B.rstrip("/"), pg.url)
+        else:
+            watch(pg, "local"); pg.goto(B + "/local.html"); settle(pg)
+            shot(pg, "17-local")
+            ok("local page says sample", "Sample businesses" in pg.inner_text("body"))
+            names = pg.locator(".biz h3").all_inner_texts()
+            ok("every business name starts with Sample", all(n.startswith("Sample") for n in names), names)
+            pg.locator(".biz a.bizmain").first.click(); settle(pg)
+            watch(pg, "biz"); shot(pg, "18-business-detail")
+            bsu = pg.locator("[data-share-url]").first.get_attribute("data-share-url")
+            ok("business share url = Out N About page", bsu.startswith(site + "/b/"), bsu)
 
         # ---------- links + QR
         watch(pg, "links"); pg.goto(B + "/links.html"); settle(pg)
@@ -299,6 +327,11 @@ def main():
             except Exception as e:  # noqa: BLE001
                 ok(f"{path} served", False, e)
         robots = urllib.request.urlopen(B + "/robots.txt").read().decode()
+        if PUB:
+            for path in ("/events.html", "/hikes.html", "/links.html", "/saved.html"):
+                pg.goto(B + path); settle(pg, 300)
+                t = pg.inner_text("body")
+                ok(f"public build: {path} has no demo or sample wording", not DEMO_RX.search(t), DEMO_RX.findall(t))
         ok("robots blocks crawlers in demo", ("Disallow: /" in robots) == rep["demo"], robots)
 
         # ---------- offline shell

@@ -3,7 +3,7 @@ import json
 from datetime import datetime
 
 from . import hikes as HK
-from .ui import esc, ic, scene
+from .ui import IG_URL, esc, ic, scene
 
 DIFF_ORDER = {"Easy": 0, "Moderate": 1, "Hard": 2, "Not rated": 3}
 
@@ -166,7 +166,7 @@ def page_hike(S, h, evs, nws_block, attribution, camping=None, sponsor_html=""):
 <a class="btn outline block" style="margin-top:10px" href="{h["path"]}route.gpx" download="{h["slug"]}.gpx">{ic("dl")} Download GPX</a>
 <div class="section" style="margin-left:0;margin-right:0"><h2>Where this comes from</h2></div>
 <table class="srcs"><thead><tr><th scope="col">Field</th><th scope="col">Source</th><th scope="col">Status</th></tr></thead><tbody>{"".join(rows)}</tbody></table>
-<p class="small muted" style="margin-top:8px">Data quality {h["quality"]["score"]}/100 · {"Added automatically. Spot something off? Let us know." if h.get("review_mode") in ("auto", "auto_demo") else "Demo approval, not reviewed by Out N About yet" if S.demo else "Reviewed by Out N About"}. Always check current conditions, closures and flash flood risk before you go.</p>
+<p class="small muted" style="margin-top:8px">Data quality {h["quality"]["score"]}/100 · {('Added automatically. Spot something off? <a class="ink" href="' + IG_URL + '" target="_blank" rel="noopener">Let us know</a>') if h.get("review_mode") in ("auto", "auto_demo") else "Demo approval, not reviewed by Out N About yet" if S.demo else "Reviewed by Out N About"}. Always check current conditions, closures and flash flood risk before you go.</p>
 <p class="small muted attrib">{attrib}</p></main>'''
     tdesc = f'{d["value"]} mi{" (est.)" if d["status"] == "estimated" else ""} · {climb_txt(h)} climb · {h["diff"]}. {(h["place"] + ", near ") if h["place"] else "Near "}{h["town"]}.'
     return S.page(h["path"], h["name"], body, "Map", page_id="hike", og_image=h["path"] + "share.png", desc=tdesc, og_type="article",

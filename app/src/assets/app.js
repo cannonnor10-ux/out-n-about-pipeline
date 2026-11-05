@@ -1,4 +1,4 @@
-/* Out N About demo site. Dates and times arrive pre-formatted from build.py in each
+/* Out N About site. Dates and times arrive pre-formatted from build.py in each
    event's own time zone; this file never converts event times (no UTC flash). */
 (function () {
   "use strict";
@@ -7,6 +7,7 @@
   var PAGE = document.body.getAttribute("data-page");
   var DATA = (function () { var n = document.getElementById("ona-data"); return n ? JSON.parse(n.textContent) : null; })();
   var KEY = "ona.saved.v2";
+  var PUBLIC = document.body.getAttribute("data-public") === "1";
 
   // ---------------- store ----------------
   function load() {
@@ -24,7 +25,10 @@
     return st;
   }
   function save(st) { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { toast("Could not save on this device"); } }
-  function items(st) { return Object.keys(st.items).map(function (k) { return st.items[k]; }); }
+  function items(st) {
+    // Keep old saves on the device, but never show sample businesses on the public site.
+    return Object.keys(st.items).map(function (k) { return st.items[k]; }).filter(function (i) { return !PUBLIC || i.type !== "biz"; });
+  }
 
   function toggle(payload) {
     var st = load(), k = payload.k;
@@ -210,7 +214,7 @@
     { id: "wk", emo: "📅", name: "Weekend planner", goal: 3, count: function (a) { return a.filter(function (i) { return i.list === "weekend"; }).length; } },
     { id: "ev3", emo: "🎟️", name: "Out N About regular", goal: 3, count: function (a) { return a.filter(function (i) { return i.type === "event" && i.list === "done"; }).length; } },
     { id: "local", emo: "🧡", name: "Local fan", goal: 1, count: function (a) { return a.filter(function (i) { return i.type === "biz"; }).length; } },
-  ];
+  ].filter(function (b) { return !PUBLIC || b.id !== "local"; });
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function renderSaved(st) {
     var all = items(st), earned = 0;

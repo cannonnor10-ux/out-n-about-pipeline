@@ -1,4 +1,4 @@
-/* Out N About map: hikes, events, businesses. Demo tiles from OpenStreetMap (not for production). */
+/* Out N About map: hikes, events, businesses (businesses only when the build includes any). */
 (function () {
   "use strict";
   var D = JSON.parse(document.getElementById("ona-data").textContent);
@@ -327,6 +327,6 @@
   map.on("moveend", drawLines);
   var _draw = draw; draw = function (fit) { _draw(fit); drawLines(); };
   var h = location.hash.slice(1);
-  setMode(["hikes", "events", "biz"].indexOf(h) >= 0 ? h : "hikes");
+  setMode(["hikes", "events"].concat(D.biz && D.biz.length ? ["biz"] : []).indexOf(h) >= 0 ? h : "hikes");
   window.ONAMAP = { map: map, setMode: setMode, openLocSheet: openLocSheet, closeLocSheet: closeLocSheet };
 })();

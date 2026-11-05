@@ -92,3 +92,7 @@
 - Added after the run (not yet exercised by a run): event count guard, no deploy if visible events < 80% of the previous run. YAML validated.
 - Known limits: carried-over events for blocked sources go stale (no new Greater Zion, Santa Clara, Page events from Actions). First run without image cache took ~17 min of image rendering; cache now saved.
 - Vercel project out-n-about-southern-utah is still git-linked to github cannonnor10-ux/out-n-about-southern-utah (branch main). Not changed.
+
+## Go-live build (Nov 5, 2026)
+- Demo talk removed from the public site: Preview banner, DEMO DATA tag on event and hike share images, "Demo approval" labels, "(sample)" bio link, sample business pages, Local tab, Businesses map tab, "fact-checked before launch" and "after launch" lines, robots noindex (meta, robots.txt, X-Robots-Tag).
+- Still needs Cannon: custom domain, Resend domain DNS so Carrol's sign-in email can be delivered, a limited Vercel token, trail fact-check, Vercel Pro before paid sponsors.

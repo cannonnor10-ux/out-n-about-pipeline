@@ -1,10 +1,13 @@
-"""Build the Out N About demo site (static, phone first, PWA).
+"""Build the Out N About site (static, phone first, PWA).
 
     PY=/workspace/ona/pipeline/.venv/bin/python
     $PY scripts/make_demo_state.py                 # demo copy of the review state (real state untouched)
     $PY build.py --demo                            # demo build from demo-data/, "Demo data" flag on
     $PY build.py                                   # real approved events only, no demo flag
     $PY build.py --demo --site-url https://example.trycloudflare.com   # absolute links for OG and QR
+    $PY build.py --public --site-url https://out-n-about-southern-utah.vercel.app
+        # live site: auto-approved content from demo-data/, no demo banner or tags, no sample
+        # businesses, robots allowed. This is what the weekly run deploys.
 
 Dates and times are formatted here in each event's own time zone and written into the
 HTML (no UTC flash). Nothing is invented: events come from approved feed events, trails
@@ -27,8 +30,8 @@ from lib import nws, pwa, shareimg  # noqa: E402
 from lib import hikes as HK, hikepages as HP  # noqa: E402
 from lib.ui import HANDLE, IG_URL, Site, appbar, backbar, empty_block, esc, ic, scene, scene_inline  # noqa: E402
 
-NO_EVENTS = ("Fresh events are on the way", "We check local calendars every morning and add events once a person has "
-             "looked them over. Check back soon, or follow us on Instagram " + HANDLE + " for this week's picks.")
+NO_EVENTS = ("Fresh events are on the way", "We check local calendars every week and add new events automatically. "
+             "Check back soon, or follow us on Instagram " + HANDLE + " for this week's picks.")
 HOME_POINT = (37.0965, -113.5684)  # St. George
 
 
@@ -179,7 +182,7 @@ def page_event(S, e, img):
 <div class="acts"><button class="act" data-save="{sp}" aria-pressed="false">{ic("heart")}<span data-save-label>Save</span></button><button class="act" data-ics="{esc(json.dumps({"id": e["id"], "title": e["title"], "desc": e["desc"], "url": e["url"], "page": share_url, **e["ics"]}))}">{ic("calplus")}Calendar</button>
 {f'<a class="act" href="{esc(e["directions"])}" target="_blank" rel="noopener">{ic("nav")}Directions</a>' if e["directions"] else ''}<button class="act" data-share-url="{share_url}" data-share-title="{esc(e["title"])}">{ic("share")}Share</button></div>
 {f'<div class="about"><b>About</b><p>{esc(e["desc"])}</p></div>' if e["desc"] else ''}
-<div class="src"><div class="ok">{ic("check")}</div><div style="flex:1;font-size:13px;line-height:18px"><b style="font-size:14px">From {esc(e["source"])}</b><br><span class="muted">Fetched {esc(e["fetched"])} · {"Added automatically. Spot something off? Let us know." if e.get("auto_demo") else "Demo approval" if S.demo else "Approved by Out N About"}{" · links to the source's event list" if e["url_kind"] == "listing" else ""}</span></div><a class="row gap4 ink" style="font-weight:700;font-size:14px" href="{esc(e["url"])}" target="_blank" rel="noopener">Original {ic("ext", "s16")}</a></div>
+<div class="src"><div class="ok">{ic("check")}</div><div style="flex:1;font-size:13px;line-height:18px"><b style="font-size:14px">From {esc(e["source"])}</b><br><span class="muted">Fetched {esc(e["fetched"])} · {('Added automatically. Spot something off? <a class="ink" href="' + IG_URL + '" target="_blank" rel="noopener">Let us know</a>.') if e.get("auto_demo") else "Demo approval" if S.demo else "Approved by Out N About"}{" · links to the source's event list" if e["url_kind"] == "listing" else ""}</span></div><a class="row gap4 ink" style="font-weight:700;font-size:14px" href="{esc(e["url"])}" target="_blank" rel="noopener">Original {ic("ext", "s16")}</a></div>
 {imgs}<div style="height:16px"></div>
 <div class="row gap8"><a class="btn outline" style="flex:1" href="/events.html">All events</a>{f'<button class="btn primary" style="flex:1.4" data-ig-share="{e["path"]}story.png" data-ig-name="{e["slug"]}-story.png">{ic("ig")} Instagram story</button>' if img else ''}</div></main>'''
     return S.page(e["path"], e["title"], body, "Events", page_id="event", og_image=e["path"] + "post.png" if img else "/assets/og-default.png",
@@ -223,7 +226,7 @@ def page_trail(S, t, snap):
 {f'<div class="safety">{ic("alert")}<div><b>Safety</b>{esc(t["safety"])}</div></div>' if t["safety"] else ''}
 <div class="section" style="margin-left:0;margin-right:0"><h2>About this trail</h2></div><p class="body">{esc(t["desc"])}</p>{f'<p class="body" style="margin-top:8px">{esc(t["highlights"])}</p>' if t["highlights"] else ''}
 <div class="row gap6 wrap" style="margin-top:12px">{"".join(tg)}</div>
-<div class="src" style="margin-top:14px"><div style="flex:1;font-size:13px;line-height:18px">Source: <b>{esc(t["source_name"] or "Not listed")}</b><br><span class="muted">Trail info is being fact-checked before launch.</span></div>{f'<a class="row gap4 ink" style="font-weight:700;font-size:14px" href="{esc(t["source_url"])}" target="_blank" rel="noopener">Source page {ic("ext", "s16")}</a>' if t["source_url"] else ''}</div>
+<div class="src" style="margin-top:14px"><div style="flex:1;font-size:13px;line-height:18px">Source: <b>{esc(t["source_name"] or "Not listed")}</b><br><span class="muted">Trail info comes from public sources. Check with the land manager before you go.</span></div>{f'<a class="row gap4 ink" style="font-weight:700;font-size:14px" href="{esc(t["source_url"])}" target="_blank" rel="noopener">Source page {ic("ext", "s16")}</a>' if t["source_url"] else ''}</div>
 <div class="row gap8" style="margin-top:16px"><button class="btn outline" style="flex:1" data-save="{sp}" aria-pressed="false">{ic("heart")}<span data-save-label>Save</span></button><a class="btn primary" style="flex:1.3" href="{t["directions"]}" target="_blank" rel="noopener">{ic("nav")} Directions</a></div>
 <button class="btn outline block" style="margin-top:10px" data-share-url="{share_url}" data-share-title="{esc(t["name"])}">{ic("share")} Share this trail</button></main>'''
     return S.page(t["path"], t["name"], body, "Map", page_id="trail",
@@ -262,7 +265,7 @@ def page_map(S, trails, evs, bizs):
                    "cat": b["category"], "perk": b["perk"], "url": b["path"], "save": save_payload("biz", b)} for b in bizs]}
     body = f'''<div class="mapwrap"><div id="map" aria-label="Map of hikes, events and businesses"></div>
 <div class="mapui"><label class="searchf map">{ic("search")}<input id="mq" type="search" placeholder="Search hikes, events, places" aria-label="Search the map"></label>
-<div class="seg" role="tablist"><button role="tab" data-mode="hikes" class="on">🥾 Hikes</button><button role="tab" data-mode="events">📅 Events</button><button role="tab" data-mode="biz">🏪 Businesses</button></div>
+<div class="seg" role="tablist"><button role="tab" data-mode="hikes" class="on">🥾 Hikes</button><button role="tab" data-mode="events">📅 Events</button>{'<button role="tab" data-mode="biz">🏪 Businesses</button>' if bizs else ''}</div>
 <div class="chips" id="mchips"></div></div>
 <div class="mapbtns"><button class="iconbtn glass" id="locate" aria-label="Show my location">{ic("locate")}</button></div>
 <div class="tilenote">Zoom in for trail lines</div>
@@ -280,7 +283,7 @@ def page_saved(S):
 <div class="segtabs" role="tablist"><button data-list="want" class="on">Want to do <i data-n="want">0</i></button><button data-list="weekend">This weekend <i data-n="weekend">0</i></button><button data-list="done">Done <i data-n="done">0</i></button></div>
 <p class="small muted" style="text-align:center;margin:8px 20px 0">Move items between lists. Mark them done to earn badges.</p>
 <div id="savedlist" class="savedlist"></div>
-<div id="savedempty" hidden>{empty_block("Nothing here yet", "Tap the heart on any event, hike or local spot and it will wait for you here, even after you close the app.", ("Browse events", "/events.html"))}</div>'''
+<div id="savedempty" hidden>{empty_block("Nothing here yet", "Tap the heart on any event or hike and it will wait for you here, even after you close the app.", ("Browse events", "/events.html"))}</div>'''
     return S.page("/saved.html", "Saved", body, "Saved", page_id="saved")
 
 
@@ -312,9 +315,9 @@ def page_links(S, evs, qr_svg):
 <a class="chip" style="margin:12px auto 0" href="{IG_URL}" target="_blank" rel="noopener">{ic("ig", "s16")} {HANDLE}</a>
 <div class="libs">{feat}<a class="lib" data-cl="bio:weekend" href="/events.html#when=weekend"><em>📅</em><span>This weekend's events</span>{ic("chev")}</a>
 <a class="lib" data-cl="bio:hikes" href="/hikes.html"><em>🥾</em><span>Find a hike near you</span>{ic("chev")}</a>
-<a class="lib" data-cl="bio:local" href="/local.html"><em>🧡</em><span>Local perks and deals (sample)</span>{ic("chev")}</a>
+{'' if S.public else f'<a class="lib" data-cl="bio:local" href="/local.html"><em>🧡</em><span>Local perks and deals (sample)</span>{ic("chev")}</a>'}
 <div class="lib off"><em>➕</em><span>Submit your event</span><b class="soon">Soon</b></div></div>
-<div class="emailbox"><b>💌 Weekend picks every Thursday</b><p class="small muted">Email signup opens after launch.</p></div>
+<div class="emailbox"><b>💌 Weekend picks every Thursday</b><p class="small muted">Email signup is coming soon.</p></div>
 <div class="qrbox"><div class="qr" role="img" aria-label="QR code for {esc(S.url)}">{qr_svg}</div><div><b>Scan to open on your phone</b><p class="small muted">Opens {esc(S.url)}</p></div></div>
 <p class="small muted" style="text-align:center;margin-top:16px"><a href="/">Open the full site</a></p></main>'''
     return S.page("/links.html", "Links", body, None, page_id="links", desc="Out N About Southern Utah links: events, hikes and local perks.")
@@ -328,7 +331,7 @@ def page_trails(S, trails):
     for city in sorted(by):
         rows += f'<div class="grp micro muted">{esc(city)}</div>'
         rows += "".join(f'<a class="ev" href="{t["path"]}"><div class="thumb">{scene("day")}</div><div class="evb"><h3>{esc(t["name"])}</h3><div class="small muted">{esc(t["park"])} · {esc(t["difficulty"])} · {t["miles"]} mi</div></div>{heart("trail", t)}</a>' for t in by[city])
-    body = f'<div class="top"><div class="row between"><h1>Hikes</h1><a class="iconbtn" href="/map.html#hikes" aria-label="Hikes map">{ic("map")}</a></div><p class="small muted">{len(trails)} trails in our area. Trail info is being fact-checked before launch.</p></div>{rows}'
+    body = f'<div class="top"><div class="row between"><h1>Hikes</h1><a class="iconbtn" href="/map.html#hikes" aria-label="Hikes map">{ic("map")}</a></div><p class="small muted">{len(trails)} trails in our area. Trail info comes from public sources. Check conditions before you go.</p></div>{rows}'
     return S.page("/trails.html", "Hikes", body, "Map", page_id="trails")
 
 
@@ -341,6 +344,8 @@ def page_offline(S):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--demo", action="store_true", help='use demo-data and show the "Demo data" flag')
+    ap.add_argument("--public", action="store_true",
+                    help="live site: content from demo-data (auto-approve), no demo UI, no sample businesses, indexable")
     ap.add_argument("--events", help="events_public.json to read")
     ap.add_argument("--hikes", help="hikes_public.json to read")
     ap.add_argument("--site-url", default=os.environ.get("ONA_SITE_URL", "http://localhost:8090"))
@@ -349,18 +354,22 @@ def main():
     ap.add_argument("--skip-images", action="store_true")
     ap.add_argument("--skip-nws", action="store_true")
     a = ap.parse_args()
-    events_path = a.events or (os.path.join(HERE, "demo-data/events_public.json") if a.demo else "/workspace/ona/pipeline/data/events_public.json")
+    content_demo = a.demo or a.public   # auto-approved copy of the review state lives in demo-data/
+    ui_demo = a.demo and not a.public   # demo banner, DEMO DATA tags, noindex
+    events_path = a.events or (os.path.join(HERE, "demo-data/events_public.json") if content_demo else "/workspace/ona/pipeline/data/events_public.json")
     now = datetime.now(D.DEN)
-    S = Site(a.site_url, a.demo, f"{now:%b %d %I:%M %p %Z}")
+    S = Site(a.site_url, ui_demo, f"{now:%b %d %I:%M %p %Z}", public=a.public)
     evs, wk = D.load_events(events_path, now)
-    hikes_path = a.hikes or (os.path.join(HERE, "demo-data/hikes/hikes_public.json") if a.demo else "/workspace/ona/pipeline/hikes/data/hikes_public.json")
+    hikes_path = a.hikes or (os.path.join(HERE, "demo-data/hikes/hikes_public.json") if content_demo else "/workspace/ona/pipeline/hikes/data/hikes_public.json")
     old_trails, dropped = D.load_trails()
     trails, attribution = HK.load(hikes_path) if os.path.exists(hikes_path) else ([], {})
     camp_path = os.path.join(os.path.dirname(hikes_path), "camping.json")
     camping = json.load(open(camp_path)) if os.path.exists(camp_path) else None
-    sp_path = a.sponsors or (os.path.join(HERE, "demo-data/sponsors/sponsors_public.json") if a.demo else "/workspace/ona/pipeline/data/sponsors/sponsors_public.json")
+    sp_path = a.sponsors or (os.path.join(HERE, "demo-data/sponsors/sponsors_public.json") if content_demo else "/workspace/ona/pipeline/data/sponsors/sponsors_public.json")
     spons = SP.public_for_build(sp_path, now.date())
     bizs, bnote = D.load_businesses(os.path.join(HERE, "sample-data/businesses.json"))
+    if a.public:  # sample businesses are not real places; never ship them on the live site
+        bizs = []
     snaps = {} if a.skip_nws else nws.many([HOME_POINT])  # hike pages load NWS live in the browser
     key = lambda la, lo: f"{la:.4f},{lo:.4f}"  # noqa: E731
 
@@ -369,7 +378,7 @@ def main():
     shutil.copytree(os.path.join(HERE, "src", "assets"), os.path.join(a.out, "assets"))
     W = lambda p, s: (os.makedirs(os.path.dirname(os.path.join(a.out, p.lstrip("/"))), exist_ok=True),  # noqa: E731
                       open(os.path.join(a.out, p.lstrip("/")), "w").write(s))
-    imgs = {} if a.skip_images else shareimg.render(evs, a.out, demo=a.demo, wk=wk)
+    imgs = {} if a.skip_images else shareimg.render(evs, a.out, demo=ui_demo, wk=wk)
     tiles_src = os.environ.get("ONA_TILES", "/workspace/ona/tiles/region-z13.pmtiles")
     if os.path.exists(tiles_src):
         os.makedirs(os.path.join(a.out, "tiles"), exist_ok=True)
@@ -383,7 +392,7 @@ def main():
         W(t["path"] + "route.gpx", HK.gpx(t, S.url))
         W(t["path"] + "thumb.svg", HK.route_svg(t, 120, 90).replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ', 1))
         if not a.skip_images:
-            HK.share_png(t, os.path.join(a.out, t["path"].lstrip("/"), "share.png"), a.demo)
+            HK.share_png(t, os.path.join(a.out, t["path"].lstrip("/"), "share.png"), ui_demo)
     W("/hikes.html", HP.page_hikes(S, trails, SP.presented_by(spons, "hikes")))
     W("/assets/hikes-index.json", json.dumps([HP.index_item(t) for t in trails], separators=(",", ":")))
     W("/assets/hike-lines.json", json.dumps(HP.lines_file(trails), separators=(",", ":")))
@@ -399,13 +408,16 @@ def main():
     W("/map.html", page_map(S, trails, evs, bizs))
     W("/trails.html", '<!doctype html><meta charset="utf-8"><title>Hikes</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/hikes.html"><a href="/hikes.html">Hikes</a>')
     W("/saved.html", page_saved(S))
-    W("/local.html", page_local(S, bizs, bnote))
+    if a.public:
+        W("/local.html", '<!doctype html><meta charset="utf-8"><title>Out N About</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/"><a href="/">Home</a>')
+    else:
+        W("/local.html", page_local(S, bizs, bnote))
     W("/links.html", page_links(S, evs, pwa.qr_svg(S.url + "/")))
     W("/offline.html", page_offline(S))
-    pages = ["/", "/events.html", "/map.html", "/hikes.html", "/saved.html", "/local.html", "/links.html"] + \
+    pages = ["/", "/events.html", "/map.html", "/hikes.html", "/saved.html"] + ([] if a.public else ["/local.html"]) + ["/links.html"] + \
             [e["path"] for e in evs] + [t["path"] for t in trails]
-    pwa.write_all(a.out, S, pages, demo=a.demo)
-    report = {"built_at": now.isoformat(timespec="seconds"), "site_url": S.url, "demo": a.demo, "events_file": events_path,
+    pwa.write_all(a.out, S, pages, demo=ui_demo)
+    report = {"built_at": now.isoformat(timespec="seconds"), "site_url": S.url, "demo": ui_demo, "public": a.public, "events_file": events_path,
               "events": len(evs), "events_with_coords": sum(1 for e in evs if e["lat"]), "hikes": len(trails), "hikes_file": hikes_path, "old_trail_redirects": redirects,
               "hikes_matched_to_old_trails": len(by_legacy), "trails_dropped": dropped, "businesses_sample": len(bizs), "share_images": len(imgs) * 2,
               "sponsors_file": sp_path, "sponsors_live": [r["id"] for r in spons], "nws_points": len(snaps), "nws_ok": sum(1 for s in snaps.values() if s.get("ok"))}

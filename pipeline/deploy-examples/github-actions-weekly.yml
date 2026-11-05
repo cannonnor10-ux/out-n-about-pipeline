@@ -51,7 +51,7 @@ jobs:
           PY=../pipeline/.venv/bin/python
           $PY scripts/make_demo_state.py
           $PY scripts/make_demo_hikes.py
-          $PY build.py --demo --site-url https://out-n-about-southern-utah.vercel.app
+          $PY build.py --public --site-url https://out-n-about-southern-utah.vercel.app
           echo '{"generated_at":"","count":0,"events":[]}' > /tmp/empty_events.json
           echo '{"generated_at":"","attribution":{},"count":0,"hikes":[]}' > /tmp/empty_hikes.json
           ONA_COUNT_URL= $PY build.py --events /tmp/empty_events.json --hikes /tmp/empty_hikes.json --out dist-empty --skip-images
