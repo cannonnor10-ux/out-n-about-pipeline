@@ -206,18 +206,6 @@
   $("#peek").addEventListener("click", function (e) { if (e.target.closest("[data-peekx]")) closePeek(); });
   map.on("click", function () { closePeek(); closeLocSheet(); });
 
-  function openFromMarkers(markers) {
-    var items = markers.map(function (m) { return m._onaItem; }).filter(Boolean);
-    if (!items.length) return false;
-    if (mode === "events" && items.length > 1) {
-      var keys = {};
-      items.forEach(function (it) { keys[(+it.lat).toFixed(5) + "," + (+it.lon).toFixed(5)] = 1; });
-      if (Object.keys(keys).length === 1) { openLocSheet(items); return true; }
-      // At max zoom a mixed cluster would have spiderfied; list them by date instead.
-      if (map.getZoom() >= map.getMaxZoom() - 0.1) { openLocSheet(items); return true; }
-    }
-    return false;
-  }
 
   function draw(fit) {
     if (layer) map.removeLayer(layer);
