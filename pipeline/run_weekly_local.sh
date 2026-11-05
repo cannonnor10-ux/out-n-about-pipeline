@@ -32,6 +32,7 @@ DATA_FILES="pipeline/data/events.json pipeline/data/events_public.json pipeline/
 visible() { python3 -c "import json;print(sum(not e['hidden_by_default'] for e in json.load(open('$ONA/pipeline/data/events.json'))['events']))"; }
 fail() { echo "FAILED: $*"; save_data; exit 1; }
 save_data() {
+  [ "${SYNCED:-0}" = 1 ] || { echo "not synced, data not saved"; return; }
   cd "$REPO" || return
   for f in $DATA_FILES; do [ -f "$ONA/$f" ] && cp "$ONA/$f" "$f"; done
   git add $DATA_FILES 2>/dev/null
@@ -40,8 +41,9 @@ save_data() {
 }
 
 # 1. sync repo -> runtime
-cd "$REPO" && git pull -q --rebase || echo "git pull failed, using local copy"
-git ls-files -z | rsync -a --from0 --files-from=- "$REPO/" "$ONA/" || fail "sync"
+cd "$REPO" && git pull -q --rebase || { echo "FAILED: git pull (commit or stash local changes)"; exit 1; }
+git ls-files -z | tar --null -cf - -T - | tar -xf - -C "$ONA" || { echo "FAILED: sync"; exit 1; }
+SYNCED=1
 mkdir -p "$ONA/app/cache/hikeimg" "$ONA/app/cache/shareimg"
 
 # 2. pipeline
