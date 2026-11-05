@@ -41,6 +41,8 @@ jobs:
       - name: Pull human review decisions (Supabase)
         working-directory: /workspace/ona/pipeline
         run: .venv/bin/python -m ona_pipeline.review_store pull
+      - name: Count events before
+        run: echo "BEFORE=$(python3 -c "import json;print(sum(not e['hidden_by_default'] for e in json.load(open('pipeline/data/events.json'))['events']))")" >> "$GITHUB_ENV"
       - name: Events pipeline
         working-directory: /workspace/ona/pipeline
         run: ./run.sh
@@ -74,6 +76,11 @@ jobs:
             [ -z "$s" ] && continue
             if grep -rqF -- "$s" dist; then echo "secret found in dist"; exit 1; fi
           done
+      - name: Event count guard (no deploy if visible events drop below 80% of last run)
+        run: |
+          AFTER=$(python3 -c "import json;print(sum(not e['hidden_by_default'] for e in json.load(open('pipeline/data/events.json'))['events']))")
+          echo "visible events before $BEFORE after $AFTER"
+          python3 -c "import sys;sys.exit(0 if $AFTER >= 0.8*$BEFORE else 1)"
       - name: Deploy demo
         working-directory: /workspace/ona/app
         env:
