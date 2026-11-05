@@ -15,8 +15,16 @@ from .ui import esc
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(HERE, "cache", "hikeimg")
-F_SERIF = "/usr/share/fonts/truetype/sand-box/google/Fraunces/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf"
-F_SANS = "/usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf"
+_FONTS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fonts")
+
+
+def _font(path):  # box path first, then the copy in app/fonts (CI)
+    alt = os.path.join(_FONTS, os.path.basename(path))
+    return path if os.path.exists(path) or not os.path.exists(alt) else alt
+
+
+F_SERIF = _font("/usr/share/fonts/truetype/sand-box/google/Fraunces/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf")
+F_SANS = _font("/usr/share/fonts/truetype/sand-box/google/Inter/Inter-VariableFont_opsz,wght.ttf")
 TZ = {"UT": "America/Denver", "AZ": "America/Phoenix", "NV": "America/Los_Angeles"}
 STATUS_LABEL = {"verified": "Official", "sourced": "Mapped data", "estimated": "Estimated", "unverified": "Unverified"}
 
