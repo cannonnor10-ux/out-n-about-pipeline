@@ -145,6 +145,7 @@ def page_events(S, evs, today, spons=()):
     listing = rows if evs else empty_block(*NO_EVENTS)
     sheet = f'''<div class="dim" id="dim" hidden></div>
 <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="s-title" hidden>
+<div class="sheetbody">
 <div class="grab"></div><div class="hero" id="s-hero"><button class="iconbtn glass" style="left:16px" data-close aria-label="Close">{ic("x")}</button><button class="iconbtn glass" style="right:16px" data-act="share" aria-label="Share">{ic("share")}</button><span class="tag" id="s-cat"></span></div>
 <div class="sb"><h1 id="s-title" style="font-size:26px;line-height:30px"></h1><div class="row gap6" id="s-tags" style="margin-top:8px"></div>
 <div class="kv">{ic("cal")}<div><b id="s-day"></b><span id="s-range"></span></div></div><div class="divider"></div>
@@ -152,7 +153,7 @@ def page_events(S, evs, today, spons=()):
 <div class="acts"><button class="act" data-act="save">{ic("heart")}<span>Save</span></button><button class="act" data-act="ics">{ic("calplus")}Calendar</button><a class="act" data-act="dir" target="_blank" rel="noopener">{ic("nav")}Directions</a><button class="act" data-act="share">{ic("share")}Share</button></div>
 <div class="about" id="s-about"><b>About</b><p id="s-desc"></p></div>
 <div class="src"><div class="ok">{ic("check")}</div><div style="flex:1;font-size:13px;line-height:18px"><b style="font-size:14px" id="s-src"></b><br><span class="muted" id="s-fetched"></span></div><a class="row gap4 ink" style="font-weight:700;font-size:14px" id="s-orig" target="_blank" rel="noopener">Original {ic("ext", "s16")}</a></div>
-</div><div class="sheetcta"><a class="btn primary block" id="s-cta">{ic("ig")} Share to Instagram</a></div></section>'''
+</div></div><div class="sheetcta"><a class="btn primary block" id="s-cta">{ic("ig")} Share to Instagram</a></div></section>'''
     body = f'''<div class="top"><div class="row between"><h1>Events</h1><a class="iconbtn" href="/map.html#events" aria-label="Events map">{ic("map")}</a></div>
 <label class="searchf">{ic("search")}<input id="q" type="search" placeholder="Search events, venues, towns" aria-label="Search events"></label></div>
 <div class="dates" role="group" aria-label="Pick a day">{strip}</div>

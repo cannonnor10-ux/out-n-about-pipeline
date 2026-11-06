@@ -127,6 +127,24 @@
   function initEvents() {
     var EV = DATA.events, sheet = $("#sheet"), dim = $("#dim"), list = $("#list");
     function set(id, v) { var n = document.getElementById(id); if (n) n.textContent = v || ""; }
+    // Pages built before .sheetbody scrolled the whole shell, so the fixed CTA covered About.
+    if (sheet && !$(".sheetbody", sheet)) {
+      var body = document.createElement("div");
+      body.className = "sheetbody";
+      var cta = $(".sheetcta", sheet);
+      while (sheet.firstChild && sheet.firstChild !== cta) body.appendChild(sheet.firstChild);
+      sheet.insertBefore(body, cta || null);
+    }
+    function sheetScroller() { return $(".sheetbody", sheet) || sheet; }
+    // Size the shell to the visible viewport so mobile browser chrome does not cover the footer.
+    function fitSheet() {
+      if (!sheet || sheet.hidden) return;
+      var vv = window.visualViewport, top = 48;
+      var visibleBottom = vv ? vv.offsetTop + vv.height : window.innerHeight;
+      var h = Math.round(visibleBottom - top);
+      if (h < 280) h = 280;
+      sheet.style.maxHeight = h + "px";
+    }
     function open(id) {
       var e = EV[id]; if (!e) return; current = e;
       $$("#s-hero svg.scene").forEach(function (n) { n.remove(); });
@@ -140,8 +158,9 @@
       $("#s-orig").href = e.url; $("#s-cta").href = e.path + "#share";
       var d = $('[data-act="dir"]', sheet); if (e.directions) { d.href = e.directions; d.hidden = false; } else d.hidden = true;
       sheet.hidden = false; dim.hidden = false;
-      requestAnimationFrame(function () { sheet.classList.add("show"); dim.classList.add("show"); });
-      sheet.scrollTop = 0; document.body.style.overflow = "hidden"; history.replaceState(null, "", "#e=" + id); paintSheetSave();
+      fitSheet();
+      requestAnimationFrame(function () { sheet.classList.add("show"); dim.classList.add("show"); fitSheet(); });
+      sheetScroller().scrollTop = 0; document.body.style.overflow = "hidden"; history.replaceState(null, "", "#e=" + id); paintSheetSave();
     }
     function close() {
       sheet.classList.remove("show"); dim.classList.remove("show"); document.body.style.overflow = "";
@@ -158,6 +177,11 @@
     });
     dim.addEventListener("click", close);
     document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && current) close(); });
+    window.addEventListener("resize", fitSheet);
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener("resize", fitSheet);
+      window.visualViewport.addEventListener("scroll", fitSheet);
+    }
     list.addEventListener("click", function (ev) {
       var r = ev.target.closest(".ev"); if (!r || ev.target.closest("[data-save]")) return;
       if (ev.metaKey || ev.ctrlKey) return; ev.preventDefault(); open(r.dataset.id);
