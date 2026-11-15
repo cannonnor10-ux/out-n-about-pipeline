@@ -168,6 +168,11 @@
   "lon": -113.546336007663,
   "matched": "1770 RED CLIFFS DR, ST GEORGE, UT, 84790"
  },
+ "census|18 s. main, st. george, ut 84770": {
+  "lat": 37.107863163533,
+  "lon": -113.583382633692,
+  "matched": "18 S MAIN ST, ST GEORGE, UT, 84770"
+ },
  "census|1835 convention, st. george, ut 84790": {
   "lat": 37.078073707357,
   "lon": -113.583393803461,
@@ -187,6 +192,11 @@
   "lat": 37.715553331903,
   "lon": -113.060004109282,
   "matched": "2111 N MAIN ST, CEDAR CITY, UT, 84721"
+ },
+ "census|212 n main, st. george, ut 84770": {
+  "lat": 37.11269798793,
+  "lon": -113.583170592262,
+  "matched": "212 N MAIN ST, ST GEORGE, UT, 84770"
  },
  "census|220 n 200 e, st. george, ut 84770": {
   "lat": 37.111909790871,
@@ -387,6 +397,11 @@
   "lat": 37.18525276099,
   "lon": -113.302229422786,
   "matched": "646 W 600 N, HURRICANE, UT, 84737"
+ },
+ "census|649 n 600 w, st. george, ut 84770": {
+  "lat": 37.119288817238,
+  "lon": -113.596030408999,
+  "matched": "649 N 600 W, ST GEORGE, UT, 84770"
  },
  "census|663 w. 900 s, hurricane, ut 84737": null,
  "census|68 east tabernacle, st. george, ut 84770": {
