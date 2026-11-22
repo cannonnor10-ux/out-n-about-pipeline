@@ -127,6 +127,11 @@
   "lon": -113.304578268459,
   "matched": "147 N 870 W, HURRICANE, UT, 84737"
  },
+ "census|15 west mesquite, mesquite, nv 89027": {
+  "lat": 36.804070817465,
+  "lon": -114.068316193724,
+  "matched": "15 W MESQUITE BLVD, MESQUITE, NV, 89027"
+ },
  "census|150 n. yucca st., mesquite, nv 89027": {
   "lat": 36.80596093154,
   "lon": -114.067940895454,
@@ -240,6 +245,7 @@
   "lon": -113.675078373903,
   "matched": "27 N 200 E, IVINS, UT, 84738"
  },
+ "census|30 p.m. at the, hurricane, ut 84737": null,
  "census|300 s main, ivins, ut 84738": {
   "lat": 37.162877693896,
   "lon": -113.679557640828,
@@ -442,6 +448,11 @@
   "matched": "820 VALLEY VIEW DR, MESQUITE, NV, 89027"
  },
  "census|820 west akoya pearl st., st. george, ut 84790": null,
+ "census|828 east desert hills, st. george, ut 84790": {
+  "lat": 37.051009477987,
+  "lon": -113.569364053608,
+  "matched": "828 DESERT HILLS DR, ST GEORGE, UT, 84790"
+ },
  "census|840 e. hafen, mesquite, nv 89027": {
   "lat": 36.796615776681,
   "lon": -114.095608011377,
@@ -461,6 +472,12 @@
   "matched": "950 W MESQUITE BLVD, MESQUITE, NV, 89027"
  },
  "census|965 s washington, washington city, ut 84780": null,
+ "census|965 s. washington, washington city, ut 84780": null,
+ "census|97 e. st george, st. george, ut 84770": {
+  "lat": 37.109784906323,
+  "lon": -113.585307310601,
+  "matched": "97 W SAINT GEORGE BLVD, ST GEORGE, UT, 84770"
+ },
  "census|97 w center st, cedar city, ut 84720": {
   "lat": 37.677261721227,
   "lon": -113.063318555145,
@@ -522,6 +539,13 @@
   "matched": "Utah Tech University, 225, University Avenue, St. George, Washington County, Utah, 84771, United States",
   "osm_class": "amenity",
   "osm_type": "university"
+ },
+ "nominatim|30 p.m. at the, hurricane, ut 84737": {
+  "lat": 37.1750272,
+  "lon": -113.289888,
+  "matched": "Hurricane, Washington County, Utah, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
  },
  "nominatim|375 e. red hills, st. george, ut 84770": {
   "lat": 37.1330396,
@@ -596,6 +620,7 @@
   "osm_type": "house"
  },
  "nominatim|965 s washington, washington city, ut 84780": null,
+ "nominatim|965 s. washington, washington city, ut 84780": null,
  "nominatim|america first event center, cedar city, utah": null,
  "nominatim|america first performing arts center (afpac), st. george, utah": null,
  "nominatim|bowman's cowboy kitchen, cedar city, utah": null,
