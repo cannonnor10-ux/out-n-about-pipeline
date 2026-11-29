@@ -102,6 +102,11 @@
   "lon": -113.066821524871,
   "matched": "13 S 300 W, CEDAR CITY, UT, 84720"
  },
+ "census|130 6th ave, page, az 86040": {
+  "lat": 36.914548090544,
+  "lon": -111.459302373392,
+  "matched": "130 6TH AVE, PAGE, AZ, 86040"
+ },
  "census|133 s 400 e, cedar city, ut 84720": {
   "lat": 37.675058493603,
   "lon": -113.054764091014,
@@ -184,6 +189,7 @@
   "matched": "1835 S CONVENTION CENTER DR, ST GEORGE, UT, 84790"
  },
  "census|18630 goblin, green river, ut 84525": null,
+ "census|1950 ancestor way, santa clara, ut 84765": null,
  "census|2025 white, st. george, ut": null,
  "census|2026 in, cedar city, ut 84720": null,
  "census|2026 suu signature, cedar city, ut 84720": null,
@@ -368,6 +374,7 @@
   "lon": -113.583390347228,
   "matched": "50 S MAIN ST, ST GEORGE, UT, 84770"
  },
+ "census|501 n. navajo dr, page, az 86040": null,
  "census|505 hope, hurricane, ut 84737": null,
  "census|526 w 600 north, hurricane, ut 84737": {
   "lat": 37.185244119253,
@@ -379,6 +386,7 @@
  "census|5662 w clubhouse, hurricane, ut 84737": null,
  "census|5662 w. clubhouse, hurricane, ut 84737": null,
  "census|598 voll st, green river, ut": null,
+ "census|6 n. lake, page, az 86040": null,
  "census|600 clubhouse, page, az 86040": {
   "lat": 36.92517584948,
   "lon": -111.467844528592,
@@ -409,6 +417,7 @@
   "lon": -113.596030408999,
   "matched": "649 N 600 W, ST GEORGE, UT, 84770"
  },
+ "census|655 n navajo dr, page, az 86040": null,
  "census|663 w. 900 s, hurricane, ut 84737": null,
  "census|68 east tabernacle, st. george, ut 84770": {
   "lat": 37.108129657466,
@@ -425,6 +434,11 @@
   "lat": 37.678152875916,
   "lon": -113.065113408602,
   "matched": "70 N 200 W, CEDAR CITY, UT, 84720"
+ },
+ "census|71 7th ave, page, az 86040": {
+  "lat": 36.916805476172,
+  "lon": -111.456242411335,
+  "matched": "71 7TH AVE, PAGE, AZ, 86040"
  },
  "census|75 e telegraph st, washington city, ut 84780": {
   "lat": 37.13033452905,
@@ -516,6 +530,13 @@
   "osm_type": "unclassified"
  },
  "nominatim|18630 goblin, green river, ut 84525": null,
+ "nominatim|1950 ancestor way, santa clara, ut 84765": {
+  "lat": 37.142556,
+  "lon": -113.6683787,
+  "matched": "Ancestor Way, Pioneer Crossing, Santa Clara, Washington County, Utah, 84765, United States",
+  "osm_class": "highway",
+  "osm_type": "residential"
+ },
  "nominatim|2025 white, st. george, ut": {
   "lat": 37.0065277,
   "lon": -113.5540818,
@@ -554,6 +575,13 @@
   "osm_class": "highway",
   "osm_type": "primary"
  },
+ "nominatim|501 n. navajo dr, page, az 86040": {
+  "lat": 36.9177897,
+  "lon": -111.4631709,
+  "matched": "Page Hospital, 501, North Navajo Drive, Page, Coconino County, Arizona, 86040, United States",
+  "osm_class": "amenity",
+  "osm_type": "hospital"
+ },
  "nominatim|505 hope, hurricane, ut 84737": {
   "lat": 37.159764,
   "lon": -113.3842959,
@@ -590,6 +618,20 @@
   "osm_type": "resort"
  },
  "nominatim|598 voll st, green river, ut": null,
+ "nominatim|6 n. lake, page, az 86040": {
+  "lat": 36.9193779,
+  "lon": -111.4599187,
+  "matched": "John Wesley Powell Museum, 6, North Lake Powell Boulevard, Page, Coconino County, Arizona, 86040, United States",
+  "osm_class": "tourism",
+  "osm_type": "museum"
+ },
+ "nominatim|655 n navajo dr, page, az 86040": {
+  "lat": 36.9168762,
+  "lon": -111.4648174,
+  "matched": "North Navajo Drive, Page, Coconino County, Arizona, 86040, United States",
+  "osm_class": "highway",
+  "osm_type": "tertiary"
+ },
  "nominatim|663 w. 900 s, hurricane, ut 84737": {
   "lat": 37.1750272,
   "lon": -113.289888,
@@ -981,6 +1023,13 @@
   "lat": 36.9148305,
   "lon": -111.457294,
   "matched": "Page, Coconino County, Arizona, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
+ "nominatim|paragonah, utah": {
+  "lat": 37.8858079,
+  "lon": -112.77522,
+  "matched": "Paragonah, Iron County, Utah, 84760, United States",
   "osm_class": "boundary",
   "osm_type": "administrative"
  },
