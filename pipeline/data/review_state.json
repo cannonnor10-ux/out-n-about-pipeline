@@ -5,6 +5,12 @@
   "status": "pending",
   "title": "Opening Day | Winter 2026/2027"
  },
+ "brian-head-5dc8093cebbb": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "brian-head",
+  "status": "pending",
+  "title": "New Year\u2019s Eve Celebration @ the Last Chair"
+ },
  "brian-head-87b748566bae": {
   "first_seen": "2026-11-22T13:31:30+00:00",
   "source": "brian-head",
@@ -172,6 +178,12 @@
   "source": "cedar-city",
   "status": "pending",
   "title": "Veteran's Day"
+ },
+ "cedar-city-75b2c0a513bd": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "cedar-city",
+  "status": "pending",
+  "title": "City Council Meeting"
  },
  "cedar-city-7739f19c05c8": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -1333,6 +1345,12 @@
   "status": "pending",
   "title": "St. George Opera Presents\u2026Christmas Oratorio: A Living Musical Nativity"
  },
+ "greater-zion-4ecbfdcffcd4": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "greater-zion",
+  "status": "pending",
+  "title": "Live Music on the Patio: After We Die"
+ },
  "greater-zion-4f017b412630": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "greater-zion",
@@ -1573,6 +1591,12 @@
   "status": "pending",
   "title": "Christmas on The Farm 2026"
  },
+ "greater-zion-5bd05bdb1861": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "greater-zion",
+  "status": "pending",
+  "title": "American Landscapes: The Zion National Park Recital with James Palmer and Sam Wu"
+ },
  "greater-zion-5c3918359b45": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "greater-zion",
@@ -1705,6 +1729,12 @@
   "source": "greater-zion",
   "status": "pending",
   "title": "2026 Hurricane Valley Christmas Tree Festival"
+ },
+ "greater-zion-64e49e30cc07": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "greater-zion",
+  "status": "pending",
+  "title": "The Office of Citizen \u2013 Featuring Mark Herr (Author and Constitutional Scholar)"
  },
  "greater-zion-6501197f76e3": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -1988,6 +2018,12 @@
   "status": "pending",
   "title": "The Farm Fall Festival 2026"
  },
+ "greater-zion-7eac29c76375": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "greater-zion",
+  "status": "pending",
+  "title": "Siberian Solstice: Trans-Siberian Orchestra Tribute"
+ },
  "greater-zion-808cffe82e67": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "greater-zion",
@@ -2264,6 +2300,12 @@
   "status": "pending",
   "title": "Hurricane Farmers Market 2026"
  },
+ "greater-zion-901a4088879e": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "greater-zion",
+  "status": "pending",
+  "title": "Sean Gaskell \u2013 African Kora"
+ },
  "greater-zion-9024d6857e1a": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "greater-zion",
@@ -2281,6 +2323,12 @@
   "source": "greater-zion",
   "status": "pending",
   "title": "Fractured Lands, Fractured Narratives"
+ },
+ "greater-zion-90b9cab29817": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "greater-zion",
+  "status": "pending",
+  "title": "Live Music on the Patio: Polaroid Blur"
  },
  "greater-zion-90f8190705a1": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -2734,6 +2782,12 @@
   "status": "pending",
   "title": "Freestyle HipHop"
  },
+ "greater-zion-b2babe10a5d5": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "greater-zion",
+  "status": "pending",
+  "title": "Interfaith Community Sesquicentennial Choir"
+ },
  "greater-zion-b3aa8d3d96e4": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "greater-zion",
@@ -2932,6 +2986,12 @@
   "status": "pending",
   "title": "Landscape Holds Memory"
  },
+ "greater-zion-c0a88ee17f4c": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "greater-zion",
+  "status": "pending",
+  "title": "The Old Spanish Trail"
+ },
  "greater-zion-c0b3b662218d": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "greater-zion",
@@ -2943,6 +3003,12 @@
   "source": "greater-zion",
   "status": "pending",
   "title": "Utah Poet Laureate: Lisa Bickmore"
+ },
+ "greater-zion-c1f39365d425": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "greater-zion",
+  "status": "pending",
+  "title": "Angel\u2019s Landing Orchestra Christmas Concert: \u201cTis the Season\u201d"
  },
  "greater-zion-c1ffdaa80240": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -3189,6 +3255,12 @@
   "source": "greater-zion",
   "status": "pending",
   "title": "45th State of Mind by Ben Steele"
+ },
+ "greater-zion-d70bd1c49e4f": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "greater-zion",
+  "status": "pending",
+  "title": "Interfaith Community Sesquicentennial Choir"
  },
  "greater-zion-d74641a83192": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -3838,6 +3910,12 @@
   "status": "pending",
   "title": "City Council Meeting"
  },
+ "kanab-33e740ec2546": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "kanab",
+  "status": "pending",
+  "title": "Planning Commission Meeting"
+ },
  "kanab-36914f45f718": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "kanab",
@@ -4008,6 +4086,12 @@
   "status": "pending",
   "title": "Southern Nevada Symphony Orchestra - \"With Joyful Tidings\""
  },
+ "mesquite-6cc8d4c497ad": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "mesquite",
+  "status": "pending",
+  "title": "US Dept. of Veterans Affairs - Mobile Medical Unit - 12/17/2026"
+ },
  "mesquite-7287750f5104": {
   "first_seen": "2026-11-29T13:39:24+00:00",
   "source": "mesquite",
@@ -4056,11 +4140,23 @@
   "status": "pending",
   "title": "Holiday Market"
  },
+ "page-chamber-0f41be4e2141": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "Ugly Christmas Sweater Party"
+ },
  "page-chamber-14b2cc8c6305": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "page-chamber",
   "status": "pending",
   "title": "Thanksgiving in the Rainbow Room"
+ },
+ "page-chamber-1801f4b939b8": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "May Chamber Mixer"
  },
  "page-chamber-18cd58ef9a71": {
   "first_seen": "2026-11-29T13:39:24+00:00",
@@ -4074,17 +4170,41 @@
   "status": "pending",
   "title": "Christmas Hot Rod Night"
  },
+ "page-chamber-21892fc1b682": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "Christmas Bazaar"
+ },
  "page-chamber-23da1e840cfd": {
   "first_seen": "2026-11-29T13:39:24+00:00",
   "source": "page-chamber",
   "status": "pending",
   "title": "Handmade for the Holiday"
  },
+ "page-chamber-24bcbcab5c2e": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "June Chamber Mixer"
+ },
  "page-chamber-25d5f1be5e1e": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "page-chamber",
   "status": "pending",
   "title": "Christmas at the Lake"
+ },
+ "page-chamber-340c748df20c": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "Gingerbread House Decorating"
+ },
+ "page-chamber-3f36be2bd471": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "March Chamber Mixer"
  },
  "page-chamber-496271a3742d": {
   "first_seen": "2026-11-29T13:39:24+00:00",
@@ -4097,6 +4217,24 @@
   "source": "page-chamber",
   "status": "pending",
   "title": "Santa's Layover"
+ },
+ "page-chamber-4e4708ffbfaa": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "Witchy Weekend"
+ },
+ "page-chamber-56fc4ea90500": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "April Chamber Mixer"
+ },
+ "page-chamber-a096e610f93a": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "Home Canning Class"
  },
  "page-chamber-ae31b3555fed": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -4122,17 +4260,41 @@
   "status": "pending",
   "title": "Blood Drive"
  },
+ "page-chamber-ccf10c59e6db": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "Santa Meet & Greet"
+ },
  "page-chamber-ceaa82f47eec": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "page-chamber",
   "status": "pending",
   "title": "Thanksgiving at the Lake"
  },
+ "page-chamber-dda0f95b3045": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "February Chamber Mixer"
+ },
  "page-chamber-e153cd52a6dc": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "page-chamber",
   "status": "pending",
   "title": "Christmas in the Rainbow Room"
+ },
+ "page-chamber-e7eba2be0f34": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "Christmas at The Ranch"
+ },
+ "page-chamber-efe1c11aef8c": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "page-chamber",
+  "status": "pending",
+  "title": "Grinch Brunch at the Library"
  },
  "page-chamber-fe6f75571602": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -4650,11 +4812,29 @@
   "status": "pending",
   "title": "2PM-4PM Craft Group"
  },
+ "springdale-05510dda60d7": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
  "springdale-0b6b40fccf72": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "springdale",
   "status": "pending",
   "title": "Catholic Service"
+ },
+ "springdale-0d0d2afc5edd": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
+ "springdale-0dba6264a6d5": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Craft Group"
  },
  "springdale-0f27d13091cb": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -4667,6 +4847,12 @@
   "source": "springdale",
   "status": "pending",
   "title": "6:30PM Stargaze Springdale"
+ },
+ "springdale-13b14f3e2468": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Sound Bath- Bree"
  },
  "springdale-15204d53fbab": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -4692,11 +4878,23 @@
   "status": "pending",
   "title": "5-7 PM Planning Commission Regular Meeting"
  },
+ "springdale-1dcc2e66e955": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Yoga- Bree"
+ },
  "springdale-1ede010169a4": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "springdale",
   "status": "pending",
   "title": "9AM-6PM Butch Cassidy Packet Pickup"
+ },
+ "springdale-2155d9df9126": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
  },
  "springdale-24577ed3f7a1": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -4710,6 +4908,18 @@
   "status": "pending",
   "title": "*4PM-6PM Beginner + Play Pickleball"
  },
+ "springdale-2c7ce0443bab": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Yoga- Bree"
+ },
+ "springdale-2c7dbd691a59": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Yoga- Claire"
+ },
  "springdale-2f0c351f4ee5": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "springdale",
@@ -4721,6 +4931,12 @@
   "source": "springdale",
   "status": "pending",
   "title": "6PM NEW YEAR'S EVE CELEBRATION"
+ },
+ "springdale-346afdcb05ee": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Sound Bath- Bree"
  },
  "springdale-34c7b288875a": {
   "first_seen": "2026-11-15T13:37:17+00:00",
@@ -4734,11 +4950,47 @@
   "status": "pending",
   "title": "Catholic Service"
  },
+ "springdale-3ccb2f594e3a": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
+ "springdale-3f6c15ce0fc7": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
+ "springdale-44e5e1da1e5b": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "High Fitness"
+ },
+ "springdale-454ca7fd72a7": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
  "springdale-458a940a77cd": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "springdale",
   "status": "pending",
   "title": "*4PM-6PM Intermediate Coached Pickleball Play"
+ },
+ "springdale-4816d1046cd5": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
+ "springdale-4a3143e887c9": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
  },
  "springdale-50bd59249e3e": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -4764,6 +5016,18 @@
   "status": "pending",
   "title": "Town Council Meeting"
  },
+ "springdale-599f0ac656c6": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Sound Bath- Bree"
+ },
+ "springdale-5a6208958d98": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Yoga- Claire"
+ },
  "springdale-5b40196bf857": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "springdale",
@@ -4782,6 +5046,18 @@
   "status": "pending",
   "title": "*1PM-3PM Beginner + Play Pickleball"
  },
+ "springdale-61bf2036aa0e": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Craft Group"
+ },
+ "springdale-6357169ccd7d": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Yoga- Claire"
+ },
  "springdale-637d7b2b298d": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "springdale",
@@ -4799,6 +5075,12 @@
   "source": "springdale",
   "status": "pending",
   "title": "Catholic Service"
+ },
+ "springdale-68685833f64f": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Craft Group"
  },
  "springdale-6920ec2cc77f": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -4830,11 +5112,29 @@
   "status": "pending",
   "title": "*4PM-6PM Intermediate Coached Pickleball Play"
  },
+ "springdale-7659d716a11f": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
+ "springdale-78037a3ebc52": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "High Fitness"
+ },
  "springdale-78635fd1ee37": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "springdale",
   "status": "pending",
   "title": "Catholic Service"
+ },
+ "springdale-7940eea3197c": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
  },
  "springdale-796d8f6cf388": {
   "first_seen": "2026-11-15T13:37:17+00:00",
@@ -4860,11 +5160,29 @@
   "status": "pending",
   "title": "4PM-5PM Sound Bath Meditation"
  },
+ "springdale-867ee5be35c0": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
  "springdale-88749eeb415d": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "springdale",
   "status": "pending",
   "title": "3PM-5:30PM Art Workshop- Watercolor Practice 1- Beginners *MUST RSVP*"
+ },
+ "springdale-8a87a5b71050": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
+ "springdale-8d97e5fcf9b0": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Yoga- Claire"
  },
  "springdale-8f28624ac8eb": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -4889,6 +5207,18 @@
   "source": "springdale",
   "status": "pending",
   "title": "10AM Free Exercise Group @ Gazebo"
+ },
+ "springdale-953a7d1fcc65": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
+ "springdale-953b5a054208": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "High Fitness"
  },
  "springdale-99ce95c7a728": {
   "first_seen": "2026-11-15T13:37:17+00:00",
@@ -4932,6 +5262,12 @@
   "status": "pending",
   "title": "10AM-4PM ZArts Arts & Crafts Fair"
  },
+ "springdale-a00b21603d35": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
  "springdale-a108ab360b36": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "springdale",
@@ -4974,6 +5310,18 @@
   "status": "pending",
   "title": "*4PM-6PM Intermediate Coached Pickleball Play"
  },
+ "springdale-b68944fb2ef1": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
+ "springdale-b80b7b78f5f9": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Yoga- Bree"
+ },
  "springdale-b8a9d39de3c5": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "springdale",
@@ -4985,6 +5333,12 @@
   "source": "springdale",
   "status": "pending",
   "title": "Catholic Service"
+ },
+ "springdale-b9fa2a893f6d": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
  },
  "springdale-ba316a0f806a": {
   "first_seen": "2026-11-15T13:37:17+00:00",
@@ -5004,11 +5358,29 @@
   "status": "pending",
   "title": "*4PM-6PM Springdale Pickleball Social"
  },
+ "springdale-bed9e90c924d": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
+ "springdale-c4c5351d36eb": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
  "springdale-c71b5a005072": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "springdale",
   "status": "pending",
   "title": "Catholic Service"
+ },
+ "springdale-c8ed7ba3c9a2": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
  },
  "springdale-c9008bd9560c": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -5016,11 +5388,23 @@
   "status": "pending",
   "title": "3PM Zion Canyon Community Drum Circle @ River Park"
  },
+ "springdale-ce084f47d725": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
  "springdale-d4ba329e89c8": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "springdale",
   "status": "pending",
   "title": "Catholic Service"
+ },
+ "springdale-d5e41287111a": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
  },
  "springdale-d75c5772a47a": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -5052,6 +5436,24 @@
   "status": "pending",
   "title": "*1PM-3PM Beginner + Play Pickleball"
  },
+ "springdale-df9ef7015683": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Craft Group"
+ },
+ "springdale-e4146e05460d": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "High Fitness"
+ },
+ "springdale-e55f777abd43": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
  "springdale-e7a40857b208": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "springdale",
@@ -5076,6 +5478,12 @@
   "status": "pending",
   "title": "*4PM-6PM Beginner + Play Pickleball"
  },
+ "springdale-ec2c71e143d8": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
  "springdale-f0540a5a5989": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "springdale",
@@ -5094,6 +5502,12 @@
   "status": "pending",
   "title": "10AM Free Exercise Group @ Gazebo"
  },
+ "springdale-f30b74fb2891": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Sound Bath- Bree"
+ },
  "springdale-f382e6eae2bd": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "springdale",
@@ -5111,6 +5525,18 @@
   "source": "springdale",
   "status": "pending",
   "title": "10AM-4PM ZArts Arts & Crafts Fair"
+ },
+ "springdale-fb8371ad3214": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Alcoholics Anonymous"
+ },
+ "springdale-fd0083d2b327": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "springdale",
+  "status": "pending",
+  "title": "Sketching Group"
  },
  "st-george-18102077d916": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -5544,6 +5970,18 @@
   "status": "pending",
   "title": "Disney\u2019s Hercules the Musical"
  },
+ "tuacahn-290a78c9eda8": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "tuacahn",
+  "status": "pending",
+  "title": "Million Dollar Quartet Christmas"
+ },
+ "tuacahn-292a6a121c5a": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "tuacahn",
+  "status": "pending",
+  "title": "Million Dollar Quartet Christmas"
+ },
  "tuacahn-2a323620f30c": {
   "first_seen": "2026-11-29T13:39:24+00:00",
   "source": "tuacahn",
@@ -5796,6 +6234,12 @@
   "status": "pending",
   "title": "The Prince of Egypt The Musical"
  },
+ "tuacahn-4c2e5706567b": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "tuacahn",
+  "status": "pending",
+  "title": "The Temptations Farewell Tour"
+ },
  "tuacahn-4c3ebf1afb97": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "tuacahn",
@@ -5891,6 +6335,12 @@
   "source": "tuacahn",
   "status": "pending",
   "title": "Saturday Market"
+ },
+ "tuacahn-5b81ff354953": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "tuacahn",
+  "status": "pending",
+  "title": "ZZ Top"
  },
  "tuacahn-5bea62c08bf8": {
   "first_seen": "2026-11-15T13:37:17+00:00",
@@ -6102,6 +6552,12 @@
   "status": "pending",
   "title": "Million Dollar Quartet Christmas"
  },
+ "tuacahn-7537c321782f": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "tuacahn",
+  "status": "pending",
+  "title": "Million Dollar Quartet Christmas"
+ },
  "tuacahn-768f73bea817": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "tuacahn",
@@ -6198,6 +6654,12 @@
   "status": "pending",
   "title": "Christmas in the Canyon"
  },
+ "tuacahn-85ac9205f117": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "tuacahn",
+  "status": "pending",
+  "title": "Million Dollar Quartet Christmas"
+ },
  "tuacahn-85c4f0ebc089": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "tuacahn",
@@ -6209,6 +6671,12 @@
   "source": "tuacahn",
   "status": "pending",
   "title": "Disney\u2019s Hercules the Musical"
+ },
+ "tuacahn-8721516ceffa": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "tuacahn",
+  "status": "pending",
+  "title": "Million Dollar Quartet Christmas"
  },
  "tuacahn-8954743aa390": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -6306,6 +6774,12 @@
   "status": "pending",
   "title": "The Play That Goes Wrong"
  },
+ "tuacahn-95402b829f7f": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "tuacahn",
+  "status": "pending",
+  "title": "Million Dollar Quartet Christmas"
+ },
  "tuacahn-969c1084d670": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "tuacahn",
@@ -6317,6 +6791,12 @@
   "source": "tuacahn",
   "status": "pending",
   "title": "The Prince of Egypt The Musical"
+ },
+ "tuacahn-976108681b3a": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "tuacahn",
+  "status": "pending",
+  "title": "Million Dollar Quartet Christmas"
  },
  "tuacahn-97bdffebed45": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -6557,6 +7037,12 @@
   "source": "tuacahn",
   "status": "pending",
   "title": "Christmas in the Canyon"
+ },
+ "tuacahn-ba0ce862f4a3": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "tuacahn",
+  "status": "pending",
+  "title": "Million Dollar Quartet Christmas"
  },
  "tuacahn-ba3b8c5f9cd6": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -7608,6 +8094,12 @@
   "status": "pending",
   "title": "St George Opera - Christmas Oratorio - Matinee"
  },
+ "utah-tech-16aeb4bfda6e": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Theatre Production: \"The 25th Annual Putnam County Spelling Bee\""
+ },
  "utah-tech-1828f3125d4b": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "utah-tech",
@@ -7686,11 +8178,29 @@
   "status": "pending",
   "title": "UT Men's Basketball vs. Denver"
  },
+ "utah-tech-29d41851cf05": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Film End of Semester Screening"
+ },
+ "utah-tech-2a15718bc0a6": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Hurricane Tiger Invite"
+ },
  "utah-tech-2a2c40e31564": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "utah-tech",
   "status": "pending",
   "title": "Honor Band Middle School Final Concert"
+ },
+ "utah-tech-2d44b1a950d6": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Hurricane Tiger Invite"
  },
  "utah-tech-2da45b493657": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -7709,6 +8219,24 @@
   "source": "utah-tech",
   "status": "pending",
   "title": "Fractured Lands, Fractured Narratives"
+ },
+ "utah-tech-30f975f5e766": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Theatre Production: \"The 25th Annual Putnam County Spelling Bee\""
+ },
+ "utah-tech-311cf39b30bc": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Theatre Production: \"The 25th Annual Putnam County Spelling Bee\""
+ },
+ "utah-tech-316f58f09ca4": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Red Rock Invitiational"
  },
  "utah-tech-31c5c61a90ae": {
   "first_seen": "2026-11-22T13:31:30+00:00",
@@ -7740,6 +8268,12 @@
   "status": "pending",
   "title": "Fractured Lands, Fractured Narratives"
  },
+ "utah-tech-3553c38a63a5": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
+ },
  "utah-tech-36c59663245a": {
   "first_seen": "2026-11-22T13:31:30+00:00",
   "source": "utah-tech",
@@ -7764,6 +8298,12 @@
   "status": "pending",
   "title": "UT Women's Basketball vs. Cal Poly"
  },
+ "utah-tech-3d86c4af81e8": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Theatre Production: \"The 25th Annual Putnam County Spelling Bee\""
+ },
  "utah-tech-3fc8e50b9eab": {
   "first_seen": "2026-11-22T13:31:30+00:00",
   "source": "utah-tech",
@@ -7776,6 +8316,12 @@
   "status": "pending",
   "title": "Nurse Pinning Ceremony"
  },
+ "utah-tech-4356fb839235": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "UT Tennis vs. Portland State"
+ },
  "utah-tech-453ede1ee4e0": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "utah-tech",
@@ -7787,6 +8333,12 @@
   "source": "utah-tech",
   "status": "pending",
   "title": "Black History Month Art Exhibit"
+ },
+ "utah-tech-487bbc5bcbbf": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
  },
  "utah-tech-49c8ddba9a2a": {
   "first_seen": "2026-11-22T13:31:30+00:00",
@@ -7811,6 +8363,12 @@
   "source": "utah-tech",
   "status": "pending",
   "title": "Southwest Symphony - Sounds of the Season"
+ },
+ "utah-tech-4f72624690c4": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
  },
  "utah-tech-4f9dae47080e": {
   "first_seen": "2026-11-15T13:37:17+00:00",
@@ -7853,6 +8411,12 @@
   "source": "utah-tech",
   "status": "pending",
   "title": "She Leads"
+ },
+ "utah-tech-5817228890a4": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "High School Senior Night Meet"
  },
  "utah-tech-582bfeddf571": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -7938,6 +8502,12 @@
   "status": "pending",
   "title": "UT Women's Basketball vs. San Diego"
  },
+ "utah-tech-67dadfbac350": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Theatre Production: \"The 25th Annual Putnam County Spelling Bee\""
+ },
  "utah-tech-686c2fdf2a4f": {
   "first_seen": "2026-11-22T13:31:30+00:00",
   "source": "utah-tech",
@@ -7961,6 +8531,12 @@
   "source": "utah-tech",
   "status": "pending",
   "title": "Clay Con Art Exhibit"
+ },
+ "utah-tech-6eba645576e9": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show Open House"
  },
  "utah-tech-6f758b17099c": {
   "first_seen": "2026-11-15T13:37:17+00:00",
@@ -8010,6 +8586,18 @@
   "status": "pending",
   "title": "UT Men's Basketball vs. NAU"
  },
+ "utah-tech-7626a78ffcf5": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
+ },
+ "utah-tech-776bb91ae610": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "UT Men's Basketball vs. Montana State"
+ },
  "utah-tech-79a64518cc61": {
   "first_seen": "2026-11-22T13:31:30+00:00",
   "source": "utah-tech",
@@ -8034,6 +8622,12 @@
   "status": "pending",
   "title": "Bands of America 2026"
  },
+ "utah-tech-811d785d7379": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Theatre Production: \"The 25th Annual Putnam County Spelling Bee\""
+ },
  "utah-tech-8287803a2b01": {
   "first_seen": "2026-11-03T19:50:51+00:00",
   "source": "utah-tech",
@@ -8046,6 +8640,12 @@
   "status": "pending",
   "title": "St George Opera - Christmas Oratorio"
  },
+ "utah-tech-855e6f7a2581": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Theatre Production: \"The 25th Annual Putnam County Spelling Bee\""
+ },
  "utah-tech-866cffe6e4e5": {
   "first_seen": "2026-11-22T13:31:30+00:00",
   "source": "utah-tech",
@@ -8057,6 +8657,12 @@
   "source": "utah-tech",
   "status": "pending",
   "title": "Making Spirits Bright with Ann Hampton Callaway and the University Orchestra"
+ },
+ "utah-tech-87ee9de360a9": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
  },
  "utah-tech-88b492e5983a": {
   "first_seen": "2026-11-05T05:08:59+00:00",
@@ -8075,6 +8681,12 @@
   "source": "utah-tech",
   "status": "pending",
   "title": "Johnson Files Improvised Christmas"
+ },
+ "utah-tech-8a1d4822503f": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
  },
  "utah-tech-8aee34ae8b65": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -8292,17 +8904,35 @@
   "status": "pending",
   "title": "Opera Workshop"
  },
+ "utah-tech-c07be29a475c": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
+ },
  "utah-tech-c1ae9dca0701": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "utah-tech",
   "status": "pending",
   "title": "Theatre Production: \"The Last Days of Judas Iscariot\""
  },
+ "utah-tech-c54877fb6fc2": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Utah Tech Softball Winter Showcase Camp"
+ },
  "utah-tech-c56873e1d952": {
   "first_seen": "2026-11-05T05:08:59+00:00",
   "source": "utah-tech",
   "status": "pending",
   "title": "Symphonic Band Concert with special guests Utah National Guard 23rd Army Band"
+ },
+ "utah-tech-c71ab67c4b23": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Theatre Production: \"The 25th Annual Putnam County Spelling Bee\""
  },
  "utah-tech-c8e58f4af723": {
   "first_seen": "2026-11-29T13:39:24+00:00",
@@ -8322,11 +8952,23 @@
   "status": "pending",
   "title": "UT Baseball January Prospect Camp"
  },
+ "utah-tech-cc382d2322d7": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
+ },
  "utah-tech-cec1b61bc0b5": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "utah-tech",
   "status": "pending",
   "title": "Choral Concert"
+ },
+ "utah-tech-cfab43b33006": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
  },
  "utah-tech-d0e0361c23e3": {
   "first_seen": "2026-11-15T13:37:17+00:00",
@@ -8448,17 +9090,47 @@
   "status": "pending",
   "title": "Trailblazer Invite"
  },
+ "utah-tech-e7b321b2367c": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Red Rock Invitiational"
+ },
  "utah-tech-e9c091e3badf": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "utah-tech",
   "status": "pending",
   "title": "Micro Music"
  },
+ "utah-tech-eccd080c3d97": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
+ },
+ "utah-tech-ee80373ba285": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
+ },
+ "utah-tech-ee9b5a3dda65": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Nursing Pinning Ceremony"
+ },
  "utah-tech-eec6ce233262": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "utah-tech",
   "status": "pending",
   "title": "Honor Band"
+ },
+ "utah-tech-ef01e3fba224": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "utah-tech",
+  "status": "pending",
+  "title": "Alaina Pierce MFA Show"
  },
  "utah-tech-f07a75092442": {
   "first_seen": "2026-11-03T19:50:51+00:00",
@@ -8562,6 +9234,12 @@
   "status": "pending",
   "title": "Planning Commission Regular Meeting"
  },
+ "virgin-78904319d99f": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "virgin",
+  "status": "pending",
+  "title": "Planning Commission Regular Meeting"
+ },
  "virgin-8abe724be225": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "virgin",
@@ -8591,6 +9269,12 @@
   "source": "virgin",
   "status": "pending",
   "title": "Christmas Tree Lighting Ceremony & Potluck Dinner"
+ },
+ "visit-cedar-city-030bdf95a4e7": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Red Rock Singers: Holiday Concert"
  },
  "visit-cedar-city-042c4420e360": {
   "first_seen": "2026-11-22T13:31:30+00:00",
@@ -8688,6 +9372,12 @@
   "status": "pending",
   "title": "FH: Children's Story Time"
  },
+ "visit-cedar-city-1250bae389a4": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "P & BH Chamber Night: Winter Wonderland"
+ },
  "visit-cedar-city-131c08238738": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "visit-cedar-city",
@@ -8699,6 +9389,12 @@
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "BH Town Holiday Lighting Ceremony"
+ },
+ "visit-cedar-city-14dd5503e0d8": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Bowman's Wednesdays Family Movie Night"
  },
  "visit-cedar-city-155e7cc130b9": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -8814,11 +9510,23 @@
   "status": "pending",
   "title": "SUMA: Create Playdate"
  },
+ "visit-cedar-city-2e8b8360aebc": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Festival City Christmas Market"
+ },
  "visit-cedar-city-30f8651f6a44": {
   "first_seen": "2026-11-29T13:39:24+00:00",
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "Sunday Brunch"
+ },
+ "visit-cedar-city-31f4e2ef608c": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Christmas in Kanarraville"
  },
  "visit-cedar-city-33335e69ea10": {
   "first_seen": "2026-11-29T13:39:24+00:00",
@@ -8837,6 +9545,12 @@
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "Pink Christmas"
+ },
+ "visit-cedar-city-385b34367600": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Hanukkah Menorah Celebration"
  },
  "visit-cedar-city-391883218984": {
   "first_seen": "2026-11-15T13:37:17+00:00",
@@ -8873,6 +9587,12 @@
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "SUU Women's Basketball vs. Eastern Washington Eagles"
+ },
+ "visit-cedar-city-4065406092e7": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Breakfast with Santa"
  },
  "visit-cedar-city-40a063d74aef": {
   "first_seen": "2026-11-15T13:37:17+00:00",
@@ -8940,6 +9660,12 @@
   "status": "pending",
   "title": "Big Iron Country Swing Dance"
  },
+ "visit-cedar-city-4ddf8c981f2d": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Off the Cuff - Weekly Show"
+ },
  "visit-cedar-city-4f4a6c01c14b": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "visit-cedar-city",
@@ -8951,6 +9677,24 @@
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "Bowman's Wednesdays Family Movie Night"
+ },
+ "visit-cedar-city-53b7d5eebb4f": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Santa Claus is Coming to Town"
+ },
+ "visit-cedar-city-54931e7934b2": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Santa at the Valor"
+ },
+ "visit-cedar-city-5549bc495d1a": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Big Iron Country Swing Dance"
  },
  "visit-cedar-city-5722b2163113": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -8976,11 +9720,23 @@
   "status": "pending",
   "title": "Volont\u00e9: 2026 Senior BFA Exhibition"
  },
+ "visit-cedar-city-5c24b3943b12": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Christmas Light Ride"
+ },
  "visit-cedar-city-5c2915084e16": {
   "first_seen": "2026-11-29T13:39:24+00:00",
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "Volont\u00e9: 2026 Senior BFA Exhibition"
+ },
+ "visit-cedar-city-5f0ed6119f41": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Santa Claus is Coming to Town"
  },
  "visit-cedar-city-6065942ad7d4": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -9108,6 +9864,12 @@
   "status": "pending",
   "title": "Wonder Wednesday - SUU S.T.E.M. Center"
  },
+ "visit-cedar-city-80b204197276": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Wonder Wednesday - Natural History"
+ },
  "visit-cedar-city-8135b4bb7c62": {
   "first_seen": "2026-11-22T13:31:30+00:00",
   "source": "visit-cedar-city",
@@ -9122,6 +9884,12 @@
  },
  "visit-cedar-city-82f66deafd52": {
   "first_seen": "2026-11-04T16:53:17+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "SUMA Tooveep Exhibition"
+ },
+ "visit-cedar-city-89bd5681e867": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "SUMA Tooveep Exhibition"
@@ -9155,6 +9923,12 @@
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "CCMA: Thunder Egg Consort"
+ },
+ "visit-cedar-city-943bab1139ee": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "FH: Children's Story Time"
  },
  "visit-cedar-city-98e66521ec81": {
   "first_seen": "2026-11-15T13:37:17+00:00",
@@ -9192,6 +9966,12 @@
   "status": "pending",
   "title": "Wonder Wednesday - Frontier Homestead"
  },
+ "visit-cedar-city-a0231d7ec32c": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Sunday Brunch"
+ },
  "visit-cedar-city-a10043e7e945": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "visit-cedar-city",
@@ -9209,6 +9989,12 @@
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "CCCMT: Wizard Christmas Festival"
+ },
+ "visit-cedar-city-a2c6eaaf9957": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Winter Solstice Celebration"
  },
  "visit-cedar-city-a2f84131b4c8": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -9246,11 +10032,29 @@
   "status": "pending",
   "title": "IMPAC: Annie"
  },
+ "visit-cedar-city-ac313b78c144": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Santa & The Grinch at D&P Performance"
+ },
  "visit-cedar-city-ac5660c402de": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "Home on the Range: Open Mic Night"
+ },
+ "visit-cedar-city-ae42c6341bca": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "A Christmas Carol"
+ },
+ "visit-cedar-city-ae49ffb07d9e": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "IMPAC: Annie"
  },
  "visit-cedar-city-af72541d17b8": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -9275,6 +10079,12 @@
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "CVCT: Anastasia The Musical"
+ },
+ "visit-cedar-city-b2de021c117f": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "SUU Faculty Dance Concert"
  },
  "visit-cedar-city-b3b94a8030d2": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -9324,6 +10134,12 @@
   "status": "pending",
   "title": "In Jubilo Women's Chorale Christmas Concert"
  },
+ "visit-cedar-city-bbdcf56c26d0": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "IMPAC: Annie"
+ },
  "visit-cedar-city-bf9f9720bae3": {
   "first_seen": "2026-11-22T13:31:30+00:00",
   "source": "visit-cedar-city",
@@ -9342,11 +10158,23 @@
   "status": "pending",
   "title": "Parowan Gap - Swallowing the Summer Sun Observation"
  },
+ "visit-cedar-city-c1f3098abfce": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "A Christmas Carol"
+ },
  "visit-cedar-city-c2317a7457a6": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "Holiday Tree Jubilee"
+ },
+ "visit-cedar-city-c3217b2fe304": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Festival City Farmers Market"
  },
  "visit-cedar-city-c350453d456c": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -9414,6 +10242,12 @@
   "status": "pending",
   "title": "SUMA: Create Playdate"
  },
+ "visit-cedar-city-d1fb8d6c8342": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Santa Claus is Coming to Town"
+ },
  "visit-cedar-city-d21006f87168": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "visit-cedar-city",
@@ -9438,6 +10272,18 @@
   "status": "pending",
   "title": "Holiday Tree Jubilee"
  },
+ "visit-cedar-city-d6ca84737da8": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Christmas on the Range"
+ },
+ "visit-cedar-city-d77dc9988785": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "OTC: Jazz Alliance JazzCast"
+ },
  "visit-cedar-city-d9cbebed318b": {
   "first_seen": "2026-11-22T13:31:30+00:00",
   "source": "visit-cedar-city",
@@ -9449,6 +10295,12 @@
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "SUU Men's Basketball vs. Weber State Wildcats"
+ },
+ "visit-cedar-city-dd1cb36a7cdf": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "SUU Faculty Dance Concert"
  },
  "visit-cedar-city-ddd3de80e8dd": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -9480,6 +10332,18 @@
   "status": "pending",
   "title": "CCMA: Night of Double Duets"
  },
+ "visit-cedar-city-e0ca895ff357": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Parkrun"
+ },
+ "visit-cedar-city-e2ca6f86caf8": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Pictures with Santa - Prime Powersports"
+ },
  "visit-cedar-city-e62b07549474": {
   "first_seen": "2026-11-05T09:14:13+00:00",
   "source": "visit-cedar-city",
@@ -9492,11 +10356,23 @@
   "status": "pending",
   "title": "Home on the Range: Open Mic Night"
  },
+ "visit-cedar-city-e8803ff0eef3": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Wonder Wednesday (artsFUSION at SUMA)"
+ },
  "visit-cedar-city-e8b98caee586": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "Wonder Wednesday - Cedar City Library"
+ },
+ "visit-cedar-city-e8f20fcadfe7": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "SUMA: First Friday"
  },
  "visit-cedar-city-ebf9dce5bcd2": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -9515,6 +10391,12 @@
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "Special Olympics Polar Plunge"
+ },
+ "visit-cedar-city-eed259aa3f4e": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Volont\u00e9: 2026 Senior BFA Exhibition"
  },
  "visit-cedar-city-ef746afbe817": {
   "first_seen": "2026-11-22T13:31:30+00:00",
@@ -9570,11 +10452,29 @@
   "status": "pending",
   "title": "Live Music at Willow Glen Resort"
  },
+ "visit-cedar-city-f8f05d1de860": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Live Music at Willow Glen Resort"
+ },
  "visit-cedar-city-fc042764bae4": {
   "first_seen": "2026-11-22T13:31:30+00:00",
   "source": "visit-cedar-city",
   "status": "pending",
   "title": "SUMA Tooveep Exhibition"
+ },
+ "visit-cedar-city-fc60fcd4efc8": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Santa & Mrs Claus"
+ },
+ "visit-cedar-city-fca737b3fe80": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Festival City Farmers Market"
  },
  "visit-cedar-city-fcb1a218afd6": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -9672,6 +10572,12 @@
   "status": "pending",
   "title": "City Council Workshop Meeting"
  },
+ "washington-city-0d6fadb10c0b": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "Planning Commission & Land Use Authority Meetings"
+ },
  "washington-city-1099c274ac40": {
   "first_seen": "2026-11-04T16:53:17+00:00",
   "source": "washington-city",
@@ -9726,6 +10632,12 @@
   "status": "pending",
   "title": "City Council Regular Meeting"
  },
+ "washington-city-2144f742c9ba": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "City Council Workshop Meeting"
+ },
  "washington-city-21748268ccb5": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "washington-city",
@@ -9767,6 +10679,12 @@
   "source": "washington-city",
   "status": "pending",
   "title": "Utah Food Bank Mobile Food Pantry"
+ },
+ "washington-city-2b32713c4eb9": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "City Council Regular Meeting"
  },
  "washington-city-2beebd975ef9": {
   "first_seen": "2026-11-05T05:08:59+00:00",
@@ -9845,6 +10763,12 @@
   "source": "washington-city",
   "status": "pending",
   "title": "Historical Society - Regular Meeting"
+ },
+ "washington-city-3ec327f684e8": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "Utah Food Bank Mobile Food Pantry"
  },
  "washington-city-3ff6003d289a": {
   "first_seen": "2026-11-05T05:08:59+00:00",
@@ -9948,6 +10872,12 @@
   "status": "pending",
   "title": "Power Board Meeting"
  },
+ "washington-city-5f68f1ac95ca": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "Power Board Meeting"
+ },
  "washington-city-600d8c9888db": {
   "first_seen": "2026-11-03T22:53:16+00:00",
   "source": "washington-city",
@@ -10025,6 +10955,12 @@
   "source": "washington-city",
   "status": "pending",
   "title": "Power Board Meeting"
+ },
+ "washington-city-752c34dc7715": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "City Council Workshop Meeting"
  },
  "washington-city-75bff9eac01b": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -10272,6 +11208,12 @@
   "status": "pending",
   "title": "Historical Society - Regular Meeting"
  },
+ "washington-city-ae9fe6fa1df6": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "City Council Special Meeting"
+ },
  "washington-city-afca30fb0f91": {
   "first_seen": "2026-11-04T16:53:17+00:00",
   "source": "washington-city",
@@ -10374,6 +11316,12 @@
   "status": "pending",
   "title": "Utah Food Bank Mobile Food Pantry"
  },
+ "washington-city-d33ea07fe52f": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "City Council Regular Meeting"
+ },
  "washington-city-d4573cccae32": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "washington-city",
@@ -10452,6 +11400,24 @@
   "status": "pending",
   "title": "Lions Club Meeting"
  },
+ "washington-city-e9c1268bee22": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "Historical Society - Regular Meeting"
+ },
+ "washington-city-f05fb5a0af95": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "Lions Club Meeting"
+ },
+ "washington-city-f4e293a94102": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "Lions Club Meeting"
+ },
  "washington-city-f7096b6c0f8f": {
   "first_seen": "2026-11-03T22:53:16+00:00",
   "source": "washington-city",
@@ -10463,6 +11429,12 @@
   "source": "washington-city",
   "status": "pending",
   "title": "City Council Workshop Meeting"
+ },
+ "washington-city-f8ccc4b2e3ac": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "washington-city",
+  "status": "pending",
+  "title": "Planning Commission & Land Use Authority Meetings"
  },
  "washington-city-f91c18b2c504": {
   "first_seen": "2026-11-03T22:53:16+00:00",
@@ -10517,6 +11489,12 @@
   "source": "washington-city",
   "status": "pending",
   "title": "City Council Regular Meeting"
+ },
+ "wc-library-00df878fc194": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Story Time"
  },
  "wc-library-0190fa7c3066": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -10614,6 +11592,12 @@
   "status": "pending",
   "title": "Science Club"
  },
+ "wc-library-0f516c481b2a": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Story Time"
+ },
  "wc-library-103bb5a510ff": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "wc-library",
@@ -10643,6 +11627,12 @@
   "source": "wc-library",
   "status": "pending",
   "title": "Dungeons & Dragons with Koda"
+ },
+ "wc-library-12bf83f3f4b0": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Art/Science Club"
  },
  "wc-library-1339202d999c": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -10674,11 +11664,23 @@
   "status": "pending",
   "title": "Tai Chi for Adults"
  },
+ "wc-library-1abf0cbc8a1e": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Coding Club"
+ },
  "wc-library-1c2a59991c9d": {
   "first_seen": "2026-11-29T13:39:24+00:00",
   "source": "wc-library",
   "status": "pending",
   "title": "Story Time"
+ },
+ "wc-library-1e9c84b87879": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Teens After School"
  },
  "wc-library-1f0f8c3e77d5": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -10794,6 +11796,12 @@
   "status": "pending",
   "title": "Story Time"
  },
+ "wc-library-2fcf2f14d680": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Story Time"
+ },
  "wc-library-30d24fd2046f": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "wc-library",
@@ -10848,6 +11856,12 @@
   "status": "pending",
   "title": "Art/Science Club"
  },
+ "wc-library-39694ec908c1": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Story Time"
+ },
  "wc-library-3ae25620dfad": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "wc-library",
@@ -10872,6 +11886,12 @@
   "status": "pending",
   "title": "Story Time"
  },
+ "wc-library-3ea1855ba847": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Junior Dungeons & Dragons Club"
+ },
  "wc-library-40a6167103f3": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "wc-library",
@@ -10883,6 +11903,12 @@
   "source": "wc-library",
   "status": "pending",
   "title": "Chess Club"
+ },
+ "wc-library-418d83ad6a7b": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Adult Program"
  },
  "wc-library-434500b53cd1": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -10985,6 +12011,12 @@
   "source": "wc-library",
   "status": "pending",
   "title": "Home Schooling"
+ },
+ "wc-library-4cea2eea8c34": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Coding Club"
  },
  "wc-library-4cff4343cdbf": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -11202,6 +12234,12 @@
   "status": "pending",
   "title": "Story Time"
  },
+ "wc-library-743828828fa4": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Tai Chi for Adults"
+ },
  "wc-library-7503ccfb4f16": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "wc-library",
@@ -11219,6 +12257,12 @@
   "source": "wc-library",
   "status": "pending",
   "title": "Teen Program"
+ },
+ "wc-library-7b3f974d1bf4": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "D & D Club"
  },
  "wc-library-7ebfa078ff4c": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -11255,6 +12299,12 @@
   "source": "wc-library",
   "status": "pending",
   "title": "Chess Club"
+ },
+ "wc-library-85f15bf753d7": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Teen Screen Club"
  },
  "wc-library-86b7a0b3d2cd": {
   "first_seen": "2026-11-29T13:39:24+00:00",
@@ -11502,6 +12552,12 @@
   "status": "pending",
   "title": "Teens After School"
  },
+ "wc-library-b21ac286ce92": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "D & D Club"
+ },
  "wc-library-b445da9ad61c": {
   "first_seen": "2026-11-15T13:37:17+00:00",
   "source": "wc-library",
@@ -11537,6 +12593,12 @@
   "source": "wc-library",
   "status": "pending",
   "title": "Curious Minds Book Club"
+ },
+ "wc-library-bafe29dbd410": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Story Time"
  },
  "wc-library-bc3719391715": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -11718,6 +12780,12 @@
   "status": "pending",
   "title": "Arts and Crafts Club"
  },
+ "wc-library-dc16d4a07b65": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Tech Tuesday"
+ },
  "wc-library-dca7dcf797e3": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "wc-library",
@@ -11732,6 +12800,12 @@
  },
  "wc-library-df188d8b94bf": {
   "first_seen": "2026-11-03T21:52:36+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Story Time"
+ },
+ "wc-library-df8e00d5ef88": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
   "source": "wc-library",
   "status": "pending",
   "title": "Story Time"
@@ -11801,6 +12875,12 @@
   "source": "wc-library",
   "status": "pending",
   "title": "Lego Club"
+ },
+ "wc-library-ecd9be1cb4df": {
+  "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Teen Program"
  },
  "wc-library-ee5cf383ab9a": {
   "first_seen": "2026-11-03T21:52:36+00:00",

@@ -236,6 +236,11 @@
   "lon": -113.568420779422,
   "matched": "255 S 700 E, ST GEORGE, UT, 84770"
  },
+ "census|259 west 200 north, st. george, ut 84771": {
+  "lat": 37.111564580781,
+  "lon": -113.588790207153,
+  "matched": "259 W 200 N, ST GEORGE, UT, 84770"
+ },
  "census|26 n 100 e, kanab, ut 84741": {
   "lat": 37.048362199142,
   "lon": -112.526328549893,
@@ -354,6 +359,11 @@
   "lon": -113.016214245707,
   "matched": "4326 2100 E, CEDAR CITY, UT, 84721"
  },
+ "census|445 haul rd, page, az 86040": {
+  "lat": 36.902142134313,
+  "lon": -111.458822389956,
+  "matched": "445 HAUL RD, PAGE, AZ, 86040"
+ },
  "census|47 east 200 north, st. george, ut 84770": {
   "lat": 37.111634079156,
   "lon": -113.581869115748,
@@ -364,6 +374,8 @@
   "lon": -113.594134931307,
   "matched": "475 S DONLEE DR, ST GEORGE, UT, 84770"
  },
+ "census|479 s lake, page, az 86040": null,
+ "census|479 s. lake, page, az 86040": null,
  "census|50 north main, washington city, ut 84780": {
   "lat": 37.132161858261,
   "lon": -113.509795670947,
@@ -397,6 +409,11 @@
   "lon": -113.289920559751,
   "matched": "63 S 100 W, HURRICANE, UT, 84737"
  },
+ "census|635 elm street, page, az 86040": {
+  "lat": 36.916139841188,
+  "lon": -111.459438928107,
+  "matched": "635 ELM ST, PAGE, AZ, 86040"
+ },
  "census|635 n main, cedar city, ut 84720": {
   "lat": 37.665633959692,
   "lon": -113.064380705724,
@@ -407,6 +424,7 @@
   "lon": -113.061900799769,
   "matched": "635 N MAIN ST, CEDAR CITY, UT, 84721"
  },
+ "census|643 haul rd, page, az 86040": null,
  "census|646 w 600 n, hurricane, ut 84737": {
   "lat": 37.18525276099,
   "lon": -113.302229422786,
@@ -455,6 +473,11 @@
   "lon": -113.511091418632,
   "matched": "75 W TELEGRAPH ST, WASHINGTON, UT, 84780"
  },
+ "census|819 n. navajo dr, page, az 86040": {
+  "lat": 36.91659055834,
+  "lon": -111.452891529443,
+  "matched": "819 S NAVAJO DR, PAGE, AZ, 86040"
+ },
  "census|820 akoya pearl st., st. george, ut 84790": null,
  "census|820 valley view, mesquite, nv 89027": {
   "lat": 36.814015787687,
@@ -487,6 +510,11 @@
  },
  "census|965 s washington, washington city, ut 84780": null,
  "census|965 s. washington, washington city, ut 84780": null,
+ "census|97 e. saint george, st. george, ut 84770": {
+  "lat": 37.109784906323,
+  "lon": -113.585307310601,
+  "matched": "97 W SAINT GEORGE BLVD, ST GEORGE, UT, 84770"
+ },
  "census|97 e. st george, st. george, ut 84770": {
   "lat": 37.109784906323,
   "lon": -113.585307310601,
@@ -575,6 +603,20 @@
   "osm_class": "highway",
   "osm_type": "primary"
  },
+ "nominatim|479 s lake, page, az 86040": {
+  "lat": 36.9085266,
+  "lon": -111.4628498,
+  "matched": "Page Public Library, 479, South Lake Powell Boulevard, Page, Coconino County, Arizona, 86040, United States",
+  "osm_class": "amenity",
+  "osm_type": "library"
+ },
+ "nominatim|479 s. lake, page, az 86040": {
+  "lat": 36.9085266,
+  "lon": -111.4628498,
+  "matched": "Page Public Library, 479, South Lake Powell Boulevard, Page, Coconino County, Arizona, 86040, United States",
+  "osm_class": "amenity",
+  "osm_type": "library"
+ },
  "nominatim|501 n. navajo dr, page, az 86040": {
   "lat": 36.9177897,
   "lon": -111.4631709,
@@ -624,6 +666,13 @@
   "matched": "John Wesley Powell Museum, 6, North Lake Powell Boulevard, Page, Coconino County, Arizona, 86040, United States",
   "osm_class": "tourism",
   "osm_type": "museum"
+ },
+ "nominatim|643 haul rd, page, az 86040": {
+  "lat": 36.9040217,
+  "lon": -111.4814401,
+  "matched": "643, Haul Road, Page, Coconino County, Arizona, 86040, United States",
+  "osm_class": "place",
+  "osm_type": "house"
  },
  "nominatim|655 n navajo dr, page, az 86040": {
   "lat": 36.9168762,

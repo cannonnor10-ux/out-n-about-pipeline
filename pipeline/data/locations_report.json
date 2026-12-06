@@ -1,19 +1,24 @@
 {
  "counts": {
-  "address": 265,
-  "exact": 798,
-  "town_only": 80
+  "address": 261,
+  "exact": 750,
+  "town_only": 125
  },
- "total": 1143,
+ "total": 1136,
  "geocoder_calls": {
-  "census": 6,
-  "nominatim": 5
+  "census": 8,
+  "nominatim": 3
  },
  "top_town_only_venues": [
   {
    "venue": "North Commons (NCB)",
    "town": "St. George",
-   "events": 23
+   "events": 36
+  },
+  {
+   "venue": "Springdale UT 84767",
+   "town": "Springdale",
+   "events": 27
   },
   {
    "venue": "(no venue)",
@@ -23,7 +28,7 @@
   {
    "venue": "Thunder Junction All Abilities Park at Tonaquint Park",
    "town": "St. George",
-   "events": 9
+   "events": 7
   },
   {
    "venue": "Kanab City Library has been changed to the second Wednesday of each month at 5:00 in the Special Collection room at the library beginning May 2024.",
@@ -31,19 +36,19 @@
    "events": 6
   },
   {
-   "venue": "Sullivan Virgin River Soccer Park",
+   "venue": "(no venue)",
+   "town": "Page",
+   "events": 6
+  },
+  {
+   "venue": "Old School",
    "town": "Washington City",
    "events": 3
   },
   {
-   "venue": "Hurricane UT 84737",
-   "town": "Hurricane",
-   "events": 2
-  },
-  {
-   "venue": "(no venue)",
+   "venue": "Washington Conference Room (B) (Washington City Library)",
    "town": "Washington City",
-   "events": 2
+   "events": 3
   },
   {
    "venue": "America First Performing Arts Center (AFPAC)",
@@ -56,7 +61,7 @@
    "events": 2
   },
   {
-   "venue": "Old School",
+   "venue": "Sullivan Virgin River Soccer Park",
    "town": "Washington City",
    "events": 2
   },
@@ -71,18 +76,8 @@
    "events": 2
   },
   {
-   "venue": "Springdale UT 84767",
-   "town": "Springdale",
-   "events": 1
-  },
-  {
-   "venue": "Mesquite Blvd between Arrowhead & Willow",
-   "town": "Mesquite",
-   "events": 1
-  },
-  {
    "venue": "(no venue)",
-   "town": "Page",
+   "town": "Washington City",
    "events": 1
   },
   {
@@ -116,6 +111,11 @@
    "events": 1
   },
   {
+   "venue": "(no venue)",
+   "town": "Brian Head",
+   "events": 1
+  },
+  {
    "venue": "City Hall will be closed on January 1",
    "town": "Cedar City",
    "events": 1
@@ -126,7 +126,12 @@
    "events": 1
   },
   {
-   "venue": "Encampment Mall North (EMNO)",
+   "venue": "Cooper (Brooks) Field (COOPER)",
+   "town": "St. George",
+   "events": 1
+  },
+  {
+   "venue": "Tennis Courts (TENNIS)",
    "town": "St. George",
    "events": 1
   }
