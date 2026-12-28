@@ -224,25 +224,31 @@ def main():
         pg.click('.seg [data-mode="events"]'); pg.wait_for_timeout(1500)
         shot(pg, "12-map-events")
         ok("event pins = events with coords", pg.locator("#mcount").inner_text().startswith(f"{rep['events_with_coords']} of"), pg.locator("#mcount").inner_text())
-        # Shared-location bottom sheet (Tuacahn Outdoor Amphitheatre stack) at phone width
+        # Shared-location bottom sheet (Tuacahn Outdoor Amphitheatre stack) at phone width.
+        # A dense cluster can span several nearby venues, so the first tap may zoom in
+        # instead of opening the sheet. Keep tapping the resulting cluster or pin until
+        # the venue sheet opens; the checks below still require that sheet's contents.
         pg.evaluate("ONAMAP.map.setView([37.18784, -113.65702], 15)"); pg.wait_for_timeout(1800)
-        opened = pg.evaluate("""() => {
-          const markers = [...document.querySelectorAll('.leaflet-marker-icon')];
-          // Prefer the densest cluster near Tuacahn (count badge text).
-          const clu = markers
-            .filter(e => e.querySelector('.mclu'))
-            .map(e => ({ e, n: parseInt(e.textContent, 10) || 0, r: e.getBoundingClientRect() }))
-            .filter(x => x.r.width > 0)
-            .sort((a, b) => b.n - a.n)[0];
-          if (clu && clu.n >= 2) { clu.e.click(); return 'click:' + clu.n; }
-          const pin = markers.find(e => e.querySelector('.mpin'));
-          if (pin) { pin.click(); return 'click-pin'; }
-          const D = JSON.parse(document.getElementById('ona-data').textContent);
-          const at = D.events.filter(e => Math.abs(e.lat-37.18784)<1e-4 && Math.abs(e.lon+113.65702)<1e-4);
-          if (at.length > 1 && window.ONAMAP && ONAMAP.openLocSheet) { ONAMAP.openLocSheet(at); return 'api'; }
-          return '';
-        }""")
-        pg.wait_for_timeout(900)
+        opened = ""
+        for _tap in range(4):
+            opened = pg.evaluate("""() => {
+              const markers = [...document.querySelectorAll('.leaflet-marker-icon')];
+              // Prefer the densest cluster near Tuacahn (count badge text).
+              const clu = markers
+                .filter(e => e.querySelector('.mclu'))
+                .map(e => ({ e, n: parseInt(e.textContent, 10) || 0, r: e.getBoundingClientRect() }))
+                .filter(x => x.r.width > 0)
+                .sort((a, b) => b.n - a.n)[0];
+              if (clu && clu.n >= 2) { clu.e.click(); return 'click:' + clu.n; }
+              const pin = markers.find(e => e.querySelector('.mpin'));
+              if (pin) { pin.click(); return 'click-pin'; }
+              return '';
+            }""")
+            pg.wait_for_timeout(900)
+            if pg.locator("#locsheet.show").count() == 1:
+                break
+            # Cluster tap zoomed in; wait for the new markers before the next tap.
+            pg.wait_for_timeout(1200)
         ok("location sheet opens for Tuacahn stack", pg.locator("#locsheet.show").count() == 1, opened)
         venue = pg.locator("#locvenue").inner_text() if pg.locator("#locvenue").count() else ""
         ok("location sheet shows venue name", bool(venue.strip()) and ("Amphitheatre" in venue or "Tuacahn" in venue or "amphitheatre" in venue.lower()), venue)
