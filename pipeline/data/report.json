@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-28T21:23:35+00:00",
- "run_seconds": 937.2,
+ "generated_at": "2026-12-28T23:42:43+00:00",
+ "run_seconds": 962.6,
  "totals": {
-  "raw_normalized": 999,
-  "after_filters": 979,
-  "after_dedupe": 905,
-  "duplicates_merged": 106,
+  "raw_normalized": 1061,
+  "after_filters": 967,
+  "after_dedupe": 1195,
+  "duplicates_merged": 20,
   "dropped": {
-   "past": 19,
-   "outside_area": 0,
-   "no_location": 1
+   "past": 21,
+   "outside_area": 70,
+   "no_location": 3
   },
-  "visible_by_default": 719,
+  "visible_by_default": 1009,
   "civic_hidden": 186,
-  "new_pending_this_run": 259,
+  "new_pending_this_run": 290,
   "review_status": {
-   "pending": 905
+   "pending": 1195
   },
   "approved_public": 0
  },
@@ -24,37 +24,37 @@
    "label": "Greater Zion (events.greaterzion.com)",
    "endpoint": "https://events.greaterzion.com/wp-json/tribe/events/v1/events",
    "method": "json",
-   "raw_items": 150,
-   "normalized": 150,
+   "raw_items": 298,
+   "normalized": 298,
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 3.0,
+   "seconds": 51.0,
    "status": "ok",
-   "after_filters": 150,
-   "after_dedupe": 48,
+   "after_filters": 297,
+   "after_dedupe": 281,
    "civic_hidden": 0
   },
   "tuacahn": {
    "label": "Tuacahn Center for the Arts",
-   "endpoint": "https://www.tuacahn.org/wp-json/tribe/events/v1/events",
-   "method": "json",
-   "raw_items": 248,
-   "normalized": 248,
-   "problems": 0,
-   "problem_samples": [],
-   "announcements": 0,
-   "seconds": 14.6,
-   "status": "ok",
-   "after_filters": 248,
-   "after_dedupe": 248,
-   "civic_hidden": 0
+   "status": "failed",
+   "error": "robots.txt disallows https://www.tuacahn.org/events/?ical=1",
+   "carried_over": 248
   },
   "utah-state-parks": {
    "label": "Utah State Parks (statewide, filtered)",
-   "status": "failed",
-   "error": "403 Client Error: Forbidden for url: https://stateparks.utah.gov/events/?ical=1",
-   "carried_over": 32
+   "endpoint": "https://stateparks.utah.gov/wp-json/tribe/events/v1/events",
+   "method": "json",
+   "raw_items": 160,
+   "normalized": 160,
+   "problems": 0,
+   "problem_samples": [],
+   "announcements": 0,
+   "seconds": 40.5,
+   "status": "ok",
+   "after_filters": 87,
+   "after_dedupe": 87,
+   "civic_hidden": 0
   },
   "cedar-city": {
    "label": "Cedar City (CivicPlus iCal, RSS fallback)",
@@ -65,7 +65,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 160.5,
+   "seconds": 160.4,
    "status": "ok",
    "after_filters": 32,
    "after_dedupe": 32,
@@ -80,7 +80,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 80.8,
+   "seconds": 80.3,
    "status": "ok",
    "after_filters": 31,
    "after_dedupe": 31,
@@ -95,7 +95,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 10.8,
+   "seconds": 10.5,
    "status": "ok",
    "after_filters": 18,
    "after_dedupe": 18,
@@ -110,7 +110,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 51.3,
+   "seconds": 51.1,
    "status": "ok",
    "after_filters": 46,
    "after_dedupe": 46,
@@ -125,7 +125,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 1.7,
+   "seconds": 1.3,
    "status": "ok",
    "after_filters": 107,
    "after_dedupe": 107,
@@ -140,7 +140,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 10,
-   "seconds": 2.3,
+   "seconds": 1.3,
    "status": "ok",
    "after_filters": 0,
    "after_dedupe": 0,
@@ -165,15 +165,15 @@
    "label": "Washington County Library (LibCal iCal, all branches)",
    "endpoint": "https://washco.libcal.com/ical_subscribe.php",
    "method": "ical x8 branches",
-   "raw_items": 266,
-   "normalized": 126,
+   "raw_items": 316,
+   "normalized": 128,
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 70.1,
+   "seconds": 70.4,
    "status": "ok",
-   "after_filters": 125,
-   "after_dedupe": 125,
+   "after_filters": 127,
+   "after_dedupe": 127,
    "civic_hidden": 1
   },
   "st-george": {
@@ -185,7 +185,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 0.7,
+   "seconds": 1.1,
    "status": "ok",
    "after_filters": 10,
    "after_dedupe": 10,
@@ -200,7 +200,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 4.3,
+   "seconds": 3.1,
    "status": "ok",
    "after_filters": 74,
    "after_dedupe": 74,
@@ -215,7 +215,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 30.7,
+   "seconds": 30.3,
    "status": "ok",
    "after_filters": 2,
    "after_dedupe": 2,
@@ -230,7 +230,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 1.0,
+   "seconds": 0.5,
    "status": "ok",
    "after_filters": 1,
    "after_dedupe": 1,
@@ -245,7 +245,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 2.8,
+   "seconds": 2.6,
    "status": "ok",
    "after_filters": 47,
    "after_dedupe": 43,
@@ -260,7 +260,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 10.7,
+   "seconds": 12.4,
    "status": "ok",
    "after_filters": 57,
    "after_dedupe": 57,
@@ -275,7 +275,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 6.1,
+   "seconds": 6.2,
    "status": "ok",
    "after_filters": 1,
    "after_dedupe": 1,
@@ -290,7 +290,7 @@
    "problems": 0,
    "problem_samples": [],
    "announcements": 0,
-   "seconds": 5.1,
+   "seconds": 5.6,
    "status": "ok",
    "after_filters": 6,
    "after_dedupe": 6,
@@ -298,7 +298,7 @@
   },
   "newsletters": {
    "label": "Event newsletters (project inbox)",
-   "endpoint": "/workspace/ona/pipeline/newsletters/inbox",
+   "endpoint": "/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/newsletters/inbox",
    "method": "newsletter inbox (deterministic)",
    "raw_items": 0,
    "normalized": 0,
@@ -313,65 +313,71 @@
   }
  },
  "per_town": {
-  "Ivins": 259,
-  "St. George": 168,
-  "Santa Clara": 95,
+  "Ivins": 416,
+  "St. George": 238,
+  "Hurricane": 139,
+  "Santa Clara": 96,
   "Cedar City": 93,
-  "Hurricane": 92,
-  "Washington City": 76,
+  "Washington City": 80,
   "Brian Head": 58,
-  "Springdale": 33,
+  "Springdale": 35,
   "Kanab": 18,
   "Page": 6,
+  "Sterling": 4,
+  "Moab": 4,
   "Virgin": 2,
   "Hildale": 1,
+  "Green River": 1,
   "Enoch": 1,
   "Parowan": 1,
   "Mesquite": 1,
   "Paragonah": 1
  },
  "per_town_visible": {
-  "Ivins": 259,
-  "St. George": 168,
+  "Ivins": 416,
+  "St. George": 238,
+  "Hurricane": 92,
   "Cedar City": 66,
+  "Washington City": 60,
   "Brian Head": 58,
-  "Washington City": 56,
-  "Hurricane": 45,
-  "Springdale": 33,
-  "Santa Clara": 23,
+  "Springdale": 35,
+  "Santa Clara": 24,
   "Page": 6,
+  "Sterling": 4,
+  "Moab": 4,
   "Hildale": 1,
+  "Green River": 1,
   "Enoch": 1,
   "Parowan": 1,
   "Mesquite": 1,
   "Paragonah": 1
  },
  "per_category": {
-  "theater-arts": 199,
+  "theater-arts": 376,
   "civic": 186,
-  "community": 155,
-  "family-kids": 97,
-  "music": 72,
-  "learning": 56,
-  "sports": 48,
-  "holiday": 44,
-  "festival": 19,
+  "community": 157,
+  "music": 105,
+  "family-kids": 101,
+  "learning": 83,
+  "sports": 56,
+  "holiday": 49,
+  "outdoors": 35,
+  "festival": 26,
   "market": 18,
-  "outdoors": 8,
   "food-drink": 3
  },
  "upcoming_14_days": {
-  "all": 111,
-  "visible": 100,
+  "all": 151,
+  "visible": 140,
   "civic_hidden": 11,
   "by_source": {
-   "wc-library": 32,
-   "greater-zion": 17,
+   "greater-zion": 39,
+   "wc-library": 34,
+   "utah-state-parks": 18,
    "visit-cedar-city": 16,
    "utah-tech": 12,
    "springdale": 10,
    "brian-head": 7,
-   "tuacahn": 2,
    "page-chamber": 1,
    "washington-city": 1,
    "st-george": 1,
@@ -379,24 +385,135 @@
   }
  },
  "links": {
-  "checked": 655,
-  "ok": 655,
-  "broken": 0,
-  "broken_list": [],
+  "checked": 532,
+  "ok": 510,
+  "broken": 22,
+  "broken_list": [
+   {
+    "url": "https://stateparks.utah.gov/event/adventure-the-arts-4/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/adventure-the-arts-5/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/adventure-the-arts/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/campfire-confections/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-11/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-12/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-13/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-14/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-15/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-16/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-12/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-13/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-14/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-15/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-16/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-9/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/eko-love-your-parks/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/eko-trail-challenge-2/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/eko-winter-adventure/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/eko-winter-games/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/first-day-hike-dead-horse-point-2/",
+    "status": 403,
+    "error": null
+   },
+   {
+    "url": "https://stateparks.utah.gov/event/first-day-hike-dead-horse-point-3/",
+    "status": 403,
+    "error": null
+   }
+  ],
   "listing_urls": 131,
   "redirect_wrappers_rejected": "Google or other redirect URLs are rejected at normalize time"
  },
  "failures": [
   {
-   "source": "utah-state-parks",
-   "error": "403 Client Error: Forbidden for url: https://stateparks.utah.gov/events/?ical=1",
-   "trace": "e/adapters/tribe.py\", line 78, in fetch\n    res = ical_common.fetch_ics(cfg[\"name\"], f\"{base}/events/?ical=1\", default_town=cfg.get(\"default_town\"),\n                                url_from=\"URL\")\n  File \"/workspace/ona/pipeline/ona_pipeline/adapters/ical_common.py\", line 26, in fetch_ics\n    r = util.get(url)\n  File \"/workspace/ona/pipeline/ona_pipeline/util.py\", line 85, in get\n    raise last\n  File \"/workspace/ona/pipeline/ona_pipeline/util.py\", line 76, in get\n    r.raise_for_status()\n    ~~~~~~~~~~~~~~~~~~^^\n  File \"/workspace/ona/pipeline/.venv/lib/python3.13/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://stateparks.utah.gov/events/?ical=1\n"
+   "source": "tuacahn",
+   "error": "robots.txt disallows https://www.tuacahn.org/events/?ical=1",
+   "trace": "peline/ona_pipeline/adapters/tribe.py\", line 78, in fetch\n    res = ical_common.fetch_ics(cfg[\"name\"], f\"{base}/events/?ical=1\", default_town=cfg.get(\"default_town\"),\n                                url_from=\"URL\")\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/adapters/ical_common.py\", line 26, in fetch_ics\n    r = util.get(url)\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/util.py\", line 222, in get\n    _polite(url)\n    ~~~~~~~^^^^^\n  File \"/home/runner/work/out-n-about-pipeline/out-n-about-pipeline/pipeline/ona_pipeline/util.py\", line 55, in _polite\n    raise RobotsDisallowed(f\"robots.txt disallows {url}\")\nona_pipeline.util.RobotsDisallowed: robots.txt disallows https://www.tuacahn.org/events/?ical=1\n"
   }
  ],
  "announcements": 10,
  "locations": {
-  "address": 229,
-  "exact": 505,
-  "town_only": 171
+  "address": 307,
+  "exact": 714,
+  "town_only": 174
  }
 }

@@ -505,6 +505,11 @@
   "lon": -114.095608011377,
   "matched": "840 HAFEN LN, MESQUITE, NV, 89027"
  },
+ "census|850 s bluff st, st. george, ut 84770": {
+  "lat": 37.093917457315,
+  "lon": -113.586373233336,
+  "matched": "850 S BLUFF ST, ST GEORGE, UT, 84770"
+ },
  "census|881 coyote, ivins, ut 84738": null,
  "census|897 zion, springdale, ut 84767": null,
  "census|905 south main, st. george, ut 84790": null,
@@ -1260,6 +1265,13 @@
   "osm_type": "administrative"
  },
  "nominatim|staheli family farm, washington city, utah": null,
+ "nominatim|sterling, utah": {
+  "lat": 39.1935732,
+  "lon": -111.69242,
+  "matched": "Sterling, Sanpete County, Utah, United States",
+  "osm_class": "boundary",
+  "osm_type": "administrative"
+ },
  "nominatim|study room a (santa clara library), santa clara, utah": null,
  "nominatim|study room b (santa clara library), santa clara, utah": null,
  "nominatim|sullivan virgin river soccer park, washington city, utah": null,

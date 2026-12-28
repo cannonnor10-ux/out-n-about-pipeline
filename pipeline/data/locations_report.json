@@ -1,13 +1,13 @@
 {
  "counts": {
-  "address": 229,
-  "exact": 505,
-  "town_only": 171
+  "address": 307,
+  "exact": 714,
+  "town_only": 174
  },
- "total": 905,
+ "total": 1195,
  "geocoder_calls": {
-  "census": 3,
-  "nominatim": 0
+  "census": 1,
+  "nominatim": 1
  },
  "top_town_only_venues": [
   {
@@ -53,12 +53,17 @@
   {
    "venue": "Washington Conference Room (B) (Washington City Library)",
    "town": "Washington City",
-   "events": 5
+   "events": 6
   },
   {
    "venue": "Hurst Baseball Complex (HURST)",
    "town": "St. George",
    "events": 3
+  },
+  {
+   "venue": "The Tech Ridge Staircase",
+   "town": "St. George",
+   "events": 2
   },
   {
    "venue": "Joy Atkin Conference Room A (St. George Library)",
@@ -86,8 +91,8 @@
    "events": 1
   },
   {
-   "venue": "The Tech Ridge Staircase",
-   "town": "St. George",
+   "venue": "Goblin Valley State Park",
+   "town": "Green River",
    "events": 1
   },
   {
@@ -118,6 +123,196 @@
  ],
  "suspicious": [
   {
+   "id": "utah-state-parks-dac48954b8e5",
+   "title": "Community Action \u2013 Trash Cleanup",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-cd73ea4559d1",
+   "title": "Sunrise Stroll",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-7cb52f5d56d9",
+   "title": "First Day Hike \u2013 Goblin Valley",
+   "venue": "Goblin Valley State Park",
+   "town": "Green River",
+   "flags": [
+    "rejected source feed coords: 175 km from stated town"
+   ],
+   "now": "town_only"
+  },
+  {
+   "id": "utah-state-parks-0ff7f6a6cf14",
+   "title": "Community Action \u2013 Trash Cleanup",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-026b7cc17ad3",
+   "title": "Winged Wonders",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-3141507e4b0b",
+   "title": "Adventure the Arts",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-b3cfbab677d4",
+   "title": "Community Action \u2013 Weed Pulling",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-1cdc93a0995b",
+   "title": "Trivia",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-338d684c9543",
+   "title": "Community Action \u2013 Trash Cleanup",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-e9348fb618bd",
+   "title": "Full Moon Stroll",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-02fbbb1b57af",
+   "title": "Winged Wonders",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-9334f4960dd0",
+   "title": "EKO: Winter Games",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-5fbf60a79cfe",
+   "title": "Community Action \u2013 Weed Pulling",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-aa410dd04fe6",
+   "title": "Community Action \u2013 Trash Cleanup",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-34d5a4b770df",
+   "title": "Community Action \u2013 Weed Pulling",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-3de074bfc728",
+   "title": "Winged Wonders",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-96fd314e8814",
+   "title": "Trivia",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-0df862d7e30b",
+   "title": "Adventure the Arts",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-f05b5b7e07ff",
+   "title": "Holiday Helping Hands",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
    "id": "cedar-city-17f385d67b01",
    "title": "Life Line Screening",
    "venue": "96 N Main Street Suite 100 Cedar City UT 84720",
@@ -126,6 +321,176 @@
     "geocode of '96 N Main, Cedar City, UT 84720' rejected: 43 km from stated town"
    ],
    "now": "town_only"
+  },
+  {
+   "id": "utah-state-parks-bd5381eedb4f",
+   "title": "Full Moon Stroll",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-1cb10eee1ad9",
+   "title": "EKO: Winter Adventure",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-4d599eb7cdbd",
+   "title": "Community Action \u2013 Weed Pulling",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-ae1f564e75b0",
+   "title": "Movie Meetup",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-3e6259de7c48",
+   "title": "Winged Wonders",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-793b76b1679b",
+   "title": "Community Action \u2013 Trash Cleanup",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-85e4a13eb0af",
+   "title": "Winged Wonders",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-b13f32898979",
+   "title": "Community Action \u2013 Weed Pulling",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-9a3a28c7a1e2",
+   "title": "Trivia",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-cafc6f451c4a",
+   "title": "Adventure the Arts",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-b483234a1841",
+   "title": "Community Action \u2013 Trash Cleanup",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-59accffd9430",
+   "title": "EKO: Trail Challenge",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-320db2b25f99",
+   "title": "Full Moon Stroll",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-3d8eb6bd8526",
+   "title": "Community Action \u2013 Weed Pulling",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-66bb343bedb7",
+   "title": "Movie Meetup",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-d1a8d0a6786c",
+   "title": "Winged Wonders",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
+  },
+  {
+   "id": "utah-state-parks-fdf171c9eb7c",
+   "title": "Holiday Helping Hands",
+   "venue": "Sand Hollow State Park",
+   "town": "Hurricane",
+   "flags": [
+    "rejected source feed coords: 32 km from stated town"
+   ],
+   "now": "exact"
   }
  ]
 }

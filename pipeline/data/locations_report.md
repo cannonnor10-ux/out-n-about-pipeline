@@ -1,10 +1,10 @@
 # Event locations report
 
-Events: 905
+Events: 1195
 
-- exact: 505
-- address: 229
-- town_only: 171
+- exact: 714
+- address: 307
+- town_only: 174
 - none: 0
 
 ## Venues most often town_only / none
@@ -17,14 +17,15 @@ Events: 905
 - 10 x Hurricane UT 84737 (Hurricane)
 - 6 x (no venue) (Page)
 - 6 x Kanab City Library has been changed to the second Wednesday of each month at 5:00 in the Special Collection room at the library beginning May 2024. (Kanab)
-- 5 x Washington Conference Room (B) (Washington City Library) (Washington City)
+- 6 x Washington Conference Room (B) (Washington City Library) (Washington City)
 - 3 x Hurst Baseball Complex (HURST) (St. George)
+- 2 x The Tech Ridge Staircase (St. George)
 - 2 x Joy Atkin Conference Room A (St. George Library) (St. George)
 - 2 x Old School (Washington City)
 - 2 x Giant Steps Base Area (Brian Head)
 - 1 x City Hall will be closed on January 1 (Cedar City)
 - 1 x (no venue) (Virgin)
-- 1 x The Tech Ridge Staircase (St. George)
+- 1 x Goblin Valley State Park (Green River)
 - 1 x Forsyth Community Room B (St. George Library) (St. George)
 - 1 x Sullivan Virgin River Soccer Park (Washington City)
 - 1 x 96 N Main Street Suite 100 Cedar City UT 84720 (Cedar City)
@@ -33,4 +34,6 @@ Events: 905
 
 ## Suspicious (rejected coordinates, one line per venue + reason)
 
+- Sand Hollow State Park (Hurricane): rejected source feed coords: 32 km from stated town -> now exact (e.g. Community Action – Trash Cleanup)
+- Goblin Valley State Park (Green River): rejected source feed coords: 175 km from stated town -> now town_only (e.g. First Day Hike – Goblin Valley)
 - 96 N Main Street Suite 100 Cedar City UT 84720 (Cedar City): geocode of '96 N Main, Cedar City, UT 84720' rejected: 43 km from stated town -> now town_only (e.g. Life Line Screening)
