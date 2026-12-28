@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Weekly Out N About events refresh, run from the box (GitHub runners are blocked by some sources).
+# Manual fallback for the weekly Out N About events refresh. GitHub Actions owns the Sunday schedule.
 # Source of truth: git repo working copy /workspace/ona-pipeline-repo (origin cannonnor10-ux/out-n-about-pipeline).
 # Each run: git pull, copy tracked files into /workspace/ona (runtime dir; code expects that path),
 # run, copy refreshed data back into the repo, commit and push.

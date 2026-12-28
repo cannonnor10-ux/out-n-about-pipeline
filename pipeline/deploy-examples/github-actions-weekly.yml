@@ -1,7 +1,7 @@
-# Weekly Out N About events refresh. Approved by Cannon Nov 5, 2026 ("once a week on Sunday mornings").
-# Cron is UTC: "17 13 * * 0" = Sundays 6:17 AM MST (Nov to Mar) / 7:17 AM MDT (Mar to Nov).
+# EXAMPLE. The installed workflow is .github/workflows/weekly-events.yml.
+# Weekly Out N About events refresh. Sundays 6:17 AM MST / 7:17 AM MDT (cron "17 13 * * 0" UTC).
 # Hikes are committed prebuilt data (no 600 MB pbfs); only events are refreshed.
-# Deploys to the demo Vercel project only if every shoot_and_verify check passes.
+# Deploys only if every shoot_and_verify check passes.
 name: weekly-events
 on:
   schedule:
