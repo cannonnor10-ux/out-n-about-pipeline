@@ -1,24 +1,24 @@
 {
  "counts": {
-  "address": 261,
-  "exact": 750,
-  "town_only": 125
+  "address": 229,
+  "exact": 505,
+  "town_only": 171
  },
- "total": 1136,
+ "total": 905,
  "geocoder_calls": {
-  "census": 8,
-  "nominatim": 3
+  "census": 3,
+  "nominatim": 0
  },
  "top_town_only_venues": [
+  {
+   "venue": "(no venue)",
+   "town": "Brian Head",
+   "events": 54
+  },
   {
    "venue": "North Commons (NCB)",
    "town": "St. George",
    "events": 36
-  },
-  {
-   "venue": "Springdale UT 84767",
-   "town": "Springdale",
-   "events": 27
   },
   {
    "venue": "(no venue)",
@@ -26,9 +26,24 @@
    "events": 13
   },
   {
-   "venue": "Thunder Junction All Abilities Park at Tonaquint Park",
+   "venue": "Cooper (Brooks) Field (COOPER)",
    "town": "St. George",
-   "events": 7
+   "events": 13
+  },
+  {
+   "venue": "Springdale UT 84767",
+   "town": "Springdale",
+   "events": 11
+  },
+  {
+   "venue": "Hurricane UT 84737",
+   "town": "Hurricane",
+   "events": 10
+  },
+  {
+   "venue": "(no venue)",
+   "town": "Page",
+   "events": 6
   },
   {
    "venue": "Kanab City Library has been changed to the second Wednesday of each month at 5:00 in the Special Collection room at the library beginning May 2024.",
@@ -36,88 +51,38 @@
    "events": 6
   },
   {
-   "venue": "(no venue)",
-   "town": "Page",
-   "events": 6
-  },
-  {
-   "venue": "Old School",
-   "town": "Washington City",
-   "events": 3
-  },
-  {
    "venue": "Washington Conference Room (B) (Washington City Library)",
    "town": "Washington City",
-   "events": 3
-  },
-  {
-   "venue": "America First Performing Arts Center (AFPAC)",
-   "town": "St. George",
-   "events": 2
-  },
-  {
-   "venue": "Virgin UT 84779",
-   "town": "Virgin",
-   "events": 2
-  },
-  {
-   "venue": "Sullivan Virgin River Soccer Park",
-   "town": "Washington City",
-   "events": 2
-  },
-  {
-   "venue": "(no venue)",
-   "town": "Virgin",
-   "events": 2
+   "events": 5
   },
   {
    "venue": "Hurst Baseball Complex (HURST)",
    "town": "St. George",
+   "events": 3
+  },
+  {
+   "venue": "Joy Atkin Conference Room A (St. George Library)",
+   "town": "St. George",
    "events": 2
   },
   {
-   "venue": "(no venue)",
+   "venue": "Old School",
    "town": "Washington City",
-   "events": 1
+   "events": 2
   },
   {
-   "venue": "Crosby Family Confluence Park",
-   "town": "St. George",
-   "events": 1
-  },
-  {
-   "venue": "Wahweap Marina",
-   "town": "Page",
-   "events": 1
-  },
-  {
-   "venue": "City Hall will be closed on December 25",
-   "town": "Cedar City",
-   "events": 1
-  },
-  {
-   "venue": "Wahweap Marina \u2013 Rainbow Room",
-   "town": "Page",
-   "events": 1
-  },
-  {
-   "venue": "Study Room A (Santa Clara Library)",
-   "town": "Santa Clara",
-   "events": 1
-  },
-  {
-   "venue": "Study Room B (Santa Clara Library)",
-   "town": "Santa Clara",
-   "events": 1
-  },
-  {
-   "venue": "(no venue)",
+   "venue": "Giant Steps Base Area",
    "town": "Brian Head",
-   "events": 1
+   "events": 2
   },
   {
    "venue": "City Hall will be closed on January 1",
    "town": "Cedar City",
+   "events": 1
+  },
+  {
+   "venue": "(no venue)",
+   "town": "Virgin",
    "events": 1
   },
   {
@@ -126,15 +91,41 @@
    "events": 1
   },
   {
-   "venue": "Cooper (Brooks) Field (COOPER)",
+   "venue": "Forsyth Community Room B (St. George Library)",
    "town": "St. George",
+   "events": 1
+  },
+  {
+   "venue": "Sullivan Virgin River Soccer Park",
+   "town": "Washington City",
+   "events": 1
+  },
+  {
+   "venue": "96 N Main Street Suite 100 Cedar City UT 84720",
+   "town": "Cedar City",
    "events": 1
   },
   {
    "venue": "Tennis Courts (TENNIS)",
    "town": "St. George",
    "events": 1
+  },
+  {
+   "venue": "Encampment Mall North (EMNO)",
+   "town": "St. George",
+   "events": 1
   }
  ],
- "suspicious": []
+ "suspicious": [
+  {
+   "id": "cedar-city-17f385d67b01",
+   "title": "Life Line Screening",
+   "venue": "96 N Main Street Suite 100 Cedar City UT 84720",
+   "town": "Cedar City",
+   "flags": [
+    "geocode of '96 N Main, Cedar City, UT 84720' rejected: 43 km from stated town"
+   ],
+   "now": "town_only"
+  }
+ ]
 }
