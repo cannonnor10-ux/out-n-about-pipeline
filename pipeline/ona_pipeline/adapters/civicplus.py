@@ -7,6 +7,7 @@ the DESCRIPTION. If iCal discovery fails, falls back to the all-categories RSS
 """
 import html
 import re
+import time
 from ..util import clean_text
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -31,13 +32,30 @@ def discover(base):
 def fetch(cfg, ctx):
     base = cfg["base"]
     events, problems, raw = [], [], 0
-    try:
-        cats = discover(base)
-        if not cats:
-            raise RuntimeError("no calendar categories found")
-    except Exception as ex:  # noqa: BLE001
-        problems.append(f"category discovery failed: {ex}; using RSS")
-        return _rss(cfg, problems)
+    cats, last = {}, None
+    for attempt in range(3):
+        try:
+            cats = discover(base)
+            if cats:
+                break
+            last = RuntimeError("no calendar categories found")
+        except Exception as ex:  # noqa: BLE001
+            last = ex
+            cats = {}
+        time.sleep(2 * (attempt + 1))
+    if not cats:
+        problems.append(f"category discovery failed: {last}; using RSS")
+        try:
+            return _rss(cfg, problems)
+        except Exception as rss_ex:  # noqa: BLE001
+            # RSS is a short fallback; retry discovery once more before giving up so carry-over can run
+            time.sleep(5)
+            try:
+                cats = discover(base)
+            except Exception:  # noqa: BLE001
+                cats = {}
+            if not cats:
+                raise rss_ex
     seen = {}
     for cid, cname in cats.items():
         if cid in cfg.get("skip_cat_ids", []):

@@ -86,8 +86,14 @@ def main():
         sys.exit(f"deploy failed {r.status_code}: {r.text[:300]}")
     d = r.json()
     print("deployment", d["id"], d.get("url"))
-    for _ in range(120):
-        s = requests.get(f"https://api.vercel.com/v13/deployments/{d['id']}", headers=H, timeout=60).json()
+    for i in range(120):
+        try:
+            resp = requests.get(f"https://api.vercel.com/v13/deployments/{d['id']}", headers=H, timeout=60)
+            s = resp.json()
+        except (requests.RequestException, ValueError) as e:
+            print("poll retry", i, type(e).__name__, flush=True)
+            time.sleep(5)
+            continue
         if s.get("readyState") in ("READY", "ERROR", "CANCELED"):
             print("state", s["readyState"], "aliases", s.get("alias"))
             return

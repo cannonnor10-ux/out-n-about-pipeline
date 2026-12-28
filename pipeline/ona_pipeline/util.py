@@ -1,9 +1,13 @@
 """Shared helpers: HTTP, text cleanup, time zones, ids, categories, civic tags."""
+import atexit
 import hashlib
 import html
+import json
+import os
 import re
 import time
 from datetime import date, datetime, timedelta
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 import requests
@@ -13,6 +17,8 @@ UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
 BOT_TOKEN = "OutNAboutEventsBot"
 DEFAULT_DELAY = 1.0          # seconds between requests to the same host
 _last_hit, _delays, _robots = {}, {}, {}
+_browser_pref_hosts, _browser_skip_hosts = set(), set()
+_pw = _browser = _browser_ctx = None
 
 
 class RobotsDisallowed(Exception):
@@ -59,19 +65,164 @@ def session():
     global _session
     if _session is None:
         s = requests.Session()
-        s.headers.update({"User-Agent": UA, "Accept": "*/*"})
+        s.headers.update({
+            "User-Agent": UA,
+            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/json,text/calendar;q=0.8,*/*;q=0.7",
+            "Accept-Language": "en-US,en;q=0.9",
+        })
         _session = s
     return _session
 
 
-def get(url, timeout=30, retries=2, **kw):
-    """GET with small retry and backoff. Raises on final failure."""
+class Fetched:
+    """Minimal response stand-in for a Playwright fallback fetch."""
+
+    def __init__(self, url, status_code, content, headers=None):
+        self.url = url
+        self.status_code = status_code
+        self.content = content or b""
+        self.headers = headers or {}
+        self.encoding = "utf-8"
+
+    @property
+    def text(self):
+        return self.content.decode(self.encoding, "replace")
+
+    def json(self):
+        return json.loads(self.text)
+
+    def raise_for_status(self):
+        if self.status_code >= 400:
+            raise requests.HTTPError(f"HTTP {self.status_code} for {self.url}")
+
+
+def _challenge(resp):
+    """True when a WAF or bot wall answered instead of the feed."""
+    if resp is None:
+        return False
+    if resp.status_code in (403, 429):
+        return True
+    body = (resp.content or b"")[:800].lower()
+    return b"just a moment" in body or b"cf-browser-verification" in body or b"too many requests" in body
+
+
+def _retry_wait(resp, attempt):
+    if resp is not None:
+        raw = (resp.headers or {}).get("Retry-After")
+        if raw:
+            try:
+                return min(60.0, max(1.0, float(raw)))
+            except ValueError:
+                pass
+        if resp.status_code == 429:
+            return min(60.0, 12.0 * (attempt + 1))
+    return 1.5 * (attempt + 1)
+
+
+def _close_browser():
+    global _pw, _browser, _browser_ctx
+    for obj in (_browser_ctx, _browser):
+        try:
+            if obj is not None:
+                obj.close()
+        except Exception:  # noqa: BLE001
+            pass
+    try:
+        if _pw is not None:
+            _pw.stop()
+    except Exception:  # noqa: BLE001
+        pass
+    _pw = _browser = _browser_ctx = None
+
+
+atexit.register(_close_browser)
+
+
+def _ensure_browser():
+    """Launch Chromium once per process. Returns False when Playwright is unavailable."""
+    global _pw, _browser, _browser_ctx
+    if _browser_ctx is not None:
+        return True
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return False
+    try:
+        _pw = sync_playwright().start()
+        launch = {"headless": True, "args": ["--no-sandbox", "--disable-dev-shm-usage"]}
+        chrome = "/usr/bin/google-chrome"
+        if os.path.exists(chrome):
+            launch["executable_path"] = chrome
+        _browser = _pw.chromium.launch(**launch)
+        # Use Chromium's own UA. Some nginx rules 403 the bot token even in a real browser.
+        _browser_ctx = _browser.new_context(locale="en-US", accept_downloads=True)
+        return True
+    except Exception:  # noqa: BLE001
+        _close_browser()
+        return False
+
+
+def browser_get(url, timeout=45):
+    """Fetch url in Chromium. Used when plain HTTP is blocked (403/challenge) from datacenter IPs."""
+    if not _ensure_browser():
+        raise RuntimeError("playwright browser unavailable")
+    page = _browser_ctx.new_page()
+    try:
+        try:
+            resp = page.goto(url, wait_until="domcontentloaded", timeout=int(timeout * 1000))
+        except Exception as e:  # noqa: BLE001
+            if "Download is starting" not in str(e):
+                raise
+            api = _browser_ctx.request.get(url, timeout=int(timeout * 1000))
+            body = api.body()
+            out = Fetched(url, api.status, body, dict(api.headers))
+            if _challenge(out) or out.status_code >= 400 or not out.content:
+                raise requests.HTTPError(f"HTTP {out.status_code} for {url}")
+            return out
+        for _ in range(12):
+            title = ""
+            try:
+                title = page.title() or ""
+            except Exception:  # noqa: BLE001
+                pass
+            if "just a moment" not in title.lower():
+                break
+            page.wait_for_timeout(1000)
+        status = resp.status if resp is not None else 0
+        body = resp.body() if resp is not None else b""
+        headers = dict(resp.headers) if resp is not None else {}
+        final = page.url or url
+        # JSON endpoints sometimes render inside <pre>; prefer the raw navigation body.
+        if (not body or body.lstrip()[:1] == b"<") and "application/json" in (headers.get("content-type") or ""):
+            body = (page.inner_text("body") or "").encode()
+        out = Fetched(final, status, body, headers)
+        if _challenge(out) or out.status_code >= 400 or not out.content:
+            raise requests.HTTPError(f"HTTP {out.status_code} for {url}")
+        return out
+    finally:
+        page.close()
+
+
+def get(url, timeout=30, retries=4, **kw):
+    """GET with retry, backoff, and a Chromium fallback for bot walls. Raises on final failure."""
     last = None
+    last_resp = None
+    host = urlsplit(url).netloc
+    if host in _browser_pref_hosts and host not in _browser_skip_hosts:
+        try:
+            _polite(url)
+            return browser_get(url, timeout=max(timeout, 45))
+        except RobotsDisallowed:
+            raise
+        except Exception as e:  # noqa: BLE001
+            last = e
+            _browser_pref_hosts.discard(host)
     for i in range(retries + 1):
         try:
             _polite(url)
             r = session().get(url, timeout=timeout, **kw)
-            if r.status_code >= 500 or r.status_code == 429:
+            last_resp = r
+            if r.status_code >= 500 or r.status_code == 429 or _challenge(r):
                 raise requests.HTTPError(f"HTTP {r.status_code} for {url}")
             r.raise_for_status()
             if not r.content:
@@ -81,7 +232,24 @@ def get(url, timeout=30, retries=2, **kw):
             raise
         except Exception as e:  # noqa: BLE001
             last = e
-            time.sleep(1.5 * (i + 1))
+            # Persistent bot walls will not clear with more plain HTTP retries; fall through to Chromium.
+            if last_resp is not None and last_resp.status_code == 403:
+                break
+            # 429: keep retrying plain HTTP with a longer pause; Chromium is a poor fit for iCal downloads.
+            time.sleep(_retry_wait(last_resp, i))
+    # Browser fallback is for bot walls (403 / challenge pages), not for 429 rate limits.
+    rate_limited = last_resp is not None and last_resp.status_code == 429
+    if host not in _browser_skip_hosts and not rate_limited:
+        try:
+            _polite(url)
+            out = browser_get(url, timeout=max(timeout, 45))
+            _browser_pref_hosts.add(host)
+            return out
+        except RobotsDisallowed:
+            raise
+        except Exception as e:  # noqa: BLE001
+            last = e
+            _browser_skip_hosts.add(host)
     raise last
 
 

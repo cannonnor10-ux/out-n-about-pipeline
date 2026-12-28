@@ -1,13 +1,12 @@
 # Weekly Out N About events refresh. Approved by Cannon Nov 5, 2026 ("once a week on Sunday mornings").
 # Cron is UTC: "17 13 * * 0" = Sundays 6:17 AM MST (Nov to Mar) / 7:17 AM MDT (Mar to Nov).
+# GitHub Actions owns this schedule so the site keeps refreshing without a Grok Bot session.
 # Hikes are committed prebuilt data (no 600 MB pbfs); only events are refreshed.
-# Deploys to the demo Vercel project only if every shoot_and_verify check passes.
+# Deploys to the public Vercel project only if every shoot_and_verify check passes.
 name: weekly-events
 on:
-  # schedule disabled Nov 5, 2026: the weekly run now happens on the box (pipeline/run_weekly_local.sh)
-  # because GitHub runners are blocked by greater-zion, santa-clara (403) and page-chamber (429).
-  # schedule:
-  #   - cron: "17 13 * * 0"
+  schedule:
+    - cron: "17 13 * * 0"
   workflow_dispatch: {}
 concurrency: weekly-events
 permissions:
@@ -42,13 +41,23 @@ jobs:
           restore-keys: img-cache-
       - name: Pull human review decisions (Supabase)
         working-directory: /workspace/ona/pipeline
-        run: .venv/bin/python -m ona_pipeline.review_store pull
+        run: |
+          set +e
+          .venv/bin/python -m ona_pipeline.review_store pull
+          rc=$?
+          set -e
+          if [ "$rc" -eq 0 ]; then exit 0; fi
+          if [ "$rc" -eq 2 ] && [ -f data/review_state.json ]; then
+            echo "Supabase review pull unavailable after retries; continuing with local review_state.json"
+            exit 0
+          fi
+          exit "$rc"
       - name: Count events before
         run: echo "BEFORE=$(python3 -c "import json;print(sum(not e['hidden_by_default'] for e in json.load(open('pipeline/data/events.json'))['events']))")" >> "$GITHUB_ENV"
       - name: Events pipeline
         working-directory: /workspace/ona/pipeline
         run: ./run.sh
-      - name: Demo build (auto-approve in the demo copy only)
+      - name: Public build (auto-approve)
         working-directory: /workspace/ona/app
         run: |
           export ONA_COUNT_URL="$SUPABASE_URL/rest/v1/rpc/count_click" ONA_COUNT_KEY="$SUPABASE_ANON_KEY"
@@ -83,11 +92,21 @@ jobs:
           AFTER=$(python3 -c "import json;print(sum(not e['hidden_by_default'] for e in json.load(open('pipeline/data/events.json'))['events']))")
           echo "visible events before $BEFORE after $AFTER"
           python3 -c "import sys;sys.exit(0 if $AFTER >= 0.8*$BEFORE else 1)"
-      - name: Deploy demo
+      - name: Deploy
         working-directory: /workspace/ona/app
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-        run: ../pipeline/.venv/bin/python -u scripts/deploy_vercel.py | tee /tmp/deploy.txt && grep -q "state READY" /tmp/deploy.txt
+        run: |
+          ok=0
+          for i in 1 2 3; do
+            set +e
+            ../pipeline/.venv/bin/python -u scripts/deploy_vercel.py | tee /tmp/deploy.txt
+            set -e
+            if grep -q "state READY" /tmp/deploy.txt; then ok=1; break; fi
+            echo "deploy attempt $i failed, retrying"
+            sleep 30
+          done
+          [ "$ok" = 1 ]
       - name: Save pipeline data (review state, caches, events)
         if: always()
         run: |

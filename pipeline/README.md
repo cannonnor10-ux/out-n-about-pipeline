@@ -150,7 +150,9 @@ also_listed_on.
 
 ## Schedule
 
-See SCHEDULE.md and deploy-examples/. Not set up.
+See SCHEDULE.md. GitHub Actions runs the weekly events refresh and Vercel deploy
+(`.github/workflows/weekly-events.yml`) and pings Supabase every few days so the
+free-tier project does not auto-pause (`.github/workflows/supabase-keepalive.yml`).
 
 ## Newsletters (added Nov 4, 2026)
 | newsletters | newsletters/inbox/*.eml or *.json (exported from pivottrue@mail.grokbot.com) | `newsletter_inbox` adapter: ics attachments, JSON-LD, then date patterns. Always pending, no bulk approve. Source list and production mail options: NEWSLETTER-SOURCES.md. Tests: `.venv/bin/python -m tests.test_newsletter_inbox` (hand-written TEST fixtures) |
