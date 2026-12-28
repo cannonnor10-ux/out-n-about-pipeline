@@ -65,6 +65,11 @@
   "lon": -113.064060934095,
   "matched": "110 W 535 S, CEDAR CITY, UT, 84720"
  },
+ "census|1100 n tuacahn, ivins, ut 84738": {
+  "lat": 37.187838869668,
+  "lon": -113.657017418405,
+  "matched": "1100 TUACAHN DR, IVINS, UT, 84738"
+ },
  "census|1100 tuacahn, ivins, ut 84738": {
   "lat": 37.187838869668,
   "lon": -113.657017418405,
@@ -230,6 +235,11 @@
   "lat": 37.7567806647,
   "lon": -113.092966736306,
   "matched": "2322 W 4375 N, CEDAR CITY, UT, 84721"
+ },
+ "census|2375 rachel dr, santa clara, ut 84765": {
+  "lat": 37.148886604589,
+  "lon": -113.661015337676,
+  "matched": "2375 N RACHEL DR, SANTA CLARA, UT, 84765"
  },
  "census|255 south 700 east, st. george, ut 84770": {
   "lat": 37.103804554415,
@@ -507,6 +517,11 @@
   "lat": 36.803752474896,
   "lon": -114.099329996574,
   "matched": "950 W MESQUITE BLVD, MESQUITE, NV, 89027"
+ },
+ "census|96 n main, cedar city, ut 84720": {
+  "lat": 37.668560202778,
+  "lon": -113.549093608715,
+  "matched": "96 N MAIN ST, CEDAR CITY, UT, 84720"
  },
  "census|965 s washington, washington city, ut 84780": null,
  "census|965 s. washington, washington city, ut 84780": null,

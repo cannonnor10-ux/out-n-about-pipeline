@@ -1,39 +1,36 @@
 # Event locations report
 
-Events: 1136
+Events: 905
 
-- exact: 750
-- address: 261
-- town_only: 125
+- exact: 505
+- address: 229
+- town_only: 171
 - none: 0
 
 ## Venues most often town_only / none
 
+- 54 x (no venue) (Brian Head)
 - 36 x North Commons (NCB) (St. George)
-- 27 x Springdale UT 84767 (Springdale)
 - 13 x (no venue) (Santa Clara)
-- 7 x Thunder Junction All Abilities Park at Tonaquint Park (St. George)
-- 6 x Kanab City Library has been changed to the second Wednesday of each month at 5:00 in the Special Collection room at the library beginning May 2024. (Kanab)
+- 13 x Cooper (Brooks) Field (COOPER) (St. George)
+- 11 x Springdale UT 84767 (Springdale)
+- 10 x Hurricane UT 84737 (Hurricane)
 - 6 x (no venue) (Page)
-- 3 x Old School (Washington City)
-- 3 x Washington Conference Room (B) (Washington City Library) (Washington City)
-- 2 x America First Performing Arts Center (AFPAC) (St. George)
-- 2 x Virgin UT 84779 (Virgin)
-- 2 x Sullivan Virgin River Soccer Park (Washington City)
-- 2 x (no venue) (Virgin)
-- 2 x Hurst Baseball Complex (HURST) (St. George)
-- 1 x (no venue) (Washington City)
-- 1 x Crosby Family Confluence Park (St. George)
-- 1 x Wahweap Marina (Page)
-- 1 x City Hall will be closed on December 25 (Cedar City)
-- 1 x Wahweap Marina – Rainbow Room (Page)
-- 1 x Study Room A (Santa Clara Library) (Santa Clara)
-- 1 x Study Room B (Santa Clara Library) (Santa Clara)
-- 1 x (no venue) (Brian Head)
+- 6 x Kanab City Library has been changed to the second Wednesday of each month at 5:00 in the Special Collection room at the library beginning May 2024. (Kanab)
+- 5 x Washington Conference Room (B) (Washington City Library) (Washington City)
+- 3 x Hurst Baseball Complex (HURST) (St. George)
+- 2 x Joy Atkin Conference Room A (St. George Library) (St. George)
+- 2 x Old School (Washington City)
+- 2 x Giant Steps Base Area (Brian Head)
 - 1 x City Hall will be closed on January 1 (Cedar City)
+- 1 x (no venue) (Virgin)
 - 1 x The Tech Ridge Staircase (St. George)
-- 1 x Cooper (Brooks) Field (COOPER) (St. George)
+- 1 x Forsyth Community Room B (St. George Library) (St. George)
+- 1 x Sullivan Virgin River Soccer Park (Washington City)
+- 1 x 96 N Main Street Suite 100 Cedar City UT 84720 (Cedar City)
 - 1 x Tennis Courts (TENNIS) (St. George)
+- 1 x Encampment Mall North (EMNO) (St. George)
 
 ## Suspicious (rejected coordinates, one line per venue + reason)
 
+- 96 N Main Street Suite 100 Cedar City UT 84720 (Cedar City): geocode of '96 N Main, Cedar City, UT 84720' rejected: 43 km from stated town -> now town_only (e.g. Life Line Screening)
