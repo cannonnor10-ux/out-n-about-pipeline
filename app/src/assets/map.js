@@ -32,7 +32,7 @@
     if (mode === "biz") return it.cat === chip;
     return true;
   }
-  function saved(k) { try { return !!(JSON.parse(localStorage.getItem("ona.saved.v2") || "{}").items || {})[k]; } catch (e) { return false; } }
+  function saved(k) { return !!(window.ONA && window.ONA.load().items[k]); }
   function sameSpot(a, b) {
     return Math.abs(+a.lat - +b.lat) < 1e-5 && Math.abs(+a.lon - +b.lon) < 1e-5;
   }

@@ -8,6 +8,8 @@ HANDLE = "@out.n.about.southern.utah"
 IG_URL = "https://www.instagram.com/out.n.about.southern.utah/"
 
 I = {
+    'moon': 'M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z',
+    'profile': 'M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21v-1a8 6 0 1 1 16 0v1',
     'home': 'M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z',
     'cal': 'M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z',
     'calplus': 'M8 2v4M16 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM12 13v6M9 16h6',
@@ -95,8 +97,8 @@ TABS = [("Home", "home", "/"), ("Events", "cal", "/events.html"), ("Map", "map",
 
 
 def tabbar(active, public=False):
-    return '<nav class="tabbar" aria-label="Main">' + "".join(
-        f'<a class="tab {"on" if t == active else ""}" href="{h}"{" aria-current=page" if t == active else ""}><span class="pill">{ic(i)}</span>{t}</a>'
+    return '<nav class="tabbar" aria-label="Main"><svg class="shore" viewBox="0 0 400 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 16Q77 3 181 15T400 13V27H0Z" fill="var(--nav)" stroke="var(--rule)" stroke-width="1"/></svg>' + "".join(
+        f'<a class="tab {"on" if t == active else ""}" href="{h}"{" hidden data-member" if t == "Saved" else ""}{" aria-current=page" if t == active else ""}><span class="pill">{ic(i)}</span>{t}</a>'
         for t, i, h in TABS if not (public and t == "Local")) + "</nav>"
 
 
@@ -109,6 +111,8 @@ class Site:
         # cookie-free click counter (Supabase RPC count_click). Unset means no counting at all.
         self.count_url = os.environ.get("ONA_COUNT_URL", "")
         self.count_key = os.environ.get("ONA_COUNT_KEY", "")
+        self.backend = os.environ.get("SUPABASE_URL","").rstrip("/") or self.count_url.split("/rest/v1/")[0]
+        self.publishable = os.environ.get("SUPABASE_ANON_KEY","") or self.count_key
 
     def abs(self, path):
         return self.url + path
@@ -121,7 +125,7 @@ class Site:
         demo = ('<div class="demoflag" role="note"><b>Preview</b> Events and hikes are added automatically from public sources. '
                 'Businesses are samples.</div>') if self.demo else ""
         data_tag = f'<script id="ona-data" type="application/json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>' if data is not None else ""
-        sc = "".join(f'<script src="{s}" defer></script>' for s in ("/assets/app.js", *scripts))
+        sc = "".join(f'<script src="{s}" defer></script>' for s in ("/assets/account.js", "/assets/app.js", "/assets/desert.js", *scripts))
         robots = '<meta name="robots" content="noindex">' if (noindex or self.demo) else ""
         return f'''<!doctype html><html lang="en" data-tiles="/tiles/region.pmtiles"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -136,7 +140,10 @@ class Site:
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Out N About">
 <link rel="preload" href="/assets/fonts/Inter-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/Fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/app.css">{extra_head}</head><body data-page="{page_id}"{' data-public="1"' if self.public else ""}{' class="demo"' if self.demo else ""}{f' data-count="{esc(self.count_url)}" data-count-key="{esc(self.count_key)}"' if self.count_url else ""}>
+<link rel="stylesheet" href="/assets/app.css">{extra_head}
+<link rel="stylesheet" href="/assets/desert.css">
+<script>try{{if(localStorage.getItem('ona.account.v1'))document.documentElement.classList.add('restoring');if(localStorage.getItem('ona.theme')==='night')document.documentElement.classList.add('night')}}catch(e){{}}</script>
+</head><body data-backend="{esc(self.backend)}" data-key="{esc(self.publishable)}" data-page="{page_id}"{' data-public="1"' if self.public else ""}{' class="demo"' if self.demo else ""}{f' data-count="{esc(self.count_url)}" data-count-key="{esc(self.count_key)}"' if self.count_url else ""}>
 {scene_defs()}{demo}{body}{tabbar(active, self.public) if active is not None else ""}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>{data_tag}{sc}</body></html>'''
 
@@ -144,7 +151,8 @@ class Site:
 def appbar():
     return f'''<header class="appbar"><a class="brand" href="/"><img src="/assets/logo-circle.png" alt="Out N About logo" width="42" height="42"><div><b>Out N About</b><span>Southern Utah</span></div></a>
 <div class="row gap8"><a class="iconbtn" href="/events.html#search" aria-label="Search events">{ic("search")}</a>
-<a class="iconbtn" href="/saved.html" aria-label="Saved" style="color:var(--coral-ink)">{ic("heart")}<span class="badge" data-saved-count hidden>0</span></a></div></header>'''
+<button type="button" class="iconbtn" data-theme aria-label="Switch theme">{ic("moon")}</button>
+<button type="button" class="iconbtn" data-account aria-label="Sign in">{ic("profile")}<span class="badge" data-saved-count hidden>0</span></button></div></header>'''
 
 
 def empty_block(title, text, cta=None, emo="🌵"):

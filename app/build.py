@@ -97,34 +97,68 @@ def nws_block(key, snap, tz, place_label, lat, lon, compact=False, live=False):
 
 
 # ---------------------------------------------------------------- pages
+ART = json.loads(open(os.path.join(HERE, "lib/desert.json")).read())
+
+
+def event_photo(e, lazy=True):
+    fallback = {"music": 0, "market": 1, "food-drink": 1, "theater-arts": 2,
+                "outdoors": 3, "sports": 5}.get(e["cat"], 4)
+    return (f'<img class="event-photo" data-photo-id="{esc(e["id"])}" '
+            f'src="/assets/desert/{fallback}.webp" alt="" loading="{"lazy" if lazy else "eager"}">')
+
+
+def home_row(e, i):
+    free = " · Free" if e["free"] else ""
+    when = e["short"]
+    if e["weekend"] and e["time"] and e["tz"] == "America/Denver":
+        when = e["day"].split(",")[0] + " · " + e["time"]
+    return f'''<article class="fc r{i%3}" data-topic="{esc(e["cat"])}" data-place="{esc(e["town"])}">
+<a href="{e["path"]}" class="story"><div class="frame">{event_photo(e,i>1)}</div>
+<div class="copy"><small>{esc(when)}{free}</small><h3>{esc(e["title"])}</h3>
+<span class="locale">{ic("pin","s16")}{esc(e["town"] or e["venue"] or "Southern Utah")}</span></div></a>
+{heart("event", e)}<span class="seam">{ART["line"]}</span></article>'''
+
+
 def page_home(S, evs, wk, trails, home_nws, spons=()):
     fri, sun = wk
     label = f"{fri:%b} {fri.day} to {sun.day}" if fri.month == sun.month else f"{fri:%b} {fri.day} to {sun:%b} {sun.day}"
     wkev = [e for e in evs if e["weekend"]]
-    feat_title, feat = ("This weekend", wkev) if wkev else ("Coming up", evs[:8])
-    cards = "".join(f'''<div class="card fc"><a href="{e["path"]}" aria-label="{esc(e["title"])}"><div class="img">{scene(e["scene"])}<span class="tag">{e["emoji"]} {esc(e["cat_label"])}</span></div>
-<div class="body"><h3>{esc(e["title"])}</h3><div class="meta">{esc(e["short"])} · {esc(e["place"])}</div><div class="row gap6">{tags(e)}</div></div></a>{heart("event", e)}</div>''' for e in feat[:10])
-    present = [c for c in D.CATS if c != "civic" and any(e["cat"] == c for e in evs)]
-    picks = "".join(f'<a class="cat" href="/events.html#cat={c}"><em>{D.CATS[c][1]}</em>{D.CATS[c][0]}</a>' for c in present)
-    picks += '<a class="cat" href="/hikes.html"><em>🥾</em>Hikes</a><a class="cat" href="/local.html"><em>🧡</em>Local</a>'
+    feat_title, feat = ("This weekend", wkev) if wkev else ("Coming up", evs[:80])
+    # Mix the first few picks to avoid a run of repeat performances.
+    # Every date stays in the full chronological calendar.
+    lead = []
+    for category in ("music", "theater-arts", "outdoors", "market", "sports"):
+        pick = next((e for e in feat if e["cat"] == category), None)
+        if pick:
+            lead.append(pick)
+    featured = (lead + [e for e in feat if e not in lead])[:80]
+    cards = ''.join(home_row(e, i) for i, e in enumerate(featured))
+    areas = sorted(set(e['town'] for e in featured if e['town']))
+    options = ''.join(f'<option>{esc(t)}</option>' for t in areas)
+    categories = [('', 'All'), ('music', 'Music'), ('outdoors', 'Outdoors'), ('market', 'Markets'), ('theater-arts', 'Arts')]
+    filters = ''.join(f'<button class="filter" data-pick="{c}" aria-pressed="{str(i == 0).lower()}">{ART["icons"][i]}<span>{name}</span>{ART["stroke"]}</button>' for i,(c,name) in enumerate(categories))
     near_sg = sorted([t for t in trails if HK.hav_mi((t["trailhead"]["lat"], t["trailhead"]["lon"]), HOME_POINT) < 30],
                      key=lambda t: (-t["quality"]["score"], t["name"]))
     tp = near_sg[0] if near_sg else (trails[0] if trails else None)
     trail = ""
     if tp:
-        trail = f'''<div class="section"><h2>Trail pick 🥾</h2><a href="/hikes.html">All {len(trails)} hikes</a></div>
+        trail = f'''<div class="section"><h2>Trail pick</h2><a href="/hikes.html">All {len(trails)} hikes</a></div>
 <a class="card trailpick" href="{tp["path"]}"><div class="thumb">{HK.route_svg(tp, 120, 90)}</div><div style="flex:1"><h3>{esc(tp["name"])}</h3><div class="small muted">{esc(tp["place"] or "Near " + tp["town"])} · {esc(tp["diff"])} · {tp["miles"]} mi{" (est.)" if tp["distance"]["status"] == "estimated" else ""}</div>
 <div class="small muted" style="margin-top:4px">{HP.climb_txt(tp)} climb, high minus low</div></div></a>'''
-    if evs:
-        main = f'''<div class="section"><h2>{feat_title}</h2><a href="/events.html#when=weekend">See all</a></div><div class="feat">{cards}</div>
-<div class="section"><h2>Quick picks</h2></div><div class="cats">{picks}</div>
-<a class="savedcard" href="/saved.html" data-saved-card hidden><div style="flex:1"><b data-saved-title>Your saved list</b><span data-saved-sub></span></div>{ic("chev")}</a>'''
-    else:
-        main = empty_block(*NO_EVENTS)
-    body = f'''{appbar()}<div class="hello"><p>Hey there! 👋</p><h1>This weekend in southern Utah</h1></div>
-<div class="loc"><div class="chips"><a class="chip" href="/events.html">All towns {ic("down", "s16")}</a><a class="chip soft" href="/events.html#when=weekend">{label}</a><a class="chip" href="/links.html">{ic("ig", "s16")} Link in bio</a></div></div>
-{SP.presented_by(spons, "home")}<div class="homewx">{nws_block("home", home_nws, "America/Denver", "St. George", *HOME_POINT, compact=True)}</div>
-{main}{trail}<div style="height:24px"></div>'''
+    main = f'''<section id="filters" aria-label="Categories">{filters}</section>
+<div class="feat">{cards}</div>
+<div hidden id="no-picks">No matches here. Try another town or <a class="ink" href="/events.html">browse all events</a>.</div>
+<div class="more"><a href="/events.html">All events</a><a href="/hikes.html">Hikes</a><a href="/links.html">Local links</a></div>''' if evs else empty_block(*NO_EVENTS)
+    when = label.replace(" to ", " – ") if wkev else "All dates"
+    body = f'''<div id="hero"><div class="skies">
+<img class="dayScene" src="/assets/desert/6.webp" alt=""><img class="nightScene" src="/assets/desert/7.webp" alt="">
+<div id="birds">{ART["flock"]}</div>{ART["dunes"]}</div>
+{appbar()}<div class="info"><h1>{feat_title}</h1><div class="meta">
+<a href="/events.html{'#when=weekend' if wkev else ''}">{when} {ic('down','s16')}</a>
+<span id="spark">{ART["point"]}</span>
+<label><select aria-label="Town" id="area"><option value="">All towns</option>{options}</select>{ic('down','s16')}</label>
+</div></div></div>{SP.presented_by(spons, "home")}
+{main}{trail}<div class="homewx">{nws_block("home", home_nws, "America/Denver", "St. George", *HOME_POINT, compact=True)}</div>'''
     return S.page("/", "Out N About Southern Utah", body, "Home", page_id="home")
 
 
@@ -141,13 +175,13 @@ def page_events(S, evs, today, spons=()):
             rows += f'<div class="grp micro muted" data-group="{e["date"]}">{esc(e["day"])}</div>'
             last = e["date"]
         rows += f'''<a class="ev" href="{e["path"]}" data-id="{e["id"]}" data-date="{e["date"]}" data-etown="{esc(e["town"])}" data-cat="{e["cat"]}" data-free="{int(e["free"])}" data-family="{int(e["family"])}" data-q="{esc((e["title"] + " " + e["place"]).lower())}">
-<div class="thumb">{scene(e["scene"])}</div><div class="evb"><div class="small ink" style="font-weight:700">{esc(e["time"])}{(" " + esc(e["zone"])) if e["zone"] else ""}</div><h3>{esc(e["title"])}</h3><div class="small muted">{esc(e["place"])}</div><div class="row gap6" style="margin-top:6px">{tags(e)}</div></div>{heart("event", e)}</a>'''
+<div class="thumb">{scene(e["scene"])}{event_photo(e)}</div><div class="evb"><div class="small ink" style="font-weight:700">{esc(e["time"])}{(" " + esc(e["zone"])) if e["zone"] else ""}</div><h3>{esc(e["title"])}</h3><div class="small muted">{esc(e["place"])}</div><div class="row gap6" style="margin-top:6px">{tags(e)}</div></div>{heart("event", e)}</a>'''
     listing = rows if evs else empty_block(*NO_EVENTS)
     sheet = f'''<div class="dim" id="dim" hidden></div>
 <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="s-title" hidden>
 <div class="sheetbody">
 <div class="grab"></div><div class="hero" id="s-hero"><button class="iconbtn glass" style="left:16px" data-close aria-label="Close">{ic("x")}</button><button class="iconbtn glass" style="right:16px" data-act="share" aria-label="Share">{ic("share")}</button><span class="tag" id="s-cat"></span></div>
-<div class="sb"><h1 id="s-title" style="font-size:26px;line-height:30px"></h1><div class="row gap6" id="s-tags" style="margin-top:8px"></div>
+<div class="sb"><a id="s-details" class="ink" href="#">Full event details {ic("chev","s16")}</a><h1 id="s-title" style="font-size:26px;line-height:30px"></h1><div class="row gap6" id="s-tags" style="margin-top:8px"></div>
 <div class="kv">{ic("cal")}<div><b id="s-day"></b><span id="s-range"></span></div></div><div class="divider"></div>
 <div class="kv">{ic("pin")}<div><b id="s-venue"></b><span id="s-town"></span></div></div>
 <div class="acts"><button class="act" data-act="save">{ic("heart")}<span>Save</span></button><button class="act" data-act="ics">{ic("calplus")}Calendar</button><a class="act" data-act="dir" target="_blank" rel="noopener">{ic("nav")}Directions</a><button class="act" data-act="share">{ic("share")}Share</button></div>
@@ -176,8 +210,8 @@ def page_event(S, e, img):
 <figure><img src="{e["path"]}story.png" alt="Instagram story image for {esc(e["title"])}" loading="lazy" width="1080" height="1920"><figcaption>Story 1080 x 1920</figcaption><a class="btn outline" href="{e["path"]}story.png" download="{e["slug"]}-story.png">{ic("dl")} Download</a></figure>
 <figure><img src="{e["path"]}post.png" alt="Instagram post image for {esc(e["title"])}" loading="lazy" width="1080" height="1350"><figcaption>Post 1080 x 1350</figcaption><a class="btn outline" href="{e["path"]}post.png" download="{e["slug"]}-post.png">{ic("dl")} Download</a></figure></div>'''
     sp = esc(json.dumps(save_payload("event", e)))
-    body = f'''<div class="hero tall">{scene(e["scene"])}{backbar(e["title"], share_url)}<span class="tag herotag">{e["emoji"]} {esc(e["cat_label"])}</span></div>
-<main class="sb"><h1 style="font-size:26px;line-height:30px">{esc(e["title"])}</h1><div class="row gap6" style="margin-top:8px">{tags(e)}</div>
+    body = f'''<div class="hero tall">{scene(e["scene"])}{event_photo(e,False)}{ART["dunes"]}{backbar(e["title"], share_url)}<span class="tag herotag">{e["emoji"]} {esc(e["cat_label"])}</span></div>
+<main class="sb"><div data-photo-editor="{esc(e["id"])}" hidden></div><h1 style="font-size:26px;line-height:30px">{esc(e["title"])}</h1><div class="row gap6" style="margin-top:8px">{tags(e)}</div>
 <div class="kv">{ic("cal")}<div><b>{esc(e["day_long"])}</b>{esc(e["range"])}</div></div><div class="divider"></div>
 <div class="kv">{ic("pin")}<div><b>{esc(e["venue"] or e["town"] or "Location not given")}</b>{esc(", ".join(x for x in (e["town"], e["state"]) if x))}{'<span class="locapprox" style="display:block;color:#9a5b00;font-weight:600">Location approximate: the listing only gives the town, so it is not pinned on the map. Check the original listing for the exact spot.</span>' if e["loc_q"] in ("town_only", "none") else ''}</div></div>
 <div class="acts"><button class="act" data-save="{sp}" aria-pressed="false">{ic("heart")}<span data-save-label>Save</span></button><button class="act" data-ics="{esc(json.dumps({"id": e["id"], "title": e["title"], "desc": e["desc"], "url": e["url"], "page": share_url, **e["ics"]}))}">{ic("calplus")}Calendar</button>
@@ -279,13 +313,14 @@ def page_map(S, trails, evs, bizs):
 
 def page_saved(S):
     body = f'''<div class="top"><div class="row between"><h1>Saved</h1><a class="iconbtn" href="/events.html" aria-label="Find more">{ic("plus")}</a></div></div>
-<div class="syncnote">{ic("heart")}<div><b>Saved on this phone.</b> No account needed. Email sync and the Thursday weekend picks come later.</div></div>
+<div class="syncnote">{ic("heart")}<div><b>Saved to your account.</b> <button class="ink" data-account>Manage account</button></div></div>
 <div class="section"><h2>Your badges</h2><span class="small muted" id="badgecount"></span></div><div class="badges" id="badges"></div>
 <div class="segtabs" role="tablist"><button data-list="want" class="on">Want to do <i data-n="want">0</i></button><button data-list="weekend">This weekend <i data-n="weekend">0</i></button><button data-list="done">Done <i data-n="done">0</i></button></div>
 <p class="small muted" style="text-align:center;margin:8px 20px 0">Move items between lists. Mark them done to earn badges.</p>
 <div id="savedlist" class="savedlist"></div>
 <div id="savedempty" hidden>{empty_block("Nothing here yet", "Tap the heart on any event or hike and it will wait for you here, even after you close the app.", ("Browse events", "/events.html"))}</div>'''
-    return S.page("/saved.html", "Saved", body, "Saved", page_id="saved")
+    gate = '<div class="empty" data-gate><h1>Sign in to save content</h1><button data-account class="btn primary">Sign in</button></div>'
+    return S.page("/saved.html", "Saved", gate + '<main data-member hidden>' + body + '</main>', "Saved", page_id="saved", noindex=True)
 
 
 def page_local(S, bizs, note):
@@ -337,7 +372,7 @@ def page_trails(S, trails):
 
 
 def page_offline(S):
-    body = f'{appbar()}' + empty_block("You're offline", "This page isn't saved on your phone yet. Pages you opened before still work, and your Saved list is always here.", ("Open Saved", "/saved.html"), emo="📵")
+    body = f'{appbar()}' + empty_block("You're offline", "This page isn't saved on your phone yet. Try again when you’re connected.", ("Home", "/"), emo="📵")
     return S.page("/offline.html", "Offline", body, "Home", page_id="offline", noindex=True)
 
 
@@ -415,7 +450,7 @@ def main():
         W("/local.html", page_local(S, bizs, bnote))
     W("/links.html", page_links(S, evs, pwa.qr_svg(S.url + "/")))
     W("/offline.html", page_offline(S))
-    pages = ["/", "/events.html", "/map.html", "/hikes.html", "/saved.html"] + ([] if a.public else ["/local.html"]) + ["/links.html"] + \
+    pages = ["/", "/events.html", "/map.html", "/hikes.html"] + ([] if a.public else ["/local.html"]) + ["/links.html"] + \
             [e["path"] for e in evs] + [t["path"] for t in trails]
     pwa.write_all(a.out, S, pages, demo=ui_demo)
     report = {"built_at": now.isoformat(timespec="seconds"), "site_url": S.url, "demo": ui_demo, "public": a.public, "events_file": events_path,

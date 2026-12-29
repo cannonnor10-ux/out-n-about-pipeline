@@ -43,6 +43,42 @@ def settle(pg, ms=600):
     pg.wait_for_timeout(ms)
 
 
+def mock_accounts(context):
+    """Exercise the account UI without signing in or writing to production."""
+    from urllib.parse import urlsplit, parse_qs
+    records = {}
+    uid = "00000000-0000-4000-8000-000000000001"
+    def service(route):
+        req = route.request
+        parsed = urlsplit(req.url)
+        path = parsed.path
+        response = {}
+        headers = {"Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET,POST,DELETE,OPTIONS",
+                   "Access-Control-Allow-Headers": "apikey,authorization,content-type,prefer"}
+        if req.method == "OPTIONS":
+            return route.fulfill(status=204, headers=headers)
+        if path == "/auth/v1/token":
+            response = dict(access_token="fixture", refresh_token="fixture", expires_at=int(time.time())+3600)
+        elif path == "/auth/v1/user":
+            response = dict(id=uid, email="member@example.invalid", email_confirmed_at="2026-01-01")
+        elif path == "/rest/v1/ona_saves":
+            assert req.headers.get("authorization") == "Bearer fixture"
+            if req.method == "POST":
+                row = req.post_data_json
+                assert row["owner_id"] == uid
+                records[row["item_key"]] = row
+            elif req.method == "DELETE":
+                records.pop(parse_qs(parsed.query)["item_key"][0][3:], None)
+            else:
+                response = list(records.values())
+        elif path.endswith("/ona_event_photos"):
+            response = []
+        elif path.endswith("/ona_photo_editor"):
+            response = False
+        route.fulfill(json=response, headers=headers)
+    context.route(re.compile(r"/(auth/v1/|rest/v1/(ona_|rpc/ona_photo_editor)|storage/v1/)"), service)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default="http://localhost:8090")
@@ -64,6 +100,7 @@ def main():
         br = p.chromium.launch(executable_path="/usr/bin/google-chrome")
         ctx = br.new_context(viewport=VP, device_scale_factor=2, timezone_id="America/Denver", locale="en-US",
                              is_mobile=True, has_touch=True, service_workers="allow")
+        mock_accounts(ctx)
         pg = ctx.new_page()
 
         # ---------- home
@@ -83,7 +120,15 @@ def main():
         # save the first featured event from home
         first = pg.locator(".feat .fc").first
         first_title = first.locator("h3").inner_text()
+        ok("guest has no Saved tab", pg.locator(".tabbar [data-member]").is_hidden())
         first.locator("[data-save]").click()
+        ok("guest heart opens sign-in", pg.locator("#auth-title").inner_text() == "Sign in to save content")
+        ok("guest heart saves nothing", pg.evaluate("Object.keys(ONA.load().items).length") == 0)
+        pg.fill(".authbox [name=email]", "member@example.invalid")
+        pg.fill(".authbox [name=password]", "test-fixture")
+        pg.click(".authbox [type=submit]")
+        pg.wait_for_selector("[data-saved-count]:visible")
+        ok("account has Saved tab", pg.locator(".tabbar [data-member]").is_visible())
         ok("saved count badge shows 1", pg.locator("[data-saved-count]").first.inner_text() == "1")
         pg.wait_for_timeout(300); shot(pg, "02-home-saved-card")
 
@@ -117,6 +162,7 @@ def main():
 
         # ---------- event detail
         watch(pg, "event"); pg.goto(B + cta.replace("#share", "")); settle(pg)
+        ok("ordinary account cannot edit photos", pg.locator("[data-photo-editor]").is_hidden())
         shot(pg, "05-event-detail")
         if PUB:
             ok("public build: event has no demo wording", not DEMO_RX.search(pg.inner_text("body")))
@@ -191,6 +237,7 @@ def main():
         ok("hike share url = Out N About page", tsu == site + al["u"], tsu)
         trail_name = pg.locator("main h1").inner_text()
         pg.locator('main button[data-save]').click()
+        pg.wait_for_selector('main button[data-save][aria-pressed=true]')
         est = next(h for h in idx if h["mk"] == "estimated")
         pg.goto(B + est["u"]); settle(pg, 800)
         ok("estimated hike labeled Estimated", pg.locator(".stats .est.estimated").count() >= 1)
@@ -276,9 +323,12 @@ def main():
         ok("saved list has home event + trail", first_title in titles and trail_name in titles, titles)
         shot(pg, "14-saved-want")
         pg.locator(f'#savedlist .ev:has(h3:text-is("{trail_name}")) [data-to="done"]').click()
+        pg.wait_for_selector('[data-n=done]:text-is("1")')
         pg.locator('#savedlist [data-to="weekend"]').first.click()
+        pg.wait_for_selector('[data-n=weekend]:text-is("1")')
         pg.reload(); settle(pg)
-        st = pg.evaluate("JSON.parse(localStorage.getItem('ona.saved.v2'))")
+        pg.wait_for_selector("main[data-member]:visible")
+        st = pg.evaluate("ONA.load()")
         lists = sorted(i["list"] for i in st["items"].values())
         ok("lists persist after reload", lists == ["done", "weekend"], lists)
         earned = pg.locator(".badgei.on").count()
@@ -289,10 +339,15 @@ def main():
         ok("weekend list has calendar button", pg.locator("#savedlist [data-ics]").count() >= 1)
         shot(pg, "16-saved-weekend")
 
+        pg.click("main [data-account]")
+        pg.click("[data-logout]")
+        ok("sign out hides saves and tab", pg.locator("[data-gate]").is_visible()
+           and pg.locator(".tabbar [data-member]").is_hidden() and pg.locator("#savedlist h3").count() == 0)
+
         # ---------- local + biz
         if PUB:
             pg.evaluate("""() => {
-              const st = JSON.parse(localStorage.getItem('ona.saved.v2'));
+              const st = {items:{}};
               st.items['biz:sample-coffee-co'] = {k:'biz:sample-coffee-co',type:'biz',title:'Sample Coffee Co.',sub:'Sample business',url:'/b/sample-coffee-co/',list:'weekend'};
               localStorage.setItem('ona.saved.v2', JSON.stringify(st));
             }""")

@@ -6,41 +6,33 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var PAGE = document.body.getAttribute("data-page");
   var DATA = (function () { var n = document.getElementById("ona-data"); return n ? JSON.parse(n.textContent) : null; })();
-  var KEY = "ona.saved.v2";
   var PUBLIC = document.body.getAttribute("data-public") === "1";
-
-  // ---------------- store ----------------
+  var members = window.members;
   function load() {
-    var st;
-    try { st = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { st = null; }
-    if (!st || typeof st !== "object") st = { items: {}, chk: {} };
-    st.items = st.items || {}; st.chk = st.chk || {};
-    try { // migrate the v1 prototype list
-      var v1 = JSON.parse(localStorage.getItem("ona.saved.v1") || "[]");
-      if (Array.isArray(v1) && v1.length) {
-        v1.forEach(function (s) { var k = "event:" + s.id; if (!st.items[k]) st.items[k] = { k: k, type: "event", title: s.title, sub: s.short + " · " + s.place, url: s.url, src: s.url, date: s.date, list: "want", added: s.saved_at }; });
-        localStorage.removeItem("ona.saved.v1"); save(st);
-      }
-    } catch (e) { /* ignore */ }
-    return st;
+    return {items:members.entries};
   }
-  function save(st) { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { toast("Could not save on this device"); } }
+  function persist(k, item, msg) {
+    members.write(k, item).then(function(){toast(msg);}).catch(function(){
+      toast("Change not saved. Check your connection and try again.");
+    });
+  }
   function items(st) {
     // Keep old saves on the device, but never show sample businesses on the public site.
     return Object.keys(st.items).map(function (k) { return st.items[k]; }).filter(function (i) { return !PUBLIC || i.type !== "biz"; });
   }
 
   function toggle(payload) {
-    var st = load(), k = payload.k;
-    if (st.items[k]) { delete st.items[k]; toast("Removed from Saved"); }
-    else { payload.list = "want"; payload.added = new Date().toISOString(); st.items[k] = payload; toast("Saved to Want to do"); }
-    save(st); paint();
+    var k=payload.k;
+    if (!members.require(function(){if(!load().items[k]) toggle(payload);})) return;
+    if (load().items[k]) persist(k,null,"Removed from Saved");
+    else persist(k,Object.assign({},payload,{list:"want",added:new Date().toISOString()}),"Saved to Want to do");
   }
-  function setList(k, list) {
-    var st = load(); if (!st.items[k]) return;
-    st.items[k].list = list; if (list === "done") st.items[k].done_at = new Date().toISOString();
-    save(st); paint();
-    toast(list === "done" ? "Nice! Marked done" : list === "weekend" ? "Moved to This weekend" : "Moved to Want to do");
+  function setList(k,list) {
+    if(!members.require()) return;
+    var entry=load().items[k]; if(!entry)return;
+    var item=Object.assign({},entry,{list:list});
+    if(list==="done")item.done_at=new Date().toISOString();
+    persist(k,item,list==="done"?"Marked done":list==="weekend"?"Moved to This weekend":"Moved to Want to do");
   }
 
   // ---------------- toast ----------------
@@ -67,7 +59,10 @@
         $("[data-saved-sub]", card).textContent = f.title + (all.length > 1 ? " + " + (all.length - 1) + " more" : "");
       }
     }
-    if (PAGE === "saved") renderSaved(st);
+    if (PAGE === "saved") {
+      renderSaved(st);
+      if(window.desertPhotos)window.desertPhotos.saved();
+    }
     if (PAGE === "events" && current) paintSheetSave();
   }
 
@@ -149,7 +144,9 @@
       var e = EV[id]; if (!e) return; current = e;
       $$("#s-hero svg.scene").forEach(function (n) { n.remove(); });
       $("#s-hero").insertAdjacentHTML("afterbegin", '<svg class="scene" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#sky-' + e.scene + '"/></svg>');
-      set("s-cat", e.emoji + " " + e.cat_label); set("s-title", e.title);
+      if(window.desertPhotos)window.desertPhotos.sheet(e);
+      $("#s-details").href=e.path;
+      set("s-cat", e.cat_label); set("s-title", e.title);
       var tg = (e.free ? '<span class="tag free">Free</span>' : "") + (e.family ? '<span class="tag fam">Family</span>' : "");
       $("#s-tags").innerHTML = tg; $("#s-tags").hidden = !tg;
       set("s-day", e.day_long); set("s-range", e.range); set("s-venue", e.venue || e.town || "Location not given");
@@ -176,7 +173,7 @@
       else if (a === "ics") ics(Object.assign({ id: current.id, title: current.title, desc: current.desc, url: current.url, page: location.origin + current.path }, current.ics));
     });
     dim.addEventListener("click", close);
-    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && current) close(); });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && current && !document.querySelector("dialog[open]")) close(); });
     window.addEventListener("resize", fitSheet);
     if (window.visualViewport) {
       window.visualViewport.addEventListener("resize", fitSheet);
@@ -262,10 +259,10 @@
     }).join("");
   }
   function initSaved() {
-    $$(".segtabs button").forEach(function (b) { b.addEventListener("click", function () { activeList = b.dataset.list; renderSaved(load()); }); });
+    $$(".segtabs button").forEach(function (b) { b.addEventListener("click", function () { activeList = b.dataset.list; paint(); }); });
     $("#savedlist").addEventListener("click", function (ev) {
       var m = ev.target.closest("[data-move]"); if (m) return setList(m.dataset.move, m.dataset.to);
-      var r = ev.target.closest("[data-remove]"); if (r) { var st = load(); delete st.items[r.dataset.remove]; save(st); paint(); toast("Removed"); }
+      var r = ev.target.closest("[data-remove]"); if (r) { if(members.require()) persist(r.dataset.remove,null,"Removed"); }
     });
     if (location.hash === "#weekend" || location.hash === "#done") activeList = location.hash.slice(1);
   }
@@ -273,11 +270,11 @@
   // ---------------- trail checklist ----------------
   function initChecklist() {
     var boxes = $$("[data-chk]"); if (!boxes.length) return;
-    var slug = boxes[0].dataset.chk, st = load(), on = st.chk[slug] || [];
+    var slug = boxes[0].dataset.chk, on = load().items["hike:"+slug]?.packing || [];
     function count() { var n = boxes.filter(function (b) { return b.checked; }).length; $("[data-chk-count]").textContent = n + " of " + boxes.length + " packed"; }
     boxes.forEach(function (b) {
       b.checked = on.indexOf(+b.value) >= 0;
-      b.addEventListener("change", function () { var s = load(); s.chk[slug] = boxes.filter(function (x) { return x.checked; }).map(function (x) { return +x.value; }); save(s); count(); });
+      b.addEventListener("change", function () { var k="hike:"+slug, e=load().items[k]; if(e) persist(k,Object.assign({},e,{packing:boxes.filter(x=>x.checked).map(x=>+x.value)}),"Packing list saved"); count(); });
     });
     count();
   }
@@ -348,7 +345,15 @@
 
   if (PAGE === "events" && DATA) initEvents();
   if (PAGE === "saved") initSaved();
-  if (PAGE === "trail") initChecklist();
+  if (PAGE === "trail" || PAGE === "hike") {
+    initChecklist();
+    document.addEventListener("ona-account",function(){
+      var boxes=$$("[data-chk]"); if(!boxes.length)return;
+      var on=load().items["hike:"+boxes[0].dataset.chk]?.packing||[];
+      boxes.forEach(b=>b.checked=on.includes(+b.value));
+      $("[data-chk-count]").textContent=boxes.filter(b=>b.checked).length+" of "+boxes.length+" packed";
+    });
+  }
   if (PAGE === "local") initLocal();
   initNws();
   initCount();

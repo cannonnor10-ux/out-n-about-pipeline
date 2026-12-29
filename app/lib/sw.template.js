@@ -13,6 +13,9 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return; // map tiles and NWS go straight to the network, never cached
+  // Never persist account data or replay stale photo metadata, even behind a same-origin proxy.
+  if (req.cache === "no-store" || req.headers.has("authorization") ||
+      /^\/(auth|rest|storage)\/v1\//.test(url.pathname)) return;
   if (url.pathname.startsWith("/tiles/") || req.headers.has("range")) return; // PMTiles range requests go straight to the network
   if (req.mode === "navigate") {
     // network first so new events show up, then the cached copy, then the offline page

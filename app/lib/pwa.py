@@ -53,7 +53,7 @@ def write_all(out, S, pages, demo):
                   {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
                   {"src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
         "shortcuts": [{"name": "This weekend", "url": "/events.html#when=weekend"}, {"name": "Hikes map", "url": "/map.html#hikes"},
-                      {"name": "Saved", "url": "/saved.html"}],
+                      {"name": "Events", "url": "/events.html"}],
     }
     json.dump(manifest, open(os.path.join(out, "manifest.webmanifest"), "w"), indent=1)
 
@@ -61,7 +61,7 @@ def write_all(out, S, pages, demo):
              "/manifest.webmanifest", "/favicon.ico", "/icons/icon-192.png", "/icons/apple-touch-icon.png"]
     for root, _, files in os.walk(os.path.join(out, "assets")):
         for f in files:
-            if f.endswith((".css", ".js", ".woff2", ".png")) and "images" not in root:
+            if f.endswith((".css", ".js", ".woff2", ".png", ".webp")) and "images" not in root:
                 shell.append("/" + os.path.relpath(os.path.join(root, f), out))
     h = hashlib.sha1()
     for p in sorted(shell):
