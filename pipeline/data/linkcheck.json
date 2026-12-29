@@ -49,6 +49,56 @@
   "checked_at": "2026-12-28T21:16:35+00:00",
   "cached": true
  },
+ "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-38/": {
+  "url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-38/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-38/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:33+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-39/": {
+  "url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-39/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-39/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:43+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-40/": {
+  "url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-40/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-40/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:53+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-41/": {
+  "url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-41/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-41/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:03+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/2027-cops-and-robbers-10k-5k-1k-2/": {
+  "url": "https://events.greaterzion.com/event/2027-cops-and-robbers-10k-5k-1k-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2027-cops-and-robbers-10k-5k-1k-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:13+00:00",
+  "cached": true
+ },
  "https://events.greaterzion.com/event/2027-cops-and-robbers-10k-5k-1k/": {
   "url": "https://events.greaterzion.com/event/2027-cops-and-robbers-10k-5k-1k/",
   "status": 200,
@@ -69,6 +119,26 @@
   "checked_at": "2026-12-28T21:16:38+00:00",
   "cached": true
  },
+ "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-3/": {
+  "url": "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-3/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-3/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:23+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-4/": {
+  "url": "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-4/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-4/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:33+00:00",
+  "cached": true
+ },
  "https://events.greaterzion.com/event/2027-crystal-festival-hurricane/": {
   "url": "https://events.greaterzion.com/event/2027-crystal-festival-hurricane/",
   "status": 200,
@@ -77,6 +147,16 @@
   "error": null,
   "method": "HEAD",
   "checked_at": "2026-12-28T21:16:38+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/2027-dixie-days-dash-2k-4k-2/": {
+  "url": "https://events.greaterzion.com/event/2027-dixie-days-dash-2k-4k-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2027-dixie-days-dash-2k-4k-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:43+00:00",
   "cached": true
  },
  "https://events.greaterzion.com/event/2027-dixie-days-dash-2k-4k/": {
@@ -89,6 +169,16 @@
   "checked_at": "2026-12-28T21:16:39+00:00",
   "cached": true
  },
+ "https://events.greaterzion.com/event/2027-dragons-tail-stair-climb-knights-quest-5k-1k-2/": {
+  "url": "https://events.greaterzion.com/event/2027-dragons-tail-stair-climb-knights-quest-5k-1k-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2027-dragons-tail-stair-climb-knights-quest-5k-1k-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:52+00:00",
+  "cached": true
+ },
  "https://events.greaterzion.com/event/2027-dragons-tail-stair-climb-knights-quest-5k-1k/": {
   "url": "https://events.greaterzion.com/event/2027-dragons-tail-stair-climb-knights-quest-5k-1k/",
   "status": 200,
@@ -97,6 +187,16 @@
   "error": null,
   "method": "HEAD",
   "checked_at": "2026-12-28T21:16:40+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/2027-fire-hose-frenzy-5k-1k-2/": {
+  "url": "https://events.greaterzion.com/event/2027-fire-hose-frenzy-5k-1k-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2027-fire-hose-frenzy-5k-1k-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:03+00:00",
   "cached": true
  },
  "https://events.greaterzion.com/event/2027-fire-hose-frenzy-5k-1k/": {
@@ -109,6 +209,16 @@
   "checked_at": "2026-12-28T21:16:42+00:00",
   "cached": true
  },
+ "https://events.greaterzion.com/event/2027-sun-marathon-2/": {
+  "url": "https://events.greaterzion.com/event/2027-sun-marathon-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2027-sun-marathon-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:13+00:00",
+  "cached": true
+ },
  "https://events.greaterzion.com/event/2027-sun-marathon/": {
   "url": "https://events.greaterzion.com/event/2027-sun-marathon/",
   "status": 200,
@@ -117,6 +227,16 @@
   "error": null,
   "method": "HEAD",
   "checked_at": "2026-12-28T21:16:42+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/2027-uncle-sam-4k-8k-2/": {
+  "url": "https://events.greaterzion.com/event/2027-uncle-sam-4k-8k-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2027-uncle-sam-4k-8k-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:23+00:00",
   "cached": true
  },
  "https://events.greaterzion.com/event/2027-uncle-sam-4k-8k/": {
@@ -129,6 +249,16 @@
   "checked_at": "2026-12-28T21:16:43+00:00",
   "cached": true
  },
+ "https://events.greaterzion.com/event/2027-virgin-river-half-marathon-10k-5k-fun-run-2/": {
+  "url": "https://events.greaterzion.com/event/2027-virgin-river-half-marathon-10k-5k-fun-run-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/2027-virgin-river-half-marathon-10k-5k-fun-run-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:33+00:00",
+  "cached": true
+ },
  "https://events.greaterzion.com/event/2027-virgin-river-half-marathon-10k-5k-fun-run/": {
   "url": "https://events.greaterzion.com/event/2027-virgin-river-half-marathon-10k-5k-fun-run/",
   "status": 200,
@@ -139,6 +269,96 @@
   "checked_at": "2026-12-28T21:16:44+00:00",
   "cached": true
  },
+ "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins-2/": {
+  "url": "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:43+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins/": {
+  "url": "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:53+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/brian-regan-2/": {
+  "url": "https://events.greaterzion.com/event/brian-regan-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/brian-regan-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:02+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/brian-regan-3/": {
+  "url": "https://events.greaterzion.com/event/brian-regan-3/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/brian-regan-3/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:12+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/brian-regan-4/": {
+  "url": "https://events.greaterzion.com/event/brian-regan-4/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/brian-regan-4/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:23+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/brian-regan-5/": {
+  "url": "https://events.greaterzion.com/event/brian-regan-5/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/brian-regan-5/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:32+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/brian-regan-6/": {
+  "url": "https://events.greaterzion.com/event/brian-regan-6/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/brian-regan-6/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:43+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/brian-regan/": {
+  "url": "https://events.greaterzion.com/event/brian-regan/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/brian-regan/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:52+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/carlos-y-charlos-2/": {
+  "url": "https://events.greaterzion.com/event/carlos-y-charlos-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/carlos-y-charlos-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:39:02+00:00",
+  "cached": true
+ },
  "https://events.greaterzion.com/event/carlos-y-charlos/": {
   "url": "https://events.greaterzion.com/event/carlos-y-charlos/",
   "status": 200,
@@ -147,6 +367,16 @@
   "error": null,
   "method": "HEAD",
   "checked_at": "2026-12-28T21:16:45+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/cho-liang-lin-plays-brahms-2/": {
+  "url": "https://events.greaterzion.com/event/cho-liang-lin-plays-brahms-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/cho-liang-lin-plays-brahms-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:39:12+00:00",
   "cached": true
  },
  "https://events.greaterzion.com/event/cho-liang-lin-plays-brahms/": {
@@ -199,14 +429,204 @@
   "checked_at": "2026-12-28T21:16:50+00:00",
   "cached": true
  },
- "https://events.greaterzion.com/event/landscape-holds-memory-29/": {
-  "url": "https://events.greaterzion.com/event/landscape-holds-memory-29/",
+ "https://events.greaterzion.com/event/christmas-on-the-farm-2026-29/": {
+  "url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-29/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/landscape-holds-memory-29/",
+  "final_url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-29/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T21:16:51+00:00",
+  "checked_at": "2026-12-28T23:39:22+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/christmas-on-the-farm-2026-30/": {
+  "url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-30/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-30/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:39:33+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/christmas-on-the-farm-2026-31/": {
+  "url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-31/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-31/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:39:42+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/clint-black-2/": {
+  "url": "https://events.greaterzion.com/event/clint-black-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/clint-black-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:39:53+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/clint-black/": {
+  "url": "https://events.greaterzion.com/event/clint-black/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/clint-black/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:02+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/craig-morgan/": {
+  "url": "https://events.greaterzion.com/event/craig-morgan/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/craig-morgan/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:13+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/david-foster-katharine-mcphee-2/": {
+  "url": "https://events.greaterzion.com/event/david-foster-katharine-mcphee-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/david-foster-katharine-mcphee-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:23+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/david-foster-katharine-mcphee/": {
+  "url": "https://events.greaterzion.com/event/david-foster-katharine-mcphee/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/david-foster-katharine-mcphee/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:32+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-10/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-10/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-10/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:42+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-11/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-11/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-11/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:53+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-12/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-12/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-12/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:03+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-13/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-13/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-13/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:12+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-14/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-14/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-14/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:22+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-15/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-15/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-15/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:32+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-16/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-16/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-16/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:42+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-17/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-17/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-17/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:53+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-18/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-18/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-18/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:42:03+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-19/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-19/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-19/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:42:12+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-2/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-2/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-2/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:42:22+00:00",
+  "cached": true
+ },
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-20/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-20/",
+  "status": 200,
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-20/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:42:33+00:00",
   "cached": true
  },
  "https://events.greaterzion.com/event/landscape-holds-memory-30/": {
@@ -917,6 +1337,36 @@
   "error": null,
   "method": "HEAD",
   "checked_at": "2026-12-28T21:23:33+00:00",
+  "cached": true
+ },
+ "https://hurricane.utah.gov/calendar.aspx?EID=1373": {
+  "url": "https://hurricane.utah.gov/calendar.aspx?EID=1373",
+  "status": 200,
+  "final_url": "https://hurricane.utah.gov/calendar.aspx?EID=1373",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:33+00:00",
+  "cached": true
+ },
+ "https://hurricane.utah.gov/calendar.aspx?EID=1374": {
+  "url": "https://hurricane.utah.gov/calendar.aspx?EID=1374",
+  "status": 200,
+  "final_url": "https://hurricane.utah.gov/calendar.aspx?EID=1374",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:43+00:00",
+  "cached": true
+ },
+ "https://hurricane.utah.gov/calendar.aspx?EID=935": {
+  "url": "https://hurricane.utah.gov/calendar.aspx?EID=935",
+  "status": 200,
+  "final_url": "https://hurricane.utah.gov/calendar.aspx?EID=935",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:52+00:00",
   "cached": true
  },
  "https://hvchamber.com/event/the-redeemer-music-on-the-life-of-jesus-the-christ-at-tuacahn/": {
@@ -1899,6 +2349,436 @@
   "checked_at": "2026-12-28T21:23:33+00:00",
   "cached": true
  },
+ "https://washco.libcal.com/event/17409688": {
+  "url": "https://washco.libcal.com/event/17409688",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17409688",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:33+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17448937": {
+  "url": "https://washco.libcal.com/event/17448937",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17448937",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:42+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17448938": {
+  "url": "https://washco.libcal.com/event/17448938",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17448938",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:52+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17448973": {
+  "url": "https://washco.libcal.com/event/17448973",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17448973",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:02+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17462244": {
+  "url": "https://washco.libcal.com/event/17462244",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17462244",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:12+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17462495": {
+  "url": "https://washco.libcal.com/event/17462495",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17462495",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:22+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17462807": {
+  "url": "https://washco.libcal.com/event/17462807",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17462807",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:32+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463182": {
+  "url": "https://washco.libcal.com/event/17463182",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463182",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:42+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463183": {
+  "url": "https://washco.libcal.com/event/17463183",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463183",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:52+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463184": {
+  "url": "https://washco.libcal.com/event/17463184",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463184",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:02+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463185": {
+  "url": "https://washco.libcal.com/event/17463185",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463185",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:12+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463186": {
+  "url": "https://washco.libcal.com/event/17463186",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463186",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:22+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463187": {
+  "url": "https://washco.libcal.com/event/17463187",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463187",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:32+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463267": {
+  "url": "https://washco.libcal.com/event/17463267",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463267",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:42+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463268": {
+  "url": "https://washco.libcal.com/event/17463268",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463268",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:52+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463269": {
+  "url": "https://washco.libcal.com/event/17463269",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463269",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:02+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463270": {
+  "url": "https://washco.libcal.com/event/17463270",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463270",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:12+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463271": {
+  "url": "https://washco.libcal.com/event/17463271",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463271",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:22+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463272": {
+  "url": "https://washco.libcal.com/event/17463272",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463272",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:32+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463273": {
+  "url": "https://washco.libcal.com/event/17463273",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463273",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:42+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463274": {
+  "url": "https://washco.libcal.com/event/17463274",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463274",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:38:52+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463275": {
+  "url": "https://washco.libcal.com/event/17463275",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463275",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:39:02+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463276": {
+  "url": "https://washco.libcal.com/event/17463276",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463276",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:39:12+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463277": {
+  "url": "https://washco.libcal.com/event/17463277",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463277",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:39:22+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463278": {
+  "url": "https://washco.libcal.com/event/17463278",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463278",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:39:32+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463279": {
+  "url": "https://washco.libcal.com/event/17463279",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463279",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:39:42+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463280": {
+  "url": "https://washco.libcal.com/event/17463280",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463280",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:39:52+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463281": {
+  "url": "https://washco.libcal.com/event/17463281",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463281",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:02+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463282": {
+  "url": "https://washco.libcal.com/event/17463282",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463282",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:12+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463283": {
+  "url": "https://washco.libcal.com/event/17463283",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463283",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:22+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463284": {
+  "url": "https://washco.libcal.com/event/17463284",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463284",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:32+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463285": {
+  "url": "https://washco.libcal.com/event/17463285",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463285",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:42+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463286": {
+  "url": "https://washco.libcal.com/event/17463286",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463286",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:40:52+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463287": {
+  "url": "https://washco.libcal.com/event/17463287",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463287",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:02+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463288": {
+  "url": "https://washco.libcal.com/event/17463288",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463288",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:12+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463289": {
+  "url": "https://washco.libcal.com/event/17463289",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463289",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:22+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463753": {
+  "url": "https://washco.libcal.com/event/17463753",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463753",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:32+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463776": {
+  "url": "https://washco.libcal.com/event/17463776",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463776",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:42+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463792": {
+  "url": "https://washco.libcal.com/event/17463792",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463792",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:41:52+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463807": {
+  "url": "https://washco.libcal.com/event/17463807",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463807",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:42:02+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463920": {
+  "url": "https://washco.libcal.com/event/17463920",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463920",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:42:12+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17463921": {
+  "url": "https://washco.libcal.com/event/17463921",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17463921",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:42:22+00:00",
+  "cached": true
+ },
+ "https://washco.libcal.com/event/17464027": {
+  "url": "https://washco.libcal.com/event/17464027",
+  "status": 200,
+  "final_url": "https://washco.libcal.com/event/17464027",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:42:32+00:00",
+  "cached": true
+ },
  "https://washingtonutah.gov/tex/page.php?category=info&section=calendar&page=datedetails&date=01/05/2027": {
   "url": "https://washingtonutah.gov/tex/page.php?category=info&section=calendar&page=datedetails&date=01/05/2027",
   "status": 200,
@@ -2507,6 +3387,146 @@
   "error": null,
   "method": "HEAD",
   "checked_at": "2026-12-28T21:23:34+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/passholder-appreciation-day-april-28th/": {
+  "url": "https://www.brianhead.com/event/passholder-appreciation-day-april-28th/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/passholder-appreciation-day-april-28th/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:33+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/passholder-appreciation-day-february-24th/": {
+  "url": "https://www.brianhead.com/event/passholder-appreciation-day-february-24th/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/passholder-appreciation-day-february-24th/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:43+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/passholder-appreciation-day-january-27/": {
+  "url": "https://www.brianhead.com/event/passholder-appreciation-day-january-27/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/passholder-appreciation-day-january-27/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:35:53+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/passholder-appreciation-day-march-31st/": {
+  "url": "https://www.brianhead.com/event/passholder-appreciation-day-march-31st/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/passholder-appreciation-day-march-31st/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:03+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/pond-skim/": {
+  "url": "https://www.brianhead.com/event/pond-skim/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/pond-skim/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:13+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/ski-with-a-ranger-april/": {
+  "url": "https://www.brianhead.com/event/ski-with-a-ranger-april/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/ski-with-a-ranger-april/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:23+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/ski-with-a-ranger-february/": {
+  "url": "https://www.brianhead.com/event/ski-with-a-ranger-february/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/ski-with-a-ranger-february/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:33+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/ski-with-a-ranger-january/": {
+  "url": "https://www.brianhead.com/event/ski-with-a-ranger-january/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/ski-with-a-ranger-january/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:42+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/ski-with-a-ranger-march/": {
+  "url": "https://www.brianhead.com/event/ski-with-a-ranger-march/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/ski-with-a-ranger-march/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:36:53+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/st-patricks-day-party-4/": {
+  "url": "https://www.brianhead.com/event/st-patricks-day-party-4/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/st-patricks-day-party-4/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:03+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/themed-night-skiing-april/": {
+  "url": "https://www.brianhead.com/event/themed-night-skiing-april/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/themed-night-skiing-april/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:13+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/themed-night-skiing-february/": {
+  "url": "https://www.brianhead.com/event/themed-night-skiing-february/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/themed-night-skiing-february/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:23+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/themed-night-skiing-january/": {
+  "url": "https://www.brianhead.com/event/themed-night-skiing-january/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/themed-night-skiing-january/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:33+00:00",
+  "cached": true
+ },
+ "https://www.brianhead.com/event/themed-night-skiing-march/": {
+  "url": "https://www.brianhead.com/event/themed-night-skiing-march/",
+  "status": 200,
+  "final_url": "https://www.brianhead.com/event/themed-night-skiing-march/",
+  "ok": true,
+  "error": null,
+  "method": "HEAD",
+  "checked_at": "2026-12-28T23:37:43+00:00",
   "cached": true
  },
  "https://www.cedarcityut.gov/calendar.aspx?EID=4340": {
@@ -3889,16 +4909,6 @@
   "checked_at": "2026-12-28T21:19:20+00:00",
   "cached": true
  },
- "https://www.springdale.utah.gov/calendar.aspx?EID=6322": {
-  "url": "https://www.springdale.utah.gov/calendar.aspx?EID=6322",
-  "status": 200,
-  "final_url": "https://www.springdale.utah.gov/calendar.aspx?EID=6322",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T21:19:30+00:00",
-  "cached": true
- },
  "https://www.springdale.utah.gov/calendar.aspx?EID=6323": {
   "url": "https://www.springdale.utah.gov/calendar.aspx?EID=6323",
   "status": 200,
@@ -4069,419 +5079,392 @@
   "checked_at": "2026-12-28T21:22:20+00:00",
   "cached": true
  },
- "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-38/": {
-  "url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-38/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-21/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-21/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-38/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-21/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:33+00:00"
+  "checked_at": "2026-12-29T03:53:01+00:00"
  },
- "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-39/": {
-  "url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-39/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-22/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-22/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-39/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-22/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:43+00:00"
+  "checked_at": "2026-12-29T03:53:11+00:00"
  },
- "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-40/": {
-  "url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-40/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-23/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-23/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-40/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-23/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:53+00:00"
+  "checked_at": "2026-12-29T03:53:21+00:00"
  },
- "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-41/": {
-  "url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-41/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-24/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-24/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2026-holiday-lights-at-red-hills-desert-garden-41/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-24/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:03+00:00"
+  "checked_at": "2026-12-29T03:53:31+00:00"
  },
- "https://events.greaterzion.com/event/2027-cops-and-robbers-10k-5k-1k-2/": {
-  "url": "https://events.greaterzion.com/event/2027-cops-and-robbers-10k-5k-1k-2/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-25/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-25/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2027-cops-and-robbers-10k-5k-1k-2/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-25/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:13+00:00"
+  "checked_at": "2026-12-29T03:53:41+00:00"
  },
- "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-3/": {
-  "url": "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-3/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-26/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-26/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-3/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-26/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:23+00:00"
+  "checked_at": "2026-12-29T03:53:51+00:00"
  },
- "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-4/": {
-  "url": "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-4/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-27/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-27/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2027-crystal-festival-hurricane-4/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-27/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:33+00:00"
+  "checked_at": "2026-12-29T03:54:01+00:00"
  },
- "https://events.greaterzion.com/event/2027-dixie-days-dash-2k-4k-2/": {
-  "url": "https://events.greaterzion.com/event/2027-dixie-days-dash-2k-4k-2/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-28/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-28/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2027-dixie-days-dash-2k-4k-2/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-28/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:43+00:00"
+  "checked_at": "2026-12-29T03:54:11+00:00"
  },
- "https://events.greaterzion.com/event/2027-dragons-tail-stair-climb-knights-quest-5k-1k-2/": {
-  "url": "https://events.greaterzion.com/event/2027-dragons-tail-stair-climb-knights-quest-5k-1k-2/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-29/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-29/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2027-dragons-tail-stair-climb-knights-quest-5k-1k-2/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-29/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:52+00:00"
+  "checked_at": "2026-12-29T03:54:21+00:00"
  },
- "https://events.greaterzion.com/event/2027-fire-hose-frenzy-5k-1k-2/": {
-  "url": "https://events.greaterzion.com/event/2027-fire-hose-frenzy-5k-1k-2/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-3/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-3/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2027-fire-hose-frenzy-5k-1k-2/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-3/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:03+00:00"
+  "checked_at": "2026-12-29T03:54:31+00:00"
  },
- "https://events.greaterzion.com/event/2027-sun-marathon-2/": {
-  "url": "https://events.greaterzion.com/event/2027-sun-marathon-2/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-30/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-30/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2027-sun-marathon-2/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-30/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:13+00:00"
+  "checked_at": "2026-12-29T03:54:41+00:00"
  },
- "https://events.greaterzion.com/event/2027-uncle-sam-4k-8k-2/": {
-  "url": "https://events.greaterzion.com/event/2027-uncle-sam-4k-8k-2/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-31/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-31/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2027-uncle-sam-4k-8k-2/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-31/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:23+00:00"
+  "checked_at": "2026-12-29T03:54:51+00:00"
  },
- "https://events.greaterzion.com/event/2027-virgin-river-half-marathon-10k-5k-fun-run-2/": {
-  "url": "https://events.greaterzion.com/event/2027-virgin-river-half-marathon-10k-5k-fun-run-2/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-32/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-32/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/2027-virgin-river-half-marathon-10k-5k-fun-run-2/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-32/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:33+00:00"
+  "checked_at": "2026-12-29T03:55:01+00:00"
  },
- "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins-2/": {
-  "url": "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins-2/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-33/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-33/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins-2/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-33/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:43+00:00"
+  "checked_at": "2026-12-29T03:55:11+00:00"
  },
- "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins/": {
-  "url": "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-34/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-34/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/ben-rector-friends-with-jon-mclaughlin-and-josh-jenkins/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-34/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:53+00:00"
+  "checked_at": "2026-12-29T03:55:21+00:00"
  },
- "https://events.greaterzion.com/event/brian-regan-2/": {
-  "url": "https://events.greaterzion.com/event/brian-regan-2/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-35/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-35/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/brian-regan-2/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-35/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:02+00:00"
+  "checked_at": "2026-12-29T03:55:31+00:00"
  },
- "https://events.greaterzion.com/event/brian-regan-3/": {
-  "url": "https://events.greaterzion.com/event/brian-regan-3/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-36/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-36/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/brian-regan-3/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-36/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:12+00:00"
+  "checked_at": "2026-12-29T03:55:41+00:00"
  },
- "https://events.greaterzion.com/event/brian-regan-4/": {
-  "url": "https://events.greaterzion.com/event/brian-regan-4/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-4/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-4/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/brian-regan-4/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-4/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:23+00:00"
+  "checked_at": "2026-12-29T03:55:51+00:00"
  },
- "https://events.greaterzion.com/event/brian-regan-5/": {
-  "url": "https://events.greaterzion.com/event/brian-regan-5/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-5/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-5/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/brian-regan-5/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-5/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:32+00:00"
+  "checked_at": "2026-12-29T03:56:01+00:00"
  },
- "https://events.greaterzion.com/event/brian-regan-6/": {
-  "url": "https://events.greaterzion.com/event/brian-regan-6/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-6/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-6/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/brian-regan-6/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-6/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:43+00:00"
+  "checked_at": "2026-12-29T03:56:11+00:00"
  },
- "https://events.greaterzion.com/event/brian-regan/": {
-  "url": "https://events.greaterzion.com/event/brian-regan/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-7/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-7/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/brian-regan/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-7/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:52+00:00"
+  "checked_at": "2026-12-29T03:56:21+00:00"
  },
- "https://events.greaterzion.com/event/carlos-y-charlos-2/": {
-  "url": "https://events.greaterzion.com/event/carlos-y-charlos-2/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-8/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-8/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/carlos-y-charlos-2/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-8/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:02+00:00"
+  "checked_at": "2026-12-29T03:56:31+00:00"
  },
- "https://events.greaterzion.com/event/cho-liang-lin-plays-brahms-2/": {
-  "url": "https://events.greaterzion.com/event/cho-liang-lin-plays-brahms-2/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit-9/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-9/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/cho-liang-lin-plays-brahms-2/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-9/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:12+00:00"
+  "checked_at": "2026-12-29T03:56:41+00:00"
  },
- "https://events.greaterzion.com/event/christmas-on-the-farm-2026-29/": {
-  "url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-29/",
+ "https://events.greaterzion.com/event/explosion-of-color-exhibit/": {
+  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-29/",
+  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:22+00:00"
+  "checked_at": "2026-12-29T03:56:51+00:00"
  },
- "https://events.greaterzion.com/event/christmas-on-the-farm-2026-30/": {
-  "url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-30/",
+ "https://events.greaterzion.com/event/fire-on-high-2/": {
+  "url": "https://events.greaterzion.com/event/fire-on-high-2/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-30/",
+  "final_url": "https://events.greaterzion.com/event/fire-on-high-2/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:33+00:00"
+  "checked_at": "2026-12-29T03:57:01+00:00"
  },
- "https://events.greaterzion.com/event/christmas-on-the-farm-2026-31/": {
-  "url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-31/",
+ "https://events.greaterzion.com/event/fire-on-high/": {
+  "url": "https://events.greaterzion.com/event/fire-on-high/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/christmas-on-the-farm-2026-31/",
+  "final_url": "https://events.greaterzion.com/event/fire-on-high/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:42+00:00"
+  "checked_at": "2026-12-29T03:57:11+00:00"
  },
- "https://events.greaterzion.com/event/clint-black-2/": {
-  "url": "https://events.greaterzion.com/event/clint-black-2/",
+ "https://events.greaterzion.com/event/foreigner-2/": {
+  "url": "https://events.greaterzion.com/event/foreigner-2/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/clint-black-2/",
+  "final_url": "https://events.greaterzion.com/event/foreigner-2/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:53+00:00"
+  "checked_at": "2026-12-29T03:57:21+00:00"
  },
- "https://events.greaterzion.com/event/clint-black/": {
-  "url": "https://events.greaterzion.com/event/clint-black/",
+ "https://events.greaterzion.com/event/foreigner/": {
+  "url": "https://events.greaterzion.com/event/foreigner/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/clint-black/",
+  "final_url": "https://events.greaterzion.com/event/foreigner/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:02+00:00"
+  "checked_at": "2026-12-29T03:57:31+00:00"
  },
- "https://events.greaterzion.com/event/craig-morgan/": {
-  "url": "https://events.greaterzion.com/event/craig-morgan/",
+ "https://events.greaterzion.com/event/gin-blossoms-vertical-horizon-2/": {
+  "url": "https://events.greaterzion.com/event/gin-blossoms-vertical-horizon-2/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/craig-morgan/",
+  "final_url": "https://events.greaterzion.com/event/gin-blossoms-vertical-horizon-2/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:13+00:00"
+  "checked_at": "2026-12-29T03:57:41+00:00"
  },
- "https://events.greaterzion.com/event/david-foster-katharine-mcphee-2/": {
-  "url": "https://events.greaterzion.com/event/david-foster-katharine-mcphee-2/",
+ "https://events.greaterzion.com/event/gin-blossoms-vertical-horizon/": {
+  "url": "https://events.greaterzion.com/event/gin-blossoms-vertical-horizon/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/david-foster-katharine-mcphee-2/",
+  "final_url": "https://events.greaterzion.com/event/gin-blossoms-vertical-horizon/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:23+00:00"
+  "checked_at": "2026-12-29T03:57:51+00:00"
  },
- "https://events.greaterzion.com/event/david-foster-katharine-mcphee/": {
-  "url": "https://events.greaterzion.com/event/david-foster-katharine-mcphee/",
+ "https://events.greaterzion.com/event/jenny-oaks-baker-the-redeemer-music-on-the-life-of-jesus-the-christ-2/": {
+  "url": "https://events.greaterzion.com/event/jenny-oaks-baker-the-redeemer-music-on-the-life-of-jesus-the-christ-2/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/david-foster-katharine-mcphee/",
+  "final_url": "https://events.greaterzion.com/event/jenny-oaks-baker-the-redeemer-music-on-the-life-of-jesus-the-christ-2/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:32+00:00"
+  "checked_at": "2026-12-29T03:58:01+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-10/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-10/",
+ "https://events.greaterzion.com/event/jenny-oaks-baker-the-redeemer-music-on-the-life-of-jesus-the-christ/": {
+  "url": "https://events.greaterzion.com/event/jenny-oaks-baker-the-redeemer-music-on-the-life-of-jesus-the-christ/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-10/",
+  "final_url": "https://events.greaterzion.com/event/jenny-oaks-baker-the-redeemer-music-on-the-life-of-jesus-the-christ/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:42+00:00"
+  "checked_at": "2026-12-29T03:58:11+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-11/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-11/",
+ "https://events.greaterzion.com/event/kings-crown-collectables-card-show/": {
+  "url": "https://events.greaterzion.com/event/kings-crown-collectables-card-show/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-11/",
+  "final_url": "https://events.greaterzion.com/event/kings-crown-collectables-card-show/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:53+00:00"
+  "checked_at": "2026-12-29T03:58:21+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-12/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-12/",
+ "https://events.greaterzion.com/event/landscape-holds-memory-39/": {
+  "url": "https://events.greaterzion.com/event/landscape-holds-memory-39/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-12/",
+  "final_url": "https://events.greaterzion.com/event/landscape-holds-memory-39/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:03+00:00"
+  "checked_at": "2026-12-29T03:58:31+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-13/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-13/",
+ "https://events.greaterzion.com/event/landscape-holds-memory-40/": {
+  "url": "https://events.greaterzion.com/event/landscape-holds-memory-40/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-13/",
+  "final_url": "https://events.greaterzion.com/event/landscape-holds-memory-40/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:12+00:00"
+  "checked_at": "2026-12-29T03:58:41+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-14/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-14/",
+ "https://events.greaterzion.com/event/landscape-holds-memory-41/": {
+  "url": "https://events.greaterzion.com/event/landscape-holds-memory-41/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-14/",
+  "final_url": "https://events.greaterzion.com/event/landscape-holds-memory-41/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:22+00:00"
+  "checked_at": "2026-12-29T03:58:51+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-15/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-15/",
+ "https://events.greaterzion.com/event/landscape-holds-memory-42/": {
+  "url": "https://events.greaterzion.com/event/landscape-holds-memory-42/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-15/",
+  "final_url": "https://events.greaterzion.com/event/landscape-holds-memory-42/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:32+00:00"
+  "checked_at": "2026-12-29T03:59:01+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-16/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-16/",
+ "https://events.greaterzion.com/event/landscape-holds-memory-43/": {
+  "url": "https://events.greaterzion.com/event/landscape-holds-memory-43/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-16/",
+  "final_url": "https://events.greaterzion.com/event/landscape-holds-memory-43/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:42+00:00"
+  "checked_at": "2026-12-29T03:59:11+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-17/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-17/",
+ "https://events.greaterzion.com/event/landscape-holds-memory-44/": {
+  "url": "https://events.greaterzion.com/event/landscape-holds-memory-44/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-17/",
+  "final_url": "https://events.greaterzion.com/event/landscape-holds-memory-44/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:53+00:00"
+  "checked_at": "2026-12-29T03:59:21+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-18/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-18/",
+ "https://events.greaterzion.com/event/landscape-holds-memory-45/": {
+  "url": "https://events.greaterzion.com/event/landscape-holds-memory-45/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-18/",
+  "final_url": "https://events.greaterzion.com/event/landscape-holds-memory-45/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:42:03+00:00"
+  "checked_at": "2026-12-29T03:59:31+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-19/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-19/",
+ "https://events.greaterzion.com/event/landscape-holds-memory-46/": {
+  "url": "https://events.greaterzion.com/event/landscape-holds-memory-46/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-19/",
+  "final_url": "https://events.greaterzion.com/event/landscape-holds-memory-46/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:42:12+00:00"
+  "checked_at": "2026-12-29T03:59:41+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-2/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-2/",
+ "https://events.greaterzion.com/event/nic-chamberlain-presents-the-ultimate-80s-party-2/": {
+  "url": "https://events.greaterzion.com/event/nic-chamberlain-presents-the-ultimate-80s-party-2/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-2/",
+  "final_url": "https://events.greaterzion.com/event/nic-chamberlain-presents-the-ultimate-80s-party-2/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:42:22+00:00"
+  "checked_at": "2026-12-29T03:59:51+00:00"
  },
- "https://events.greaterzion.com/event/explosion-of-color-exhibit-20/": {
-  "url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-20/",
+ "https://events.greaterzion.com/event/nic-chamberlain-presents-the-ultimate-80s-party-3/": {
+  "url": "https://events.greaterzion.com/event/nic-chamberlain-presents-the-ultimate-80s-party-3/",
   "status": 200,
-  "final_url": "https://events.greaterzion.com/event/explosion-of-color-exhibit-20/",
+  "final_url": "https://events.greaterzion.com/event/nic-chamberlain-presents-the-ultimate-80s-party-3/",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:42:33+00:00"
- },
- "https://hurricane.utah.gov/calendar.aspx?EID=1373": {
-  "url": "https://hurricane.utah.gov/calendar.aspx?EID=1373",
-  "status": 200,
-  "final_url": "https://hurricane.utah.gov/calendar.aspx?EID=1373",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:33+00:00"
- },
- "https://hurricane.utah.gov/calendar.aspx?EID=1374": {
-  "url": "https://hurricane.utah.gov/calendar.aspx?EID=1374",
-  "status": 200,
-  "final_url": "https://hurricane.utah.gov/calendar.aspx?EID=1374",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:43+00:00"
- },
- "https://hurricane.utah.gov/calendar.aspx?EID=935": {
-  "url": "https://hurricane.utah.gov/calendar.aspx?EID=935",
-  "status": 200,
-  "final_url": "https://hurricane.utah.gov/calendar.aspx?EID=935",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:52+00:00"
+  "checked_at": "2026-12-29T04:00:01+00:00"
  },
  "https://stateparks.utah.gov/event/adventure-the-arts-4/": {
   "url": "https://stateparks.utah.gov/event/adventure-the-arts-4/",
@@ -4490,7 +5473,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:35:42+00:00"
+  "checked_at": "2026-12-29T03:53:11+00:00"
  },
  "https://stateparks.utah.gov/event/adventure-the-arts-5/": {
   "url": "https://stateparks.utah.gov/event/adventure-the-arts-5/",
@@ -4499,7 +5482,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:36:02+00:00"
+  "checked_at": "2026-12-29T03:53:31+00:00"
  },
  "https://stateparks.utah.gov/event/adventure-the-arts/": {
   "url": "https://stateparks.utah.gov/event/adventure-the-arts/",
@@ -4508,7 +5491,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:36:22+00:00"
+  "checked_at": "2026-12-29T03:53:51+00:00"
  },
  "https://stateparks.utah.gov/event/campfire-confections/": {
   "url": "https://stateparks.utah.gov/event/campfire-confections/",
@@ -4517,7 +5500,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:36:42+00:00"
+  "checked_at": "2026-12-29T03:54:11+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-trash-cleanup-11/": {
   "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-11/",
@@ -4526,7 +5509,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:37:02+00:00"
+  "checked_at": "2026-12-29T03:54:31+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-trash-cleanup-12/": {
   "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-12/",
@@ -4535,7 +5518,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:37:22+00:00"
+  "checked_at": "2026-12-29T03:54:51+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-trash-cleanup-13/": {
   "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-13/",
@@ -4544,7 +5527,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:37:42+00:00"
+  "checked_at": "2026-12-29T03:55:11+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-trash-cleanup-14/": {
   "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-14/",
@@ -4553,7 +5536,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:38:02+00:00"
+  "checked_at": "2026-12-29T03:55:31+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-trash-cleanup-15/": {
   "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-15/",
@@ -4562,7 +5545,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:38:22+00:00"
+  "checked_at": "2026-12-29T03:55:51+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-trash-cleanup-16/": {
   "url": "https://stateparks.utah.gov/event/community-action-trash-cleanup-16/",
@@ -4571,7 +5554,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:38:42+00:00"
+  "checked_at": "2026-12-29T03:56:11+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-weed-pulling-12/": {
   "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-12/",
@@ -4580,7 +5563,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:39:03+00:00"
+  "checked_at": "2026-12-29T03:56:31+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-weed-pulling-13/": {
   "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-13/",
@@ -4589,7 +5572,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:39:22+00:00"
+  "checked_at": "2026-12-29T03:56:51+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-weed-pulling-14/": {
   "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-14/",
@@ -4598,7 +5581,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:39:42+00:00"
+  "checked_at": "2026-12-29T03:57:11+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-weed-pulling-15/": {
   "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-15/",
@@ -4607,7 +5590,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:40:02+00:00"
+  "checked_at": "2026-12-29T03:57:31+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-weed-pulling-16/": {
   "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-16/",
@@ -4616,7 +5599,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:40:22+00:00"
+  "checked_at": "2026-12-29T03:57:51+00:00"
  },
  "https://stateparks.utah.gov/event/community-action-weed-pulling-9/": {
   "url": "https://stateparks.utah.gov/event/community-action-weed-pulling-9/",
@@ -4625,7 +5608,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:40:42+00:00"
+  "checked_at": "2026-12-29T03:58:11+00:00"
  },
  "https://stateparks.utah.gov/event/eko-love-your-parks/": {
   "url": "https://stateparks.utah.gov/event/eko-love-your-parks/",
@@ -4634,7 +5617,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:41:02+00:00"
+  "checked_at": "2026-12-29T03:58:31+00:00"
  },
  "https://stateparks.utah.gov/event/eko-trail-challenge-2/": {
   "url": "https://stateparks.utah.gov/event/eko-trail-challenge-2/",
@@ -4643,7 +5626,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:41:22+00:00"
+  "checked_at": "2026-12-29T03:58:51+00:00"
  },
  "https://stateparks.utah.gov/event/eko-winter-adventure/": {
   "url": "https://stateparks.utah.gov/event/eko-winter-adventure/",
@@ -4652,7 +5635,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:41:42+00:00"
+  "checked_at": "2026-12-29T03:59:11+00:00"
  },
  "https://stateparks.utah.gov/event/eko-winter-games/": {
   "url": "https://stateparks.utah.gov/event/eko-winter-games/",
@@ -4661,7 +5644,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:42:02+00:00"
+  "checked_at": "2026-12-29T03:59:31+00:00"
  },
  "https://stateparks.utah.gov/event/first-day-hike-dead-horse-point-2/": {
   "url": "https://stateparks.utah.gov/event/first-day-hike-dead-horse-point-2/",
@@ -4670,7 +5653,7 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:42:22+00:00"
+  "checked_at": "2026-12-29T03:59:51+00:00"
  },
  "https://stateparks.utah.gov/event/first-day-hike-dead-horse-point-3/": {
   "url": "https://stateparks.utah.gov/event/first-day-hike-dead-horse-point-3/",
@@ -4679,519 +5662,384 @@
   "ok": false,
   "error": null,
   "method": "GET",
-  "checked_at": "2026-12-28T23:42:43+00:00"
+  "checked_at": "2026-12-29T04:00:11+00:00"
  },
- "https://washco.libcal.com/event/17409688": {
-  "url": "https://washco.libcal.com/event/17409688",
+ "https://washco.libcal.com/event/17291411": {
+  "url": "https://washco.libcal.com/event/17291411",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17409688",
+  "final_url": "https://washco.libcal.com/event/17291411",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:33+00:00"
+  "checked_at": "2026-12-29T03:53:01+00:00"
  },
- "https://washco.libcal.com/event/17448937": {
-  "url": "https://washco.libcal.com/event/17448937",
+ "https://washco.libcal.com/event/17464074": {
+  "url": "https://washco.libcal.com/event/17464074",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17448937",
+  "final_url": "https://washco.libcal.com/event/17464074",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:42+00:00"
+  "checked_at": "2026-12-29T03:53:11+00:00"
  },
- "https://washco.libcal.com/event/17448938": {
-  "url": "https://washco.libcal.com/event/17448938",
+ "https://washco.libcal.com/event/17464340": {
+  "url": "https://washco.libcal.com/event/17464340",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17448938",
+  "final_url": "https://washco.libcal.com/event/17464340",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:52+00:00"
+  "checked_at": "2026-12-29T03:53:21+00:00"
  },
- "https://washco.libcal.com/event/17448973": {
-  "url": "https://washco.libcal.com/event/17448973",
+ "https://washco.libcal.com/event/17464341": {
+  "url": "https://washco.libcal.com/event/17464341",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17448973",
+  "final_url": "https://washco.libcal.com/event/17464341",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:02+00:00"
+  "checked_at": "2026-12-29T03:53:31+00:00"
  },
- "https://washco.libcal.com/event/17462244": {
-  "url": "https://washco.libcal.com/event/17462244",
+ "https://washco.libcal.com/event/17608982": {
+  "url": "https://washco.libcal.com/event/17608982",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17462244",
+  "final_url": "https://washco.libcal.com/event/17608982",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:12+00:00"
+  "checked_at": "2026-12-29T03:53:41+00:00"
  },
- "https://washco.libcal.com/event/17462495": {
-  "url": "https://washco.libcal.com/event/17462495",
+ "https://washco.libcal.com/event/17674609": {
+  "url": "https://washco.libcal.com/event/17674609",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17462495",
+  "final_url": "https://washco.libcal.com/event/17674609",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:22+00:00"
+  "checked_at": "2026-12-29T03:53:51+00:00"
  },
- "https://washco.libcal.com/event/17462807": {
-  "url": "https://washco.libcal.com/event/17462807",
+ "https://washco.libcal.com/event/17954442": {
+  "url": "https://washco.libcal.com/event/17954442",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17462807",
+  "final_url": "https://washco.libcal.com/event/17954442",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:32+00:00"
+  "checked_at": "2026-12-29T03:54:01+00:00"
  },
- "https://washco.libcal.com/event/17463182": {
-  "url": "https://washco.libcal.com/event/17463182",
+ "https://washco.libcal.com/event/17959047": {
+  "url": "https://washco.libcal.com/event/17959047",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463182",
+  "final_url": "https://washco.libcal.com/event/17959047",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:42+00:00"
+  "checked_at": "2026-12-29T03:54:11+00:00"
  },
- "https://washco.libcal.com/event/17463183": {
-  "url": "https://washco.libcal.com/event/17463183",
+ "https://washco.libcal.com/event/17972209": {
+  "url": "https://washco.libcal.com/event/17972209",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463183",
+  "final_url": "https://washco.libcal.com/event/17972209",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:52+00:00"
+  "checked_at": "2026-12-29T03:54:21+00:00"
  },
- "https://washco.libcal.com/event/17463184": {
-  "url": "https://washco.libcal.com/event/17463184",
+ "https://washco.libcal.com/event/18048457": {
+  "url": "https://washco.libcal.com/event/18048457",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463184",
+  "final_url": "https://washco.libcal.com/event/18048457",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:02+00:00"
+  "checked_at": "2026-12-29T03:54:31+00:00"
  },
- "https://washco.libcal.com/event/17463185": {
-  "url": "https://washco.libcal.com/event/17463185",
+ "https://washco.libcal.com/event/18048458": {
+  "url": "https://washco.libcal.com/event/18048458",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463185",
+  "final_url": "https://washco.libcal.com/event/18048458",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:12+00:00"
+  "checked_at": "2026-12-29T03:54:41+00:00"
  },
- "https://washco.libcal.com/event/17463186": {
-  "url": "https://washco.libcal.com/event/17463186",
+ "https://washco.libcal.com/event/18048459": {
+  "url": "https://washco.libcal.com/event/18048459",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463186",
+  "final_url": "https://washco.libcal.com/event/18048459",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:22+00:00"
+  "checked_at": "2026-12-29T03:54:51+00:00"
  },
- "https://washco.libcal.com/event/17463187": {
-  "url": "https://washco.libcal.com/event/17463187",
+ "https://washco.libcal.com/event/18048460": {
+  "url": "https://washco.libcal.com/event/18048460",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463187",
+  "final_url": "https://washco.libcal.com/event/18048460",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:32+00:00"
+  "checked_at": "2026-12-29T03:55:01+00:00"
  },
- "https://washco.libcal.com/event/17463267": {
-  "url": "https://washco.libcal.com/event/17463267",
+ "https://washco.libcal.com/event/18048461": {
+  "url": "https://washco.libcal.com/event/18048461",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463267",
+  "final_url": "https://washco.libcal.com/event/18048461",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:42+00:00"
+  "checked_at": "2026-12-29T03:55:11+00:00"
  },
- "https://washco.libcal.com/event/17463268": {
-  "url": "https://washco.libcal.com/event/17463268",
+ "https://washco.libcal.com/event/18048462": {
+  "url": "https://washco.libcal.com/event/18048462",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463268",
+  "final_url": "https://washco.libcal.com/event/18048462",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:52+00:00"
+  "checked_at": "2026-12-29T03:55:21+00:00"
  },
- "https://washco.libcal.com/event/17463269": {
-  "url": "https://washco.libcal.com/event/17463269",
+ "https://washco.libcal.com/event/18048464": {
+  "url": "https://washco.libcal.com/event/18048464",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463269",
+  "final_url": "https://washco.libcal.com/event/18048464",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:02+00:00"
+  "checked_at": "2026-12-29T03:55:31+00:00"
  },
- "https://washco.libcal.com/event/17463270": {
-  "url": "https://washco.libcal.com/event/17463270",
+ "https://washco.libcal.com/event/18048465": {
+  "url": "https://washco.libcal.com/event/18048465",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463270",
+  "final_url": "https://washco.libcal.com/event/18048465",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:12+00:00"
+  "checked_at": "2026-12-29T03:55:41+00:00"
  },
- "https://washco.libcal.com/event/17463271": {
-  "url": "https://washco.libcal.com/event/17463271",
+ "https://washco.libcal.com/event/18048466": {
+  "url": "https://washco.libcal.com/event/18048466",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463271",
+  "final_url": "https://washco.libcal.com/event/18048466",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:22+00:00"
+  "checked_at": "2026-12-29T03:55:51+00:00"
  },
- "https://washco.libcal.com/event/17463272": {
-  "url": "https://washco.libcal.com/event/17463272",
+ "https://washco.libcal.com/event/18048467": {
+  "url": "https://washco.libcal.com/event/18048467",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463272",
+  "final_url": "https://washco.libcal.com/event/18048467",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:32+00:00"
+  "checked_at": "2026-12-29T03:56:01+00:00"
  },
- "https://washco.libcal.com/event/17463273": {
-  "url": "https://washco.libcal.com/event/17463273",
+ "https://washco.libcal.com/event/18048468": {
+  "url": "https://washco.libcal.com/event/18048468",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463273",
+  "final_url": "https://washco.libcal.com/event/18048468",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:42+00:00"
+  "checked_at": "2026-12-29T03:56:11+00:00"
  },
- "https://washco.libcal.com/event/17463274": {
-  "url": "https://washco.libcal.com/event/17463274",
+ "https://washco.libcal.com/event/18048469": {
+  "url": "https://washco.libcal.com/event/18048469",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463274",
+  "final_url": "https://washco.libcal.com/event/18048469",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:38:52+00:00"
+  "checked_at": "2026-12-29T03:56:21+00:00"
  },
- "https://washco.libcal.com/event/17463275": {
-  "url": "https://washco.libcal.com/event/17463275",
+ "https://washco.libcal.com/event/18048470": {
+  "url": "https://washco.libcal.com/event/18048470",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463275",
+  "final_url": "https://washco.libcal.com/event/18048470",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:02+00:00"
+  "checked_at": "2026-12-29T03:56:31+00:00"
  },
- "https://washco.libcal.com/event/17463276": {
-  "url": "https://washco.libcal.com/event/17463276",
+ "https://washco.libcal.com/event/18048471": {
+  "url": "https://washco.libcal.com/event/18048471",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463276",
+  "final_url": "https://washco.libcal.com/event/18048471",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:12+00:00"
+  "checked_at": "2026-12-29T03:56:41+00:00"
  },
- "https://washco.libcal.com/event/17463277": {
-  "url": "https://washco.libcal.com/event/17463277",
+ "https://washco.libcal.com/event/18048472": {
+  "url": "https://washco.libcal.com/event/18048472",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463277",
+  "final_url": "https://washco.libcal.com/event/18048472",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:22+00:00"
+  "checked_at": "2026-12-29T03:56:51+00:00"
  },
- "https://washco.libcal.com/event/17463278": {
-  "url": "https://washco.libcal.com/event/17463278",
+ "https://washco.libcal.com/event/18048473": {
+  "url": "https://washco.libcal.com/event/18048473",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463278",
+  "final_url": "https://washco.libcal.com/event/18048473",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:32+00:00"
+  "checked_at": "2026-12-29T03:57:01+00:00"
  },
- "https://washco.libcal.com/event/17463279": {
-  "url": "https://washco.libcal.com/event/17463279",
+ "https://washco.libcal.com/event/18048474": {
+  "url": "https://washco.libcal.com/event/18048474",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463279",
+  "final_url": "https://washco.libcal.com/event/18048474",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:42+00:00"
+  "checked_at": "2026-12-29T03:57:11+00:00"
  },
- "https://washco.libcal.com/event/17463280": {
-  "url": "https://washco.libcal.com/event/17463280",
+ "https://washco.libcal.com/event/18051218": {
+  "url": "https://washco.libcal.com/event/18051218",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463280",
+  "final_url": "https://washco.libcal.com/event/18051218",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:39:52+00:00"
+  "checked_at": "2026-12-29T03:57:21+00:00"
  },
- "https://washco.libcal.com/event/17463281": {
-  "url": "https://washco.libcal.com/event/17463281",
+ "https://washco.libcal.com/event/18051219": {
+  "url": "https://washco.libcal.com/event/18051219",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463281",
+  "final_url": "https://washco.libcal.com/event/18051219",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:02+00:00"
+  "checked_at": "2026-12-29T03:57:31+00:00"
  },
- "https://washco.libcal.com/event/17463282": {
-  "url": "https://washco.libcal.com/event/17463282",
+ "https://washco.libcal.com/event/18051220": {
+  "url": "https://washco.libcal.com/event/18051220",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463282",
+  "final_url": "https://washco.libcal.com/event/18051220",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:12+00:00"
+  "checked_at": "2026-12-29T03:57:41+00:00"
  },
- "https://washco.libcal.com/event/17463283": {
-  "url": "https://washco.libcal.com/event/17463283",
+ "https://washco.libcal.com/event/18051282": {
+  "url": "https://washco.libcal.com/event/18051282",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463283",
+  "final_url": "https://washco.libcal.com/event/18051282",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:22+00:00"
+  "checked_at": "2026-12-29T03:57:51+00:00"
  },
- "https://washco.libcal.com/event/17463284": {
-  "url": "https://washco.libcal.com/event/17463284",
+ "https://washco.libcal.com/event/18051283": {
+  "url": "https://washco.libcal.com/event/18051283",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463284",
+  "final_url": "https://washco.libcal.com/event/18051283",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:32+00:00"
+  "checked_at": "2026-12-29T03:58:01+00:00"
  },
- "https://washco.libcal.com/event/17463285": {
-  "url": "https://washco.libcal.com/event/17463285",
+ "https://washco.libcal.com/event/18051410": {
+  "url": "https://washco.libcal.com/event/18051410",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463285",
+  "final_url": "https://washco.libcal.com/event/18051410",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:42+00:00"
+  "checked_at": "2026-12-29T03:58:11+00:00"
  },
- "https://washco.libcal.com/event/17463286": {
-  "url": "https://washco.libcal.com/event/17463286",
+ "https://washco.libcal.com/event/18173294": {
+  "url": "https://washco.libcal.com/event/18173294",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463286",
+  "final_url": "https://washco.libcal.com/event/18173294",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:40:52+00:00"
+  "checked_at": "2026-12-29T03:58:21+00:00"
  },
- "https://washco.libcal.com/event/17463287": {
-  "url": "https://washco.libcal.com/event/17463287",
+ "https://washco.libcal.com/event/18184435": {
+  "url": "https://washco.libcal.com/event/18184435",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463287",
+  "final_url": "https://washco.libcal.com/event/18184435",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:02+00:00"
+  "checked_at": "2026-12-29T03:58:31+00:00"
  },
- "https://washco.libcal.com/event/17463288": {
-  "url": "https://washco.libcal.com/event/17463288",
+ "https://washco.libcal.com/event/18184436": {
+  "url": "https://washco.libcal.com/event/18184436",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463288",
+  "final_url": "https://washco.libcal.com/event/18184436",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:12+00:00"
+  "checked_at": "2026-12-29T03:58:41+00:00"
  },
- "https://washco.libcal.com/event/17463289": {
-  "url": "https://washco.libcal.com/event/17463289",
+ "https://washco.libcal.com/event/18184437": {
+  "url": "https://washco.libcal.com/event/18184437",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463289",
+  "final_url": "https://washco.libcal.com/event/18184437",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:22+00:00"
+  "checked_at": "2026-12-29T03:58:51+00:00"
  },
- "https://washco.libcal.com/event/17463753": {
-  "url": "https://washco.libcal.com/event/17463753",
+ "https://washco.libcal.com/event/18184438": {
+  "url": "https://washco.libcal.com/event/18184438",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463753",
+  "final_url": "https://washco.libcal.com/event/18184438",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:32+00:00"
+  "checked_at": "2026-12-29T03:59:01+00:00"
  },
- "https://washco.libcal.com/event/17463776": {
-  "url": "https://washco.libcal.com/event/17463776",
+ "https://washco.libcal.com/event/18184439": {
+  "url": "https://washco.libcal.com/event/18184439",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463776",
+  "final_url": "https://washco.libcal.com/event/18184439",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:42+00:00"
+  "checked_at": "2026-12-29T03:59:11+00:00"
  },
- "https://washco.libcal.com/event/17463792": {
-  "url": "https://washco.libcal.com/event/17463792",
+ "https://washco.libcal.com/event/18184440": {
+  "url": "https://washco.libcal.com/event/18184440",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463792",
+  "final_url": "https://washco.libcal.com/event/18184440",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:41:52+00:00"
+  "checked_at": "2026-12-29T03:59:21+00:00"
  },
- "https://washco.libcal.com/event/17463807": {
-  "url": "https://washco.libcal.com/event/17463807",
+ "https://washco.libcal.com/event/18264164": {
+  "url": "https://washco.libcal.com/event/18264164",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463807",
+  "final_url": "https://washco.libcal.com/event/18264164",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:42:02+00:00"
+  "checked_at": "2026-12-29T03:59:31+00:00"
  },
- "https://washco.libcal.com/event/17463920": {
-  "url": "https://washco.libcal.com/event/17463920",
+ "https://washco.libcal.com/event/18264165": {
+  "url": "https://washco.libcal.com/event/18264165",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463920",
+  "final_url": "https://washco.libcal.com/event/18264165",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:42:12+00:00"
+  "checked_at": "2026-12-29T03:59:41+00:00"
  },
- "https://washco.libcal.com/event/17463921": {
-  "url": "https://washco.libcal.com/event/17463921",
+ "https://washco.libcal.com/event/18317270": {
+  "url": "https://washco.libcal.com/event/18317270",
   "status": 200,
-  "final_url": "https://washco.libcal.com/event/17463921",
+  "final_url": "https://washco.libcal.com/event/18317270",
   "ok": true,
   "error": null,
   "method": "HEAD",
-  "checked_at": "2026-12-28T23:42:22+00:00"
- },
- "https://washco.libcal.com/event/17464027": {
-  "url": "https://washco.libcal.com/event/17464027",
-  "status": 200,
-  "final_url": "https://washco.libcal.com/event/17464027",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:42:32+00:00"
- },
- "https://www.brianhead.com/event/passholder-appreciation-day-april-28th/": {
-  "url": "https://www.brianhead.com/event/passholder-appreciation-day-april-28th/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/passholder-appreciation-day-april-28th/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:33+00:00"
- },
- "https://www.brianhead.com/event/passholder-appreciation-day-february-24th/": {
-  "url": "https://www.brianhead.com/event/passholder-appreciation-day-february-24th/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/passholder-appreciation-day-february-24th/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:43+00:00"
- },
- "https://www.brianhead.com/event/passholder-appreciation-day-january-27/": {
-  "url": "https://www.brianhead.com/event/passholder-appreciation-day-january-27/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/passholder-appreciation-day-january-27/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:35:53+00:00"
- },
- "https://www.brianhead.com/event/passholder-appreciation-day-march-31st/": {
-  "url": "https://www.brianhead.com/event/passholder-appreciation-day-march-31st/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/passholder-appreciation-day-march-31st/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:03+00:00"
- },
- "https://www.brianhead.com/event/pond-skim/": {
-  "url": "https://www.brianhead.com/event/pond-skim/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/pond-skim/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:13+00:00"
- },
- "https://www.brianhead.com/event/ski-with-a-ranger-april/": {
-  "url": "https://www.brianhead.com/event/ski-with-a-ranger-april/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/ski-with-a-ranger-april/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:23+00:00"
- },
- "https://www.brianhead.com/event/ski-with-a-ranger-february/": {
-  "url": "https://www.brianhead.com/event/ski-with-a-ranger-february/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/ski-with-a-ranger-february/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:33+00:00"
- },
- "https://www.brianhead.com/event/ski-with-a-ranger-january/": {
-  "url": "https://www.brianhead.com/event/ski-with-a-ranger-january/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/ski-with-a-ranger-january/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:42+00:00"
- },
- "https://www.brianhead.com/event/ski-with-a-ranger-march/": {
-  "url": "https://www.brianhead.com/event/ski-with-a-ranger-march/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/ski-with-a-ranger-march/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:36:53+00:00"
- },
- "https://www.brianhead.com/event/st-patricks-day-party-4/": {
-  "url": "https://www.brianhead.com/event/st-patricks-day-party-4/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/st-patricks-day-party-4/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:03+00:00"
- },
- "https://www.brianhead.com/event/themed-night-skiing-april/": {
-  "url": "https://www.brianhead.com/event/themed-night-skiing-april/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/themed-night-skiing-april/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:13+00:00"
- },
- "https://www.brianhead.com/event/themed-night-skiing-february/": {
-  "url": "https://www.brianhead.com/event/themed-night-skiing-february/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/themed-night-skiing-february/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:23+00:00"
- },
- "https://www.brianhead.com/event/themed-night-skiing-january/": {
-  "url": "https://www.brianhead.com/event/themed-night-skiing-january/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/themed-night-skiing-january/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:33+00:00"
- },
- "https://www.brianhead.com/event/themed-night-skiing-march/": {
-  "url": "https://www.brianhead.com/event/themed-night-skiing-march/",
-  "status": 200,
-  "final_url": "https://www.brianhead.com/event/themed-night-skiing-march/",
-  "ok": true,
-  "error": null,
-  "method": "HEAD",
-  "checked_at": "2026-12-28T23:37:43+00:00"
+  "checked_at": "2026-12-29T03:59:51+00:00"
  }
 }

@@ -1,13 +1,13 @@
 {
  "counts": {
-  "address": 307,
-  "exact": 714,
+  "address": 304,
+  "exact": 715,
   "town_only": 174
  },
- "total": 1195,
+ "total": 1193,
  "geocoder_calls": {
-  "census": 1,
-  "nominatim": 1
+  "census": 0,
+  "nominatim": 0
  },
  "top_town_only_venues": [
   {

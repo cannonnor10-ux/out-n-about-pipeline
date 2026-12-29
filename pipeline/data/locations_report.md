@@ -1,9 +1,9 @@
 # Event locations report
 
-Events: 1195
+Events: 1193
 
-- exact: 714
-- address: 307
+- exact: 715
+- address: 304
 - town_only: 174
 - none: 0
 

@@ -1,31 +1,31 @@
 # Out N About events pipeline report
 
-Generated: 2026-12-28T23:42:43+00:00 (run took 962.6s)
+Generated: 2026-12-29T04:00:11+00:00 (run took 960.9s)
 
 ## Totals
 
 - Normalized from feeds: 1061
-- After area and date filters: 967 (dropped: {'past': 21, 'outside_area': 70, 'no_location': 3})
-- After dedupe: 1195 (20 duplicates merged)
-- Visible by default: 1009; civic meetings hidden: 186
-- Review status: {'pending': 1195}; approved and public: 0
-- Upcoming in next 14 days: 151 total, 140 visible, 11 civic
+- After area and date filters: 965 (dropped: {'past': 23, 'outside_area': 70, 'no_location': 3})
+- After dedupe: 1193 (20 duplicates merged)
+- Visible by default: 1007; civic meetings hidden: 186
+- Review status: {'pending': 1193}; approved and public: 0
+- Upcoming in next 14 days: 150 total, 139 visible, 11 civic
 
 ## Per source
 
 | Source | Method | Raw | Normalized | After filters | After dedupe | Civic | Problems | Status |
 |---|---|---|---|---|---|---|---|---|
-| greater-zion | json | 298 | 298 | 297 | 281 | 0 | 0 | ok |
+| greater-zion | json | 298 | 298 | 295 | 279 | 0 | 0 | ok |
 | tuacahn | - | - | - | - | - | - | - | FAILED: robots.txt disallows https://www.tuacahn.org/events/?ical=1 (kept 248 earlier events) |
 | utah-state-parks | json | 160 | 160 | 87 | 87 | 0 | 0 | ok |
 | cedar-city | ical x16 categories | 36 | 32 | 32 | 32 | 27 | 0 | ok |
-| springdale | ical x8 categories | 33 | 31 | 31 | 31 | 0 | 0 | ok |
+| springdale | ical x8 categories | 32 | 30 | 30 | 30 | 0 | 0 | ok |
 | kanab | ical x1 categories | 18 | 18 | 18 | 18 | 18 | 0 | ok |
 | hurricane | ical x5 categories | 46 | 46 | 46 | 46 | 46 | 0 | ok |
 | utah-tech | rss x2 (public + full, filtered) | 107 | 107 | 107 | 107 | 0 | 0 | ok |
 | city-of-page | rss (news) | 10 | 0 | 0 | 0 | 0 | 0 | ok |
 | washington-city | html (month list) | 60 | 37 | 24 | 24 | 20 | 0 | ok |
-| wc-library | ical x8 branches | 316 | 128 | 127 | 127 | 1 | 0 | ok |
+| wc-library | ical x8 branches | 319 | 129 | 128 | 128 | 1 | 0 | ok |
 | st-george | json | 379 | 10 | 10 | 10 | 0 | 0 | ok |
 | santa-clara | json | 74 | 74 | 74 | 74 | 72 | 0 | ok |
 | virgin | ical x3 categories | 2 | 2 | 2 | 2 | 2 | 0 | ok |
@@ -39,13 +39,13 @@ Generated: 2026-12-28T23:42:43+00:00 (run took 962.6s)
 ## Per town (all / visible)
 
 - Ivins: 416 / 416
-- St. George: 238 / 238
+- St. George: 237 / 237
 - Hurricane: 139 / 92
 - Santa Clara: 96 / 24
 - Cedar City: 93 / 66
 - Washington City: 80 / 60
 - Brian Head: 58 / 58
-- Springdale: 35 / 35
+- Springdale: 34 / 34
 - Kanab: 18 / 0
 - Page: 6 / 6
 - Sterling: 4 / 4
@@ -60,7 +60,7 @@ Generated: 2026-12-28T23:42:43+00:00 (run took 962.6s)
 
 ## Categories
 
-- theater-arts: 376
+- theater-arts: 374
 - civic: 186
 - community: 157
 - music: 105
@@ -75,7 +75,7 @@ Generated: 2026-12-28T23:42:43+00:00 (run took 962.6s)
 
 ## Links
 
-- Checked 532 unique URLs: 510 ok, 22 broken
+- Checked 615 unique URLs: 593 ok, 22 broken
 - Events whose url is a listing page, not a per-event page: 131
   - https://stateparks.utah.gov/event/adventure-the-arts-4/ (403)
   - https://stateparks.utah.gov/event/adventure-the-arts-5/ (403)
