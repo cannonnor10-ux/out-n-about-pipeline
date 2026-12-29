@@ -19,22 +19,43 @@
     try{localStorage.setItem("ona.theme",night?"night":"day")}catch{}
   });
   const hero=$("#hero");
+  // Align each flight with the same clock across native Home and Events navigations.
+  if(hero) {
+    const syncFlight=()=>hero.querySelectorAll(".fly,.wing").forEach(el=>{
+      for(const a of el.getAnimations()){
+        const duration=a.effect.getTiming().duration;
+        if(duration>0)a.currentTime=Date.now()%duration;
+      }
+    });
+    syncFlight();
+    window.addEventListener("pageshow",syncFlight);
+  }
   if(hero&&!matchMedia("(prefers-reduced-motion:reduce)").matches)
     window.addEventListener("scroll",()=>hero.style.setProperty("--scroll",Math.min(400,Math.max(0,scrollY))),{passive:true});
   if($("#filters")){
     const choices=$$("[data-pick]"),area=$("#area"),rows=$$(".feat .fc");
-    let topic="";
+    const more=$("#show-more");
+    let topic="",expanded=false;
+    more.onclick=()=>{
+      expanded=!expanded;
+      refresh();
+      if(!expanded)more.scrollIntoView({block:"center"});
+    };
     function refresh(){
       let count=0;
       rows.forEach(row=>{
-        row.hidden=!!((topic&&row.dataset.topic!==topic)||(area.value&&area.value!==row.dataset.place));
-        if(!row.hidden)count++;
+        const match=(!topic||row.dataset.topic===topic)&&(!area.value||area.value===row.dataset.place);
+        if(match)count++;
+        row.hidden=!match||(!expanded&&count>5);
       });
       choices.forEach(b=>b.setAttribute("aria-pressed",b.dataset.pick===topic));
       $("#no-picks").hidden=!!count;
+      more.hidden=count<=5;
+      more.setAttribute("aria-expanded",expanded);
+      more.querySelector("span").textContent=expanded?"Show less":"Show more";
     }
-    choices.forEach(b=>b.onclick=()=>{topic=b.dataset.pick===topic?"":b.dataset.pick;refresh()});
-    area.onchange=refresh;refresh();
+    choices.forEach(b=>b.onclick=()=>{topic=b.dataset.pick===topic?"":b.dataset.pick;expanded=false;refresh()});
+    area.onchange=()=>{expanded=false;refresh()};refresh();
   }
   const backend=document.body.dataset.backend, api=window.members;
   const bucket="ona-event-photos",files="/storage/v1/object/", table="/rest/v1/ona_event_photos";

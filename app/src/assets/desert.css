@@ -3,11 +3,11 @@
 .skies img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .nightScene{opacity:0;transition:opacity 1.05s ease-in-out}
 .night .nightScene{opacity:1}
-#hero{height:clamp(255px,79cqw,373px);position:relative;background:var(--sky);isolation:isolate;overflow:hidden;transition:height .6s var(--ease),background var(--smooth)}
+#hero{height:calc(var(--landscape) + env(safe-area-inset-top));position:relative;background:var(--sky);isolation:isolate;overflow:hidden;transition:height .6s var(--ease),background var(--smooth)}
 .skies{position:absolute;inset:0;overflow:hidden;z-index:-1}
 .skies img{object-fit:fill;transform:translateY(calc(var(--scroll,0)*.21px)) scale(1.005)}
 #birds{position:absolute;inset:0;transform:translateY(calc(var(--scroll,0)*.13px))}
-.flight{position:absolute;left:0;width:100%;height:25%;top:43%;overflow:visible;fill:#1f3541}
+.flight{position:absolute;left:0;width:100%;height:21%;top:49%;overflow:visible;fill:#1f3541}
 .night .flight{fill:#111e3a}
 .fly{animation:fly 11.8s linear infinite;transform:translate(-35px,25px);will-change:transform}
 .f0{animation-delay:-2.9s}
@@ -82,8 +82,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rust);outline-offse
 .more{display:flex;justify-content:space-around;color:var(--rust);font-size:14px;font-weight:650}
 .more a{padding:10px 0}
 .tabbar{background:var(--nav);border:0;transition:background var(--smooth);padding-top:4px}
-.shore{position:absolute;bottom:calc(100% - 1px);height:26px;width:100%;left:0;pointer-events:none}
-[data-page=map] .shore{display:none}
+.shore{position:absolute;bottom:calc(100% - 1px);height:8cqw;width:100%;left:0;pointer-events:none}
 .tab{font-size:12px;gap:4px;flex:1}
 .tab.on{color:var(--rust)}
 .tab.on .pill{width:34px;height:32px;border-radius:44% 56% 47% 53%;background:color-mix(in srgb,var(--halo) 36%,transparent)}
@@ -142,3 +141,98 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rust);outline-offse
 #hero .meta label{position:relative}
 #hero .meta label svg{pointer-events:none}
 .seam svg{width:100%}
+
+/* Shared skyline and curved navigation */
+body{--landscape:68cqw;--cal-height:16.2cqw}
+@media(max-height:780px){body{--landscape:64cqw}}
+@media(prefers-reduced-motion:no-preference){
+ .skies{view-transition-name:landscape}
+ #hero .appbar{view-transition-name:brand}
+ ::view-transition-old(landscape){animation:none;opacity:0}
+ ::view-transition-new(landscape){animation:none}
+}
+.mapwrap .leaflet-bottom.leaflet-right{bottom:30px}
+.mapwrap .peek{bottom:51px}
+.mapwrap .tilenote{bottom:49px}
+.mapwrap .mapcount{bottom:75px}
+
+/* The last story flows into a trail and the local forecast. */
+#show-more,.forecastrow,.more a,.forecastrow small{display:flex;align-items:center;gap:1.5cqw}
+#show-more{margin:3cqw auto 5cqw;min-height:44px;color:var(--rust);font-weight:650}
+#show-more[aria-expanded=true] svg{transform:rotate(180deg)}
+.trailspot{isolation:isolate;position:relative;color:#fff9ee;background:linear-gradient(transparent 10%,#1b151290 72%,#1b1512ca),url(desert/3.webp) center 42%/cover}
+.trailspot>a{display:flex;flex-direction:column;justify-content:flex-end;min-height:58cqw;padding:12cqw 16cqw 8cqw 5.5cqw}
+.trailspot>a>svg,.trailspot:after{position:absolute;top:-1px;left:0;width:100%}
+.trailspot:after{content:"";top:auto;bottom:-1px;height:4cqw;border-radius:55% 50% 0 0/100% 100% 0 0;background:var(--paper);pointer-events:none}
+.trailspot h2{font-size:7.5cqw;letter-spacing:-.05em;line-height:1.06;margin:1.5cqw 0}
+.trailspot small{font:650 3cqw Inter;letter-spacing:.12em;text-transform:uppercase}
+.trailspot span{font-size:3.5cqw;line-height:1.4}
+.trailspot .heart{position:absolute;right:3cqw;bottom:8cqw;color:#fff9ee}
+.forecastrow{font:650 5cqw Fraunces;gap:3cqw}
+.forecastrow>svg{width:13cqw;height:13cqw;color:var(--rust)}
+.forecastrow small{font:500 3.5cqw Inter;color:var(--muted);margin-top:1cqw}
+.homewx{margin:3cqw 5.5cqw 0}
+.homewx .nws{padding:3cqw 0;background:transparent;border:0;border-radius:0;border-bottom:1px solid var(--rule)}
+.homewx .alert.ok{display:none}
+.homewx .wxp{background:transparent;padding:0}
+.more{justify-content:space-between;padding:2cqw 5.5cqw 7cqw;font-size:3.65cqw}
+
+/* Calendar controls sit at the foot of the landscape, then stick while scrolling. */
+.calhead,.modes,.period,.filters,.filters label,#cal-summary,#daylinks,#daylinks button,.quick,.quick a{display:flex;align-items:center}
+.calhead{position:sticky;top:0;z-index:12;padding:0 5.2cqw 0 1.6cqw;gap:2.2cqw;height:var(--cal-height);margin-top:calc(-1 * var(--cal-height));transition:background-color .2s,box-shadow .2s}
+.calhead.pinned{background:var(--paper);box-shadow:0 3px 13px #50270716}
+.period{flex:1;min-width:0;justify-content:space-between}
+.period button{display:grid;place-items:center;position:relative;isolation:isolate;width:9.25cqw;height:12cqw;flex:none}
+.period button:before{content:"";position:absolute;z-index:-1;background:color-mix(in srgb,var(--paper) 88%,transparent);border-radius:50%;height:7.5cqw;width:7.5cqw;box-shadow:0 1px 4px #44261410}
+.period h1{font:655 6.55cqw/1.04 Fraunces,serif;text-align:center;letter-spacing:-.048em;white-space:nowrap}
+.period h1.long{font-size:5.65cqw}
+.period h1 small{display:block;font:570 3.22cqw/1.4 Inter;letter-spacing:.005em;margin-top:.5cqw}
+.modes{isolation:isolate;position:relative;flex:none;background:color-mix(in srgb,var(--paper) 83%,var(--nav));box-shadow:0 0 0 1px #8545142b;border-radius:999px;padding:3px;font:630 3.5cqw Inter}
+.modes:before{content:"";position:absolute;inset:3px auto 3px 3px;border-radius:999px;width:calc(50% - 3px);background:var(--ink);z-index:-1;transition:transform .34s var(--ease)}
+.modes button{min-height:max(36px,9.4cqw);width:17.5cqw;border-radius:999px}
+.modes button[aria-pressed=true]{color:var(--paper)}
+body[data-view=month] .modes:before{transform:translateX(100%)}
+#calgrid{margin:1.8cqw 4.7cqw 0;display:grid;grid-template-columns:repeat(7,1fr);place-items:center}
+#calgrid>b{color:var(--rust);font:660 3.3cqw Inter;padding:1.3cqw 0 1.8cqw}
+.cell{height:10.6cqw;width:11.3cqw;display:grid;place-content:center;text-align:center;border-radius:50% 45% 48% 44% / 48% 47% 48% 55%;position:relative;font:560 4.05cqw Inter;letter-spacing:-.035em;scroll-margin-block:20cqw 120px}
+.cell.ghost{color:var(--muted);opacity:.45}
+.cell[aria-current=date]{box-shadow:inset 0 0 0 1px var(--rust)}
+.cell[aria-pressed=true]{background:var(--rust);color:var(--paper)}
+.spots{position:absolute;bottom:1.05cqw;left:0;width:100%;display:flex;justify-content:center;gap:.55cqw;height:1.45cqw}
+.spots i{background:var(--ochre);height:.92cqw;width:.92cqw;border-radius:50%}
+[aria-pressed=true] .spots i{background:var(--paper)}
+.filters{margin:0 5.3cqw;gap:2cqw;justify-content:space-between;min-height:12cqw;border-bottom:1px solid var(--rule)}
+body[data-view=month] .filters{border-top:1px solid var(--rule);margin-top:2cqw}
+.filters label{position:relative;font:565 3.52cqw Inter;letter-spacing:-.035em;gap:1.15cqw;min-height:44px}
+.filters label:has(select){max-width:37cqw}
+.filters select{appearance:none;font:inherit;color:inherit;background:transparent;border:0;padding-right:5cqw;min-width:0;max-width:100%;height:44px;text-overflow:ellipsis}
+.filters label svg:last-child{position:absolute;right:0;pointer-events:none}
+#free{height:4.55cqw;width:4.55cqw;accent-color:var(--rust)}
+#cal-summary{width:100%;padding:4cqw 5.3cqw 1cqw;text-align:left;gap:1cqw}
+#cal-summary strong{font:640 5.6cqw Fraunces;letter-spacing:-.04em;margin-right:auto}
+#count{font:580 3.6cqw Inter;color:var(--rust)}
+#findevents,#nomatch,#daylinks{margin:0 5.3cqw}
+.quick,#daylinks{justify-content:space-between;gap:1.5cqw;color:var(--rust);font:630 3.65cqw Inter}
+.quick button,.quick a,#daylinks button,#nomatch button,#endsearch{min-height:44px;gap:1.2cqw}
+.quick button{padding-inline:2.4cqw;border-radius:25px}
+.quick button[aria-pressed=true]{color:var(--paper);background:var(--rust)}
+#nomatch{text-align:center;padding:8cqw 0}
+#nomatch button{display:block;color:var(--rust);font-weight:650;margin:1cqw auto}
+#daylinks{padding:3cqw 0 5cqw}
+#daily .ev{scroll-margin-block:20cqw 115px}
+body[data-view=day] #daily{display:flex;align-items:flex-start;gap:3cqw;margin:4cqw 5.3cqw 0}
+.stamp{position:sticky;top:calc(var(--cal-height) + 3cqw);width:15cqw;flex:none;display:grid;justify-items:center;gap:.3cqw;color:var(--rust);padding-block:1cqw}
+.stamp span{font:620 3.65cqw Inter;letter-spacing:-.025em}
+.stamp b{font:655 10.7cqw/1 Fraunces;letter-spacing:-.07em}
+#list{min-width:0;flex:1}
+body[data-view=day] #list .ev{display:block;position:relative;margin:0;padding:3cqw 0}
+body[data-view=day] #list .ev.lead{padding-top:0}
+body[data-view=day] .ev:not(.lead) .thumb,body[data-view=day] .eventtags{display:none}
+#list .lead .thumb{width:100%;height:28cqw;border-radius:24% 12% 29% 12% / 48% 24% 44% 29%;margin-bottom:3cqw}
+.lead .event-photo{object-position:center 39%}
+body[data-view=day] .evb{margin-right:9cqw}
+body[data-view=day] .evb h3{font:640 5.4cqw/1.1 Fraunces;letter-spacing:-.042em}
+body[data-view=day] .evb .small{font-size:3.55cqw;line-height:1.32}
+body[data-view=day] .ev .heart{position:absolute;right:-2cqw;bottom:3cqw}
+.calhead:not(.pinned) .period{background:color-mix(in srgb,var(--paper) 96%,transparent);border-radius:9cqw;padding-block:1cqw}
+.calhead:not(.pinned) .period button:before{box-shadow:none;background:transparent}

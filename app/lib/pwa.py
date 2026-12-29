@@ -4,6 +4,8 @@ import io
 import json
 import os
 
+from .ui import asset_url
+
 import segno
 from PIL import Image
 
@@ -71,7 +73,7 @@ def write_all(out, S, pages, demo):
             h.update(open(fp, "rb").read())
     version = h.hexdigest()[:10]
     sw = open(os.path.join(os.path.dirname(__file__), "sw.template.js")).read()
-    sw = sw.replace("__VERSION__", version).replace("__SHELL__", json.dumps(sorted(set(shell)), indent=1))
+    sw = sw.replace("__VERSION__", version).replace("__SHELL__", json.dumps(sorted({asset_url(p) for p in shell}), indent=1))
     open(os.path.join(out, "sw.js"), "w").write(sw)
 
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

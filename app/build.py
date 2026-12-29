@@ -119,6 +119,13 @@ def home_row(e, i):
 {heart("event", e)}<span class="seam">{ART["line"]}</span></article>'''
 
 
+def desert_header(content):
+    return f'''<div id="hero"><div class="skies" aria-hidden="true">
+<img class="dayScene" src="/assets/desert/6.webp" alt=""><img class="nightScene" src="/assets/desert/7.webp" alt="">
+<div id="birds">{ART["flock"]}</div>{ART["dunes"]}</div>
+{appbar()}{content}</div>'''
+
+
 def page_home(S, evs, wk, trails, home_nws, spons=()):
     fri, sun = wk
     label = f"{fri:%b} {fri.day} to {sun.day}" if fri.month == sun.month else f"{fri:%b} {fri.day} to {sun:%b} {sun.day}"
@@ -127,7 +134,7 @@ def page_home(S, evs, wk, trails, home_nws, spons=()):
     # Mix the first few picks to avoid a run of repeat performances.
     # Every date stays in the full chronological calendar.
     lead = []
-    for category in ("music", "theater-arts", "outdoors", "market", "sports"):
+    for category in ("music", "market", "theater-arts", "outdoors", "sports"):
         pick = next((e for e in feat if e["cat"] == category), None)
         if pick:
             lead.append(pick)
@@ -142,40 +149,43 @@ def page_home(S, evs, wk, trails, home_nws, spons=()):
     tp = near_sg[0] if near_sg else (trails[0] if trails else None)
     trail = ""
     if tp:
-        trail = f'''<div class="section"><h2>Trail pick</h2><a href="/hikes.html">All {len(trails)} hikes</a></div>
-<a class="card trailpick" href="{tp["path"]}"><div class="thumb">{HK.route_svg(tp, 120, 90)}</div><div style="flex:1"><h3>{esc(tp["name"])}</h3><div class="small muted">{esc(tp["place"] or "Near " + tp["town"])} · {esc(tp["diff"])} · {tp["miles"]} mi{" (est.)" if tp["distance"]["status"] == "estimated" else ""}</div>
-<div class="small muted" style="margin-top:4px">{HP.climb_txt(tp)} climb, high minus low</div></div></a>'''
+        distance = f'{tp["miles"]} mi' + (" (est.)" if tp["distance"]["status"] == "estimated" else "")
+        trail = f'''<section class="trailspot"><a href="{tp["path"]}">
+<svg viewBox="0 0 400 36" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H400V7C295 42 257 -9 146 15Q65 38 0 17Z" fill="var(--paper)"/></svg>
+<small>Trail pick</small><h2>{esc(tp["name"])}</h2>
+<span>{esc(tp["place"] or tp["town"])} · {esc(tp["diff"])} · {distance}</span>
+</a>{HP.heart(tp)}</section>'''
     main = f'''<section id="filters" aria-label="Categories">{filters}</section>
-<div class="feat">{cards}</div>
+<div class="feat" id="picks">{cards}</div>
+<button id="show-more" aria-controls="picks" aria-expanded="false" hidden><span>Show more</span>{ic("down","s16")}</button>
 <div hidden id="no-picks">No matches here. Try another town or <a class="ink" href="/events.html">browse all events</a>.</div>
-<div class="more"><a href="/events.html">All events</a><a href="/hikes.html">Hikes</a><a href="/links.html">Local links</a></div>''' if evs else empty_block(*NO_EVENTS)
+''' if evs else empty_block(*NO_EVENTS)
     when = label.replace(" to ", " – ") if wkev else "All dates"
-    body = f'''<div id="hero"><div class="skies">
-<img class="dayScene" src="/assets/desert/6.webp" alt=""><img class="nightScene" src="/assets/desert/7.webp" alt="">
-<div id="birds">{ART["flock"]}</div>{ART["dunes"]}</div>
-{appbar()}<div class="info"><h1>{feat_title}</h1><div class="meta">
+    intro = f''' <div class="info"><h1>{feat_title}</h1><div class="meta">
 <a href="/events.html{'#when=weekend' if wkev else ''}">{when} {ic('down','s16')}</a>
 <span id="spark">{ART["point"]}</span>
 <label><select aria-label="Town" id="area"><option value="">All towns</option>{options}</select>{ic('down','s16')}</label>
-</div></div></div>{SP.presented_by(spons, "home")}
-{main}{trail}<div class="homewx">{nws_block("home", home_nws, "America/Denver", "St. George", *HOME_POINT, compact=True)}</div>'''
+</div></div>'''
+    body = f'''{desert_header(intro)}{SP.presented_by(spons, "home")}
+{main}{trail}
+<div class="homewx"><div class="forecastrow">{ART["icons"][0]}<a href="https://forecast.weather.gov/MapClick.php?lat={HOME_POINT[0]}&amp;lon={HOME_POINT[1]}" target="_blank" rel="noopener">St. George<small>Local forecast {ic("ext","s16")}</small></a></div>
+{nws_block("home", home_nws, "America/Denver", "St. George", *HOME_POINT, compact=True)}</div>
+<div class="more"><a href="/events.html">Events {ic("chev","s16")}</a><a href="/hikes.html">Hikes {ic("chev","s16")}</a><a href="/links.html">Local links {ic("chev","s16")}</a></div>'''
     return S.page("/", "Out N About Southern Utah", body, "Home", page_id="home")
 
 
 def page_events(S, evs, today, spons=()):
-    from datetime import timedelta
-    have = {e["date"] for e in evs}
-    days = [today + timedelta(days=i) for i in range(14)]
-    strip = "".join(f'<button class="d {"wk" if d.weekday() >= 4 else ""}" data-day="{d.isoformat()}" aria-pressed="false" aria-label="{d:%a}, {d:%b} {d.day}"><span>{d:%a}</span><b>{d.day}</b>{"<i class=dot></i>" if d.isoformat() in have else ""}</button>' for d in days)
     towns = sorted({e["town"] for e in evs if e["town"]})
-    townchips = '<button class="chip soft on" data-town="">All towns</button>' + "".join(f'<button class="chip" data-town="{esc(t)}">{esc(t)}</button>' for t in towns)
+    options = "".join(f"<option>{esc(t)}</option>" for t in towns)
+    categories = sorted({(e["cat_label"], e["cat"]) for e in evs})
+    types = "".join(f'<option value="{esc(c)}">{esc(label)}</option>' for label, c in categories)
     rows, last = "", None
     for e in evs:
         if e["date"] != last:
             rows += f'<div class="grp micro muted" data-group="{e["date"]}">{esc(e["day"])}</div>'
             last = e["date"]
         rows += f'''<a class="ev" href="{e["path"]}" data-id="{e["id"]}" data-date="{e["date"]}" data-etown="{esc(e["town"])}" data-cat="{e["cat"]}" data-free="{int(e["free"])}" data-family="{int(e["family"])}" data-q="{esc((e["title"] + " " + e["place"]).lower())}">
-<div class="thumb">{scene(e["scene"])}{event_photo(e)}</div><div class="evb"><div class="small ink" style="font-weight:700">{esc(e["time"])}{(" " + esc(e["zone"])) if e["zone"] else ""}</div><h3>{esc(e["title"])}</h3><div class="small muted">{esc(e["place"])}</div><div class="row gap6" style="margin-top:6px">{tags(e)}</div></div>{heart("event", e)}</a>'''
+<div class="thumb">{scene(e["scene"])}{event_photo(e)}</div><div class="evb"><div class="small ink" style="font-weight:700">{esc(e["time"])}{(" " + esc(e["zone"])) if e["zone"] else ""}</div><h3>{esc(e["title"])}</h3><div class="small muted">{esc(e["town"] or e["place"])}</div><div class="row gap6 eventtags">{tags(e)}</div></div>{heart("event", e)}</a>'''
     listing = rows if evs else empty_block(*NO_EVENTS)
     sheet = f'''<div class="dim" id="dim" hidden></div>
 <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="s-title" hidden>
@@ -188,13 +198,29 @@ def page_events(S, evs, today, spons=()):
 <div class="about" id="s-about"><b>About</b><p id="s-desc"></p></div>
 <div class="src"><div class="ok">{ic("check")}</div><div style="flex:1;font-size:13px;line-height:18px"><b style="font-size:14px" id="s-src"></b><br><span class="muted" id="s-fetched"></span></div><a class="row gap4 ink" style="font-weight:700;font-size:14px" id="s-orig" target="_blank" rel="noopener">Original {ic("ext", "s16")}</a></div>
 </div></div><div class="sheetcta"><a class="btn primary block" id="s-cta">{ic("ig")} Share to Instagram</a></div></section>'''
-    body = f'''<div class="top"><div class="row between"><h1>Events</h1><a class="iconbtn" href="/map.html#events" aria-label="Events map">{ic("map")}</a></div>
-<label class="searchf">{ic("search")}<input id="q" type="search" placeholder="Search events, venues, towns" aria-label="Search events"></label></div>
-<div class="dates" role="group" aria-label="Pick a day">{strip}</div>
-<div class="fl"><div class="chips"><button class="chip" data-when="today">Today</button><button class="chip" data-when="weekend">This weekend</button><button class="chip" data-flag="free">🎟️ Free</button><button class="chip" data-flag="family">👨‍👩‍👧 Family</button><button class="chip on" data-cat-clear hidden></button></div>
-<div class="chips">{townchips}</div></div>
-<div class="count"><span id="count">{len(evs)} events · All upcoming</span><span class="ink" style="font-weight:700">Soonest first</span></div>
-{SP.presented_by(spons, "events")}{SP.event_pins(spons, evs)}<div id="list">{listing}<div id="nomatch" hidden>{empty_block("No events match", "Try another day, town or filter.")}</div></div>{sheet}'''
+    calendar = f'''<div class="calhead" id="calhead" hidden>
+<div class="period"><button data-step="-1" aria-label="Previous day">{ic("back")}</button>
+<h1><span id="period-name"></span><small id="period-sub"></small></h1>
+<button data-step="1" aria-label="Next day">{ic("chev")}</button></div>
+<div role="group" aria-label="Calendar view" class="modes">
+<button data-view="day" aria-pressed="true">Day</button><button data-view="month" aria-pressed="false">Month</button></div></div>'''
+    body = f'''{desert_header("")}{calendar}
+<div id="plan" hidden>
+<div id="calgrid" aria-label="Pick a date" hidden></div>
+<div class="filters">
+<label>{ic("pin","s16")}<select id="town" aria-label="Town"><option value="">All towns</option>{options}</select>{ic("down","s16")}</label>
+<label><select id="type" aria-label="Event type"><option value="">All types</option>{types}</select>{ic("down","s16")}</label>
+<label><input id="free" type="checkbox">Free</label></div>
+<section id="findevents" hidden>
+<label class="searchf">{ic("search")}<input id="q" type="search" placeholder="Search events, venues, towns" aria-label="Search events"><button id="endsearch" aria-label="Close search">{ic("x")}</button></label>
+<div class="quick"><button data-when="weekend" aria-pressed="false">This weekend</button><button data-flag="family" aria-pressed="false">Family</button><a href="/map.html#events">Map {ic("map","s16")}</a></div></section>
+<button id="cal-summary" hidden><strong></strong><span id="count" aria-live="polite"></span>{ic("chev","s16")}</button></div>
+{SP.presented_by(spons, "events")}{SP.event_pins(spons, evs)}
+<section id="daily"><div class="stamp" hidden></div>
+<div id="list">{listing}</div></section>
+<div id="nomatch" hidden><p></p><button id="next-date"></button><button id="clear-cal">Clear filters</button></div>
+<div id="daylinks" hidden><button data-step="-1">{ic("back","s16")}<span></span></button><button data-step="1"><span></span>{ic("chev","s16")}</button></div>
+{sheet}'''
     data = {"today": today.isoformat(), "events": {e["id"]: {k: e[k] for k in (
         "id", "title", "desc", "day_long", "range", "short", "venue", "town", "state", "place", "cat", "cat_label", "emoji", "scene",
         "free", "family", "url", "url_kind", "source", "fetched", "ics", "directions", "path", "date")} for e in evs}}

@@ -184,46 +184,7 @@
       if (ev.metaKey || ev.ctrlKey) return; ev.preventDefault(); open(r.dataset.id);
     });
 
-    var state = { day: null, when: null, town: "", free: false, family: false, cat: null, q: "" };
-    var t = new Date(DATA.today + "T12:00:00"), wd = t.getDay(), toFri = wd === 0 ? -2 : wd === 6 ? -1 : 5 - wd, WK = [];
-    for (var i = 0; i < 3; i++) { var d = new Date(t); d.setDate(t.getDate() + toFri + i); WK.push(d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0")); }
-    function apply() {
-      var shown = 0, groups = {};
-      $$(".ev", list).forEach(function (r) {
-        var dd = r.dataset.date, ok = true;
-        if (state.day && dd !== state.day) ok = false;
-        if (state.when === "today" && dd !== DATA.today) ok = false;
-        if (state.when === "weekend" && WK.indexOf(dd) < 0) ok = false;
-        if (state.town && r.dataset.etown !== state.town) ok = false;
-        if (state.free && r.dataset.free !== "1") ok = false;
-        if (state.family && r.dataset.family !== "1") ok = false;
-        if (state.cat && r.dataset.cat !== state.cat) ok = false;
-        if (state.q && r.dataset.q.indexOf(state.q) < 0) ok = false;
-        r.hidden = !ok; if (ok) { shown++; groups[dd] = 1; }
-      });
-      $$("[data-group]", list).forEach(function (g) { g.hidden = !groups[g.dataset.group]; });
-      var nm = $("#nomatch"); if (nm) nm.hidden = shown > 0 || !Object.keys(EV).length;
-      var lab = state.day ? $('.d[data-day="' + state.day + '"]').getAttribute("aria-label") : state.when === "today" ? "Today" : state.when === "weekend" ? "This weekend" : "All upcoming";
-      $("#count").textContent = shown + " event" + (shown === 1 ? "" : "s") + " · " + lab;
-      $$(".d").forEach(function (b) { var on = b.dataset.day === state.day; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
-      $$("[data-when]").forEach(function (b) { b.classList.toggle("on", b.dataset.when === state.when); });
-      $$("[data-flag]").forEach(function (b) { b.classList.toggle("on", !!state[b.dataset.flag]); });
-      $$("button[data-town]").forEach(function (b) { b.classList.toggle("on", b.dataset.town === state.town); });
-      var cc = $("[data-cat-clear]");
-      if (cc) { cc.hidden = !state.cat; if (state.cat) { var e0 = Object.values(EV).find(function (e) { return e.cat === state.cat; }); cc.textContent = (e0 ? e0.emoji + " " + e0.cat_label : state.cat) + " ✕"; } }
-    }
-    $$(".d").forEach(function (b) { b.addEventListener("click", function () { state.day = state.day === b.dataset.day ? null : b.dataset.day; state.when = null; apply(); }); });
-    $$("[data-when]").forEach(function (b) { b.addEventListener("click", function () { state.when = state.when === b.dataset.when ? null : b.dataset.when; state.day = null; apply(); }); });
-    $$("[data-flag]").forEach(function (b) { b.addEventListener("click", function () { state[b.dataset.flag] = !state[b.dataset.flag]; apply(); }); });
-    $$("button[data-town]").forEach(function (b) { b.addEventListener("click", function () { state.town = b.dataset.town; apply(); }); });
-    var cc = $("[data-cat-clear]"); if (cc) cc.addEventListener("click", function () { state.cat = null; apply(); });
-    var q = $("#q"); q.addEventListener("input", function () { state.q = q.value.trim().toLowerCase(); apply(); });
-    var h = location.hash.slice(1), m;
-    if ((m = h.match(/^e=(.+)$/))) open(decodeURIComponent(m[1]));
-    else if ((m = h.match(/^when=(today|weekend)$/))) state.when = m[1];
-    else if ((m = h.match(/^cat=([\w-]+)$/))) state.cat = m[1];
-    else if (h === "search") setTimeout(function () { q.focus(); }, 50);
-    apply();
+    window.onaCalendar.mount(DATA,open);
   }
 
   // ---------------- saved page ----------------

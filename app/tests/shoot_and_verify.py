@@ -5,6 +5,8 @@
 Writes screenshots/v2/*.png and screenshots/v2/checks.json. Uses system python3 (playwright + opencv for the QR decode).
 """
 import argparse
+from datetime import datetime
+from zoneinfo import ZoneInfo
 import json
 import os
 import re
@@ -118,6 +120,12 @@ def main():
         ok("home NWS block present", pg.locator(".homewx .nws").count() == 1, pg.locator(".homewx").inner_text()[:120])
         ok("home NWS label names a time zone", re.search(r"(Fetched|Live, fetched) .*M[SD]T", pg.locator(".homewx").inner_text()), pg.locator(".homewx").inner_text())
         # save the first featured event from home
+        picks = pg.locator(".feat .fc")
+        ok("home starts with at most five picks", pg.locator(".feat .fc:visible").count() == min(5, picks.count()))
+        if picks.count() > 5:
+            pg.click("#show-more")
+            ok("Show more reveals the remaining picks", pg.locator(".feat .fc:visible").count() == picks.count())
+            pg.click("#show-more")
         first = pg.locator(".feat .fc").first
         first_title = first.locator("h3").inner_text()
         ok("guest has no Saved tab", pg.locator(".tabbar [data-member]").is_hidden())
@@ -134,7 +142,19 @@ def main():
 
         # ---------- events + sheet
         watch(pg, "events"); pg.goto(B + "/events.html"); settle(pg)
+        utah_today = datetime.now(ZoneInfo("America/Denver")).date().isoformat()
+        ok("Day defaults to today in Utah", pg.locator('button[data-view="day"][aria-pressed=true]').count() == 1
+           and pg.locator(".stamp").get_attribute("data-date") == utah_today)
+        ok("Day shows exactly today's events", pg.locator("#list .ev:visible").count() ==
+           pg.locator(f'#list .ev[data-date="{utah_today}"]').count())
         shot(pg, "03-events")
+        pg.click('button[data-view="month"]')
+        ok("Month selects today", pg.locator(".cell[aria-pressed=true]").get_attribute("data-date") == utah_today)
+        pg.locator(".cell:not(.ghost)[aria-pressed=false]").first.click()
+        picked = pg.locator(".cell[aria-pressed=true]").get_attribute("data-date")
+        pg.click('button[data-view="day"]')
+        ok("Day honors a date picked in Month", picked != utah_today and pg.locator(".stamp").get_attribute("data-date") == picked)
+        pg.click('#hero a[href="/events.html#search"]')
         n_all = pg.locator("#list .ev").count()
         rows = pg.evaluate("""[...document.querySelectorAll('#list .ev')].map(r => [r.querySelector('.evb .small').textContent.trim(), r.querySelector('use').getAttribute('href')])""")
         def hr(t):
@@ -418,6 +438,11 @@ def main():
         def grab(tz, js=True):
             c = br.new_context(viewport=VP, timezone_id=tz, java_script_enabled=js, service_workers="block")
             q = c.new_page(); q.goto(B + "/events.html"); q.wait_for_load_state("domcontentloaded")
+            if js:
+                ok(f"Utah date in {tz} browser", q.locator(".stamp").get_attribute("data-date") ==
+                   datetime.now(ZoneInfo("America/Denver")).date().isoformat())
+                # Search without a query shows the entire catalog, as does the JS-free page.
+                q.click('#hero a[href="/events.html#search"]')
             a1 = q.locator("#list").inner_text()
             q.goto(B + cta.replace("#share", "")); a2 = q.locator(".kv").first.inner_text()
             c.close(); return a1 + "\n" + a2

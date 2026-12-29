@@ -1,7 +1,18 @@
 import os
 """Shared markup: icons, illustrated scenes, page shell, tab bar."""
+import hashlib
+from functools import lru_cache
 import html
 import json
+
+@lru_cache(maxsize=None)
+def asset_url(path):
+    """Keep HTML and its scripts/styles in sync for existing cache-first installations."""
+    if path not in ("/assets/app.js", "/assets/desert.js", "/assets/desert.css", "/assets/calendar.js"):
+        return path
+    with open(os.path.join(os.path.dirname(__file__), "..", "src", path.lstrip("/")), "rb") as f:
+        return path + "?v=" + hashlib.sha256(f.read()).hexdigest()[:12]
+
 
 esc = html.escape
 HANDLE = "@out.n.about.southern.utah"
@@ -97,7 +108,7 @@ TABS = [("Home", "home", "/"), ("Events", "cal", "/events.html"), ("Map", "map",
 
 
 def tabbar(active, public=False):
-    return '<nav class="tabbar" aria-label="Main"><svg class="shore" viewBox="0 0 400 26" preserveAspectRatio="none" aria-hidden="true"><path d="M0 16Q77 3 181 15T400 13V27H0Z" fill="var(--nav)" stroke="var(--rule)" stroke-width="1"/></svg>' + "".join(
+    return '<nav class="tabbar" aria-label="Main"><svg class="shore" viewBox="0 0 400 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 21Q64 -6 170 13T400 9V35H0Z" fill="var(--dune)"/><path d="M0 18C137 -14 237 49 400 14V35H0Z" fill="var(--nav)" stroke="var(--rule)" stroke-width="1"/></svg>' + "".join(
         f'<a class="tab {"on" if t == active else ""}" href="{h}"{" hidden data-member" if t == "Saved" else ""}{" aria-current=page" if t == active else ""}><span class="pill">{ic(i)}</span>{t}</a>'
         for t, i, h in TABS if not (public and t == "Local")) + "</nav>"
 
@@ -125,7 +136,9 @@ class Site:
         demo = ('<div class="demoflag" role="note"><b>Preview</b> Events and hikes are added automatically from public sources. '
                 'Businesses are samples.</div>') if self.demo else ""
         data_tag = f'<script id="ona-data" type="application/json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>' if data is not None else ""
-        sc = "".join(f'<script src="{s}" defer></script>' for s in ("/assets/account.js", "/assets/app.js", "/assets/desert.js", *scripts))
+        sc = "".join(f'<script src="{asset_url(s)}" defer></script>' for s in ("/assets/account.js", "/assets/app.js", "/assets/desert.js", *scripts))
+        if page_id == "events":
+            sc = f'<script src="{asset_url("/assets/calendar.js")}" defer></script>' + sc
         robots = '<meta name="robots" content="noindex">' if (noindex or self.demo) else ""
         return f'''<!doctype html><html lang="en" data-tiles="/tiles/region.pmtiles"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -141,7 +154,7 @@ class Site:
 <link rel="preload" href="/assets/fonts/Inter-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/Fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/app.css">{extra_head}
-<link rel="stylesheet" href="/assets/desert.css">
+<link rel="stylesheet" href="{asset_url('/assets/desert.css')}">
 <script>try{{if(localStorage.getItem('ona.account.v1'))document.documentElement.classList.add('restoring');if(localStorage.getItem('ona.theme')==='night')document.documentElement.classList.add('night')}}catch(e){{}}</script>
 </head><body data-backend="{esc(self.backend)}" data-key="{esc(self.publishable)}" data-page="{page_id}"{' data-public="1"' if self.public else ""}{' class="demo"' if self.demo else ""}{f' data-count="{esc(self.count_url)}" data-count-key="{esc(self.count_key)}"' if self.count_url else ""}>
 {scene_defs()}{demo}{body}{tabbar(active, self.public) if active is not None else ""}
