@@ -1,32 +1,32 @@
 # Out N About events pipeline report
 
-Generated: 2026-12-29T04:00:11+00:00 (run took 960.9s)
+Generated: 2026-12-29T17:30:55+00:00 (run took 965.5s)
 
 ## Totals
 
-- Normalized from feeds: 1061
-- After area and date filters: 965 (dropped: {'past': 23, 'outside_area': 70, 'no_location': 3})
-- After dedupe: 1193 (20 duplicates merged)
-- Visible by default: 1007; civic meetings hidden: 186
-- Review status: {'pending': 1193}; approved and public: 0
-- Upcoming in next 14 days: 150 total, 139 visible, 11 civic
+- Normalized from feeds: 1057
+- After area and date filters: 964 (dropped: {'past': 19, 'outside_area': 71, 'no_location': 3})
+- After dedupe: 1192 (20 duplicates merged)
+- Visible by default: 1006; civic meetings hidden: 186
+- Review status: {'pending': 1192}; approved and public: 0
+- Upcoming in next 14 days: 148 total, 137 visible, 11 civic
 
 ## Per source
 
 | Source | Method | Raw | Normalized | After filters | After dedupe | Civic | Problems | Status |
 |---|---|---|---|---|---|---|---|---|
-| greater-zion | json | 298 | 298 | 295 | 279 | 0 | 0 | ok |
+| greater-zion | json | 292 | 292 | 292 | 276 | 0 | 0 | ok |
 | tuacahn | - | - | - | - | - | - | - | FAILED: robots.txt disallows https://www.tuacahn.org/events/?ical=1 (kept 248 earlier events) |
-| utah-state-parks | json | 160 | 160 | 87 | 87 | 0 | 0 | ok |
+| utah-state-parks | json | 159 | 159 | 86 | 86 | 0 | 0 | ok |
 | cedar-city | ical x16 categories | 36 | 32 | 32 | 32 | 27 | 0 | ok |
-| springdale | ical x8 categories | 32 | 30 | 30 | 30 | 0 | 0 | ok |
+| springdale | ical x8 categories | 31 | 29 | 29 | 29 | 0 | 0 | ok |
 | kanab | ical x1 categories | 18 | 18 | 18 | 18 | 18 | 0 | ok |
 | hurricane | ical x5 categories | 46 | 46 | 46 | 46 | 46 | 0 | ok |
 | utah-tech | rss x2 (public + full, filtered) | 107 | 107 | 107 | 107 | 0 | 0 | ok |
 | city-of-page | rss (news) | 10 | 0 | 0 | 0 | 0 | 0 | ok |
 | washington-city | html (month list) | 60 | 37 | 24 | 24 | 20 | 0 | ok |
-| wc-library | ical x8 branches | 319 | 129 | 128 | 128 | 1 | 0 | ok |
-| st-george | json | 379 | 10 | 10 | 10 | 0 | 0 | ok |
+| wc-library | ical x8 branches | 320 | 130 | 129 | 129 | 1 | 0 | ok |
+| st-george | json | 382 | 13 | 13 | 13 | 0 | 0 | ok |
 | santa-clara | json | 74 | 74 | 74 | 74 | 72 | 0 | ok |
 | virgin | ical x3 categories | 2 | 2 | 2 | 2 | 2 | 0 | ok |
 | hv-chamber | json | 1 | 1 | 1 | 1 | 0 | 0 | ok |
@@ -39,17 +39,17 @@ Generated: 2026-12-29T04:00:11+00:00 (run took 960.9s)
 ## Per town (all / visible)
 
 - Ivins: 416 / 416
-- St. George: 237 / 237
-- Hurricane: 139 / 92
+- St. George: 238 / 238
+- Hurricane: 138 / 91
 - Santa Clara: 96 / 24
 - Cedar City: 93 / 66
-- Washington City: 80 / 60
+- Washington City: 81 / 61
 - Brian Head: 58 / 58
-- Springdale: 34 / 34
+- Springdale: 33 / 33
 - Kanab: 18 / 0
 - Page: 6 / 6
-- Sterling: 4 / 4
 - Moab: 4 / 4
+- Sterling: 3 / 3
 - Virgin: 2 / 0
 - Hildale: 1 / 1
 - Green River: 1 / 1
@@ -62,20 +62,20 @@ Generated: 2026-12-29T04:00:11+00:00 (run took 960.9s)
 
 - theater-arts: 374
 - civic: 186
-- community: 157
+- community: 159
 - music: 105
-- family-kids: 101
+- family-kids: 100
 - learning: 83
-- sports: 56
-- holiday: 49
-- outdoors: 35
+- sports: 54
+- holiday: 48
+- outdoors: 36
 - festival: 26
 - market: 18
 - food-drink: 3
 
 ## Links
 
-- Checked 615 unique URLs: 593 ok, 22 broken
+- Checked 657 unique URLs: 635 ok, 22 broken
 - Events whose url is a listing page, not a per-event page: 131
   - https://stateparks.utah.gov/event/adventure-the-arts-4/ (403)
   - https://stateparks.utah.gov/event/adventure-the-arts-5/ (403)

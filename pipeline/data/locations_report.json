@@ -1,10 +1,10 @@
 {
  "counts": {
-  "address": 304,
-  "exact": 715,
-  "town_only": 174
+  "address": 302,
+  "exact": 714,
+  "town_only": 176
  },
- "total": 1193,
+ "total": 1192,
  "geocoder_calls": {
   "census": 0,
   "nominatim": 0
@@ -33,7 +33,7 @@
   {
    "venue": "Springdale UT 84767",
    "town": "Springdale",
-   "events": 11
+   "events": 10
   },
   {
    "venue": "Hurricane UT 84737",
@@ -59,6 +59,11 @@
    "venue": "Hurst Baseball Complex (HURST)",
    "town": "St. George",
    "events": 3
+  },
+  {
+   "venue": "The Tech Ridge Staircase, located on South Tech Ridge Parkway near Dixie Technical College.",
+   "town": "St. George",
+   "events": 2
   },
   {
    "venue": "The Tech Ridge Staircase",
@@ -93,6 +98,11 @@
   {
    "venue": "Goblin Valley State Park",
    "town": "Green River",
+   "events": 1
+  },
+  {
+   "venue": "St. George Social Hall",
+   "town": "St. George",
    "events": 1
   },
   {

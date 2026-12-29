@@ -7686,6 +7686,12 @@
   "status": "pending",
   "title": "Movies at the Electric: Back to the Future"
  },
+ "st-george-3804749c5cb4": {
+  "first_seen": "2026-12-29T17:23:44+00:00",
+  "source": "st-george",
+  "status": "pending",
+  "title": "Dragon's Tail Stair Climb, 5K & 1K"
+ },
  "st-george-42fe336f4cea": {
   "first_seen": "2026-11-03T21:52:36+00:00",
   "source": "st-george",
@@ -7703,6 +7709,12 @@
   "source": "st-george",
   "status": "pending",
   "title": "Middleton Wash Trail Park Grand Opening"
+ },
+ "st-george-4ff554d37a61": {
+  "first_seen": "2026-12-29T17:23:44+00:00",
+  "source": "st-george",
+  "status": "pending",
+  "title": "Knight's Quest 6-hour challenge on 1.3K Stair Loop"
  },
  "st-george-55ed7c5da854": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -7745,6 +7757,12 @@
   "source": "st-george",
   "status": "pending",
   "title": "Open Studio"
+ },
+ "st-george-ba771553a436": {
+  "first_seen": "2026-12-29T17:23:44+00:00",
+  "source": "st-george",
+  "status": "pending",
+  "title": "Heritage Day"
  },
  "st-george-c0c23316c9a1": {
   "first_seen": "2026-11-03T21:52:36+00:00",
@@ -12372,6 +12390,12 @@
   "status": "pending",
   "title": "SUU Women's Basketball vs. Eastern Washington Eagles"
  },
+ "visit-cedar-city-3e6c6be1e94a": {
+  "first_seen": "2026-12-29T17:23:44+00:00",
+  "source": "visit-cedar-city",
+  "status": "pending",
+  "title": "Basketball Tournament: Steve Hodson Cancer Classic"
+ },
  "visit-cedar-city-4065406092e7": {
   "first_seen": "2026-12-06T13:32:22+00:00",
   "source": "visit-cedar-city",
@@ -15794,6 +15818,12 @@
  },
  "wc-library-bafe29dbd410": {
   "first_seen": "2026-12-06T13:32:22+00:00",
+  "source": "wc-library",
+  "status": "pending",
+  "title": "Story Time"
+ },
+ "wc-library-bb0692fc7d7c": {
+  "first_seen": "2026-12-29T17:23:44+00:00",
   "source": "wc-library",
   "status": "pending",
   "title": "Story Time"
